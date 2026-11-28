@@ -1,8 +1,80 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-11-28T13:47:37Z",
+ "checked": "2026-11-28T21:26:24Z",
  "items": [
+  {
+   "title": "Willich-Anrath: Drei verletzte Personen nach Kollision im Kreuzungsbereich",
+   "prefix": "POL-VIE",
+   "place": "Willich",
+   "teaser": "Am heutigen Samstag befuhr ein 47jähriger Mönchengladbacher gegen 14:30 Uhr mit seinem Pkw die Straße Zum Renneshof in Willich. An der Kreuzung zur Schottelstraße beabsichtigte er nach links in Richtung Krefeld abzubiegen. …",
+   "source": "Kreispolizeibehörde Viersen",
+   "published": "2026-11-28T19:03:33Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65857/6399752"
+  },
+  {
+   "title": "Pressemitteilung zum Fußballspiel der Regionalliga West zw. SC Rot-Weiß Oberhausen und Bonner SC am 28.11.2026 im Stadion Niederrhein",
+   "prefix": "POL-OB",
+   "place": "Oberhausen",
+   "teaser": "Das Fußballspiel endete vor 4029 Zuschauern 4 : 2. Die Begegnung verlief störungsfrei. Rückfragen bitte an: (Nur für Journalisten / Medienvertreter) Polizeipräsidium Oberhausen Leitstelle Telefon: 0208/8260 E-Mail: …",
+   "source": "Polizeipräsidium Oberhausen",
+   "published": "2026-11-28T17:40:14Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/62138/6399743"
+  },
+  {
+   "title": "PKW fährt auf der A57 auf LKW auf | Feuerwehr befreit schwer verletzten Fahrer",
+   "prefix": "FW-NE",
+   "place": "Neuss",
+   "teaser": "Am Samstagmorgen, dem 28. November 2026, wurde die Feuerwehr Neuss um 06:46 Uhr zu einem Verkehrsunfall auf der A57 in Fahrtrichtung Krefeld alarmiert. Kurz vor der Anschlussstelle Norf war ein Pkw auf einen Lkw aufgefahren. Dabei …",
+   "source": "Feuerwehr Neuss",
+   "published": "2026-11-28T17:36:10Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/122045/6399742"
+  },
+  {
+   "title": "Polizei beendet Hausfriedensbruch in Gebäude an der Sophienstraße",
+   "prefix": "POL-MS",
+   "place": "Münster",
+   "teaser": "Einsatzkräfte der Polizei haben am Samstag (28.11., 16 Uhr) den unberechtigten Aufenthalt mehrerer Personen in einem Gebäude an der Sophienstraße beendet. Gegen 05:30 Uhr hatten aufmerksame Nachbarn den Schein von Taschenlampen …",
+   "source": "Polizei Münster",
+   "published": "2026-11-28T17:31:37Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11187/6399740"
+  },
+  {
+   "title": "Verkehrsunfall in Rüttenscheid - drei Personen verletzt",
+   "prefix": "FW-E",
+   "place": "Essen, 28.11.2026",
+   "teaser": "Am heutigen Samstagabend wurde die Feuerwehr Essen um 16:52 Uhr zu einem Verkehrsunfall in den Kreuzungsbereich Martinstraße/Rüttenscheider Straße alarmiert. Aus bislang ungeklärter Ursache war es dort zu einem …",
+   "source": "Feuerwehr Essen",
+   "published": "2026-11-28T17:03:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6399738"
+  },
+  {
+   "title": "FW-Erkelenz: Aufmerksame Passanten melden Wohnungsbrand",
+   "prefix": "",
+   "place": "Erkelenz",
+   "teaser": "Eingesetzte Kräfte: Einsatzführungsdienst, Hauptamtliche Wache, LE Gerderath, LE Gerderhahn, LE Golkrath-Matzerath, LE Hetzerath, LE Schwanenberg, IuK-Einheit Feuerwehrkräfte gesamt: 40 Einsatzkräfte Weitere Informationen: Gegen …",
+   "source": "Feuerwehr Erkelenz",
+   "published": "2026-11-28T16:46:32Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/182714/6399736"
+  },
+  {
+   "title": "Öffentlichkeitsfahndung: 13-Jährige vermisst",
+   "prefix": "POL-GM",
+   "place": "Lindlar",
+   "teaser": "Seit dem 27.11.2026 wird eine 13-Jährige aus Lindlar vermisst. Bis zum heutigen Tag ist die Vermisste nicht nach Hause zurückgekehrt. Die Polizei bittet die Bevölkerung um Mithilfe. Es gibt keine konkreten Angaben zu möglichen …",
+   "source": "Kreispolizeibehörde Oberbergischer Kreis",
+   "published": "2026-11-28T16:19:10Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65843/6399733"
+  },
+  {
+   "title": "Linienbus brennt komplett aus - Busfahrer mit Rauchgasvergiftung im Krankenhaus",
+   "prefix": "FW-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Am heutigen Samstag, den 28. November 2026, wurde die Feuerwehr Gelsenkirchen um 12:50 Uhr durch mehrere Notrufe über einen brennenden Linienbus der Bogestra im Stadtteil Rotthausen informiert. Bereits auf der Anfahrt war eine …",
+   "source": "Feuerwehr Gelsenkirchen",
+   "published": "2026-11-28T15:35:41Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116260/6399728"
+  },
   {
    "title": "Feuerwehr und ASB erproben gemeinsamen Drohneneinsatz im Hardter Wald",
    "prefix": "FW-MG",
@@ -65,78 +137,6 @@
    "source": "Feuerwehr der Stadt Arnsberg",
    "published": "2026-11-28T10:41:06Z",
    "link": "https://www.presseportal.de/blaulicht/pm/116297/6399694"
-  },
-  {
-   "title": "Öffentlichkeitsfahndung nach vermisstem 85-jährigem Grevenbroicher",
-   "prefix": "POL-NE",
-   "place": "Grevenbroich",
-   "teaser": "Am Samstag, 28.11.2026, 07:38 Uhr, meldete die Ehefrau den 85-jährigen Ehemann als vermisst. Der Vermisste wurde gegen 00:30 Uhr zuletzt gesehen. Als die Ehefrau am heutigen Morgen um 07:00 Uhr erwachte, stellte sie fest, dass …",
-   "source": "Kreispolizeibehörde Rhein-Kreis Neuss",
-   "published": "2026-11-28T10:34:34Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65851/6399693"
-  },
-  {
-   "title": "Raub auf Tankstelle",
-   "prefix": "POL-SO",
-   "place": "Warstein-Belecke",
-   "teaser": "Ein bislang unbekannter Täter hat am Freitagabend (27. November) eine Tankstelle in Warstein-Belecke betreten und die Herausgabe des Kasseninhaltes gefordert. Ein Mitarbeiter der Tankstelle an der Bundesstraße 55 hielt …",
-   "source": "Kreispolizeibehörde Soest",
-   "published": "2026-11-28T09:40:32Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65855/6399676"
-  },
-  {
-   "title": "Doppelte Trunkenheitsfahrt mit Verletzten bei einem Verkehrsunfall und anschließendem Entfernen vom Unfallort",
-   "prefix": "POL-DN",
-   "place": "Düren",
-   "teaser": "Düren - Am Freitagabend gegen 23:25 Uhr meldete eine Zeugin bei der Polizeileitstelle ein Fahrzeug mit auffälliger Fahrweise. Durch eine Streifenwagenbesatzung konnte das Fahrzeug im Verlauf der Fahndung fahrenderweise auf der \"Neue …",
-   "source": "Polizei Düren",
-   "published": "2026-11-28T08:48:55Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/8/6399668"
-  },
-  {
-   "title": "Straßenbahn entgleist nach Kollision mit Pkw",
-   "prefix": "POL-BO",
-   "place": "Bochum",
-   "teaser": "Bei einem Verkehrsunfall am Freitagabend, 27. November, in Bochum ist ein Pkw mit einer Straßenbahn kollidiert. Die Straßenbahn entgleiste, vier Personen erlitten leichte Verletzungen. Gegen 22.15 Uhr befuhr eine 31-jährige …",
-   "source": "Polizei Bochum",
-   "published": "2026-11-28T08:38:13Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11530/6399666"
-  },
-  {
-   "title": "Einbrüche im HSK",
-   "prefix": "POL-HSK",
-   "place": "Hochsauerlandkreis",
-   "teaser": "Meschede Am 27.11.2026 im Zeitraum von 12:00 Uhr bis 12:45 Uhr verschafften sich bislang unbekannte Täter Zugang in eine Wohnung in der Mühlengasse. Entwendet wurde Schmuck in Höhe eines 5-stelligen Betrags. Zeugen, die …",
-   "source": "Kreispolizeibehörde Hochsauerlandkreis",
-   "published": "2026-11-28T08:01:17Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65847/6399654"
-  },
-  {
-   "title": "Wohnungsbrand mit Todesfolge",
-   "prefix": "FW-DO",
-   "place": "Dortmund",
-   "teaser": "Am 28.11.2026 wurde die Feuerwehr um 02:28 Uhr zu einem ausgedehnten Wohnungsbrand in der Oberkichenstraße 6 alarmiert. Bei Eintreffen der Einsatzkräfte schlugen die Flammen bereits aus dem Fenster der Brandwohnung im Erdgeschoss …",
-   "source": "Feuerwehr Dortmund",
-   "published": "2026-11-28T07:17:15Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115869/6399635"
-  },
-  {
-   "title": "Betrunken auf E-Scooter unterwegs",
-   "prefix": "POL-HA",
-   "place": "Hagen",
-   "teaser": "In der Nacht von Freitag auf Samstag nutzten zwei Männer jeweils einen E-Scooter einer Verleihfirma, um durch die Hagener Innenstadt zu fahren. Dort fielen sie gegen 03 Uhr einer Polizeistreife auf, die die Rathausstraße befuhren. …",
-   "source": "Polizei Hagen",
-   "published": "2026-11-28T07:00:08Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6399630"
-  },
-  {
-   "title": "Verkehrsunfall mit einer verletzten Person",
-   "prefix": "POL-UN",
-   "place": "Kamen",
-   "teaser": "Am frühen Samstagmorgen gegen 05:00 Uhr kam es auf der Rottumer Straße zu einem Verkehrsunfall mit einer verletzten Person, Ein 25 jähriger Kamener befuhr mit seinem Pkw Mini die Rottumer Straße und kam in einer Kurve nach links …",
-   "source": "Kreispolizeibehörde Unna",
-   "published": "2026-11-28T06:49:26Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65856/6399626"
   }
  ]
 }
