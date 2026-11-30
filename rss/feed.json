@@ -1,8 +1,44 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-11-29T18:52:13Z",
+ "checked": "2026-11-30T00:55:51Z",
  "items": [
+  {
+   "title": "Wohnungsbrand in Bochum-Werne: Eine Person durch die Feuerwehr gerettet",
+   "prefix": "FW-BO",
+   "place": "Bochum",
+   "teaser": "Aus bislang noch ungeklärter Ursache ist es am Sonntagabend in der Straße Auf den Holln in Bochum-Werne zu einem Wohnungsbrand in einem Mehrparteienhaus gekommen. Durch ein schnelles Eingreifen der Feuerwehr konnte eine Person aus …",
+   "source": "Feuerwehr Bochum",
+   "published": "2026-11-29T22:37:43Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6400063"
+  },
+  {
+   "title": "Oelde. Grauer Seat Cupra angefahren und geflüchtet",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Freitag (27.11.2026) in der Zeit von 09.00 Uhr bis 14.50 Uhr wurde in Oelde auf dem Parkplatz an der Spellerstraße ein geparkter Seat Cupra an der vorderen rechten Fahrzeugecke beschädigt. Der Verursacher flüchtete. Wer hat …",
+   "source": "Polizei Warendorf",
+   "published": "2026-11-29T22:35:59Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6400062"
+  },
+  {
+   "title": "Ahlen. Betrunken mit dem Pedelec gestürzt",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Samstag, 28.11.2026, gegen 00.50 Uhr bemerkten Zeugen einen 35-jährigen Ahlener, der mit einem Pedelec die Südstraße in deutlichen Schlangenlinien befuhr, ohne Fremdeinwirkung stürzte und auf der Straße liegen blieb. Die …",
+   "source": "Polizei Warendorf",
+   "published": "2026-11-29T22:15:03Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6400061"
+  },
+  {
+   "title": "Sendenhorst-Albersloh. Verkehrsunfall mit einem Leichtverletzten und erheblichem Sachschaden",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Freitag, 27.11.2026 kam es gegen 14.45 Uhr zu einem Verkehrsunfall auf dem Rohrlandweg in Sendenhorst-Albersloh. Ein 80-jähriger Mann aus Sendenhorst befuhr mit einem Toyota den Rohrlandweg in Fahrtrichtung Königsberger Weg. …",
+   "source": "Polizei Warendorf",
+   "published": "2026-11-29T21:37:24Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6400058"
+  },
   {
    "title": "330 Jahre im Dienst der Feuerwehr - Feierliche Jubilarenehrung der Feuerwehr Bergisch Gladbach",
    "prefix": "FW-GL",
@@ -101,42 +137,6 @@
    "source": "Bundespolizeidirektion Sankt Augustin",
    "published": "2026-11-29T12:35:07Z",
    "link": "https://www.presseportal.de/blaulicht/pm/70116/6400001"
-  },
-  {
-   "title": "BPOL NRW: Bundespolizei stellt verbotene Feuerwerkskörper und Einhandmesser bei 17-Jährigem sicher",
-   "prefix": "",
-   "place": "Gelsenkirchen",
-   "teaser": "Am 28. November führte ein Jugendlicher am Gelsenkirchener Hauptbahnhof gefährliche Gegenstände mit sich. Entschärfer der Bundespolizei übernahmen die Feuerwerkskörper. Gegen 12:15 Uhr kontrollierten Einsatzkräfte der …",
-   "source": "Bundespolizeidirektion Sankt Augustin",
-   "published": "2026-11-29T12:35:00Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70116/6400000"
-  },
-  {
-   "title": "Unbekannte zünden Mülltonnen an",
-   "prefix": "POL-ME",
-   "place": "Langenfeld",
-   "teaser": "Am Samstag, 28. November 2026, haben bislang unbekannte Täterinnen oder Täter mehrere Mülltonnen in Langenfeld durch ein Feuer beschädigt. Die Polizei ist auf der Suche nach Hinweisen. Folgendes war nach ersten Erkenntnissen …",
-   "source": "Polizei Mettmann",
-   "published": "2026-11-29T12:15:13Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6399998"
-  },
-  {
-   "title": "Trunkenheitsfahrt mit Unfallflucht",
-   "prefix": "POL-EN",
-   "place": "Gevelsberg",
-   "teaser": "In der Nacht zum 29.11.2026 um 01:15 Uhr fiel einer aufmerksamen Zeugin ein stark unfallbeschädigter PKW VW An der Drehbank in Gevelsberg auf, in dessen Nähe sich zwei offenbar betrunkene Männer aufhielten. Die Zeugin vermutete …",
-   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
-   "published": "2026-11-29T11:26:35Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12726/6399984"
-  },
-  {
-   "title": "Wohnungsbrand mit einer verstorbenen Person",
-   "prefix": "POL-UN",
-   "place": "Bergkamen",
-   "teaser": "Am Sonntagmorgen um 08:12 Uhr wurde die Polizei und die Feuerwehr zu einem Wohnungsbrand in Bergkamen- Oberaden gerufen. Die Wohnung eines Ehepaares war stark verraucht. Die Feuerwehr konnte den 79 jährigen Bewohner nur noch …",
-   "source": "Kreispolizeibehörde Unna",
-   "published": "2026-11-29T11:11:38Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65856/6399978"
   }
  ]
 }
