@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-03T10:47:19Z",
+ "checked": "2026-12-04T07:17:26Z",
  "items": [
   {
-   "title": "Bocholt - Senior gibt Bankkarte und PIN heraus",
-   "prefix": "POL-BOR",
-   "place": "Bocholt",
-   "teaser": "Als Bankmitarbeiter ausgegeben hat sich ein unbekannter Täter gegenüber einem betagten Geschädigten. In der Mittagszeit klingelte der Unbekannte bei dem Senior. Er gaukelte ihm vor, Kenntnisse über die persönlichen Verhältnisse …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-03T10:15:43Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6403019"
+   "title": "BPOL NRW: Bundespolizei vollstreckt Haftbefehl auf der Autobahn 61",
+   "prefix": "",
+   "place": "Kleve - Kempen - Kaldenkirchen",
+   "teaser": "Am Donnerstagmorgen, 3. Dezember 2026, kontrollierte die Bundespolizei auf der Autobahn 61 an der Anschlussstelle Kaldenkirchen einen 37-jährigen Rumänen als Fahrer eines in Rumänien zugelassenen …",
+   "source": "Bundespolizeidirektion Sankt Augustin",
+   "published": "2026-12-04T06:41:12Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/70116/6403540"
   },
   {
-   "title": "Kioskmitarbeiter schlägt Räuber in die Flucht - Polizei bittet um Hinweise",
+   "title": "Fahndung nach vermisstem 20-Jährigen - Wer hat Muck Maurice L. gesehen?",
    "prefix": "POL-HA",
-   "place": "Hagen-Haspe",
-   "teaser": "Frühmorgens versuchte ein Unbekannter einen Kiosk in der Kölner Straße auszurauben. Nach bisherigen Ermittlungen betrat ein maskierter Mann am Donnerstag (03.12.2026) gegen 04.30 Uhr den Kiosk. Zu der Zeit befand sich unter …",
+   "place": "Hagen",
+   "teaser": "Seit Mittwochmittag (02.12.2026) wird der 20-Jährige Muck Maurice L. vermisst. Er hat die elterliche Wohnung in Haspe in unbekannte Richtung verlassen und ist bislang nicht dorthin zurückgekehrt. Muck Maurice hat eine geistige …",
    "source": "Polizei Hagen",
-   "published": "2026-12-03T10:15:17Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6403016"
+   "published": "2026-12-04T06:37:11Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6403537"
   },
   {
-   "title": "Nachtrag zu: Durchsuchungsmaßnahmen mit Spezialeinheiten in Duisburg und Solingen: Staatsanwaltschaft und Polizei nehmen zwei Personen fest",
+   "title": "Bonn-Nordstadt/-Endenich: Zwei Personen bei Verkehrsunfall schwerstverletzt",
+   "prefix": "POL-BN",
+   "place": "Bonn",
+   "teaser": "Am Donnerstagabend (03.12.2026) kam es auf der Straße Am Propsthof zwischen der Bonner Nordstadt und Endenich zu einem folgenschweren Verkehrsunfall. Zwei Männer (32, 47) wurden dabei vom Pkw eines 18-jährigen Fahrzeugführers …",
+   "source": "Polizei Bonn",
+   "published": "2026-12-04T06:36:58Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/7304/6403535"
+  },
+  {
+   "title": "Brand an Tribüne eines Sportplatzes - Polizei sucht Zeugen",
+   "prefix": "POL-SO",
+   "place": "Lippetal-Herzfeld",
+   "teaser": "Am Donnerstagabend (3. Dezember) kam es zu einem Brand an einer Tribüne auf dem Sportgelände des SC Lippetal e. V. an der Straße \"Am Sportplatz\" in Herzfeld. Gegen 19:19 Uhr bemerkte ein Anwohner, dass die Holzwand der …",
+   "source": "Kreispolizeibehörde Soest",
+   "published": "2026-12-04T06:35:51Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65855/6403533"
+  },
+  {
+   "title": "Unfallfluchten - Polizei sucht Zeugen",
+   "prefix": "POL-MK",
+   "place": "Hemer",
+   "teaser": "Nach einem Glätte-Unfall sucht die Polizei nach einem beschädigten weißen VW-Transporter. Am Montag meldete sich eine Pkw-Fahrerin bei der Polizei und berichtete von einem Unfall, nachdem ihr Unfallgegner weiterfuhr. Gegen 7 Uhr …",
+   "source": "Kreispolizeibehörde Märkischer Kreis",
+   "published": "2026-12-04T05:44:38Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65850/6403518"
+  },
+  {
+   "title": "Einbrüche angezeigt",
+   "prefix": "POL-MK",
+   "place": "Menden",
+   "teaser": "Unbekannte Täter drangen gestern, zwischen 16 und 19 Uhr, in ein Einfamilienhaus am Dreischer Kamp ein. Hierfür brachen sie eine Terrassentür auf und durchwühlten das Haus. Ob sie Beute machten, ist nicht bekannt. Die Polizei …",
+   "source": "Kreispolizeibehörde Märkischer Kreis",
+   "published": "2026-12-04T05:32:12Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65850/6403515"
+  },
+  {
+   "title": "Dieb stiehlt Fahrradtasche",
+   "prefix": "POL-MK",
+   "place": "Iserlohn",
+   "teaser": "Ein bisher unbekannter Dieb hat gestern Mittag sein Unwesen am Hauptbahnhof getrieben. Zeugen beobachteten, wie er an den Fahrradständern an mehreren Rädern hantierte und schließlich an einem Rad eine Tasche demontierte und …",
+   "source": "Kreispolizeibehörde Märkischer Kreis",
+   "published": "2026-12-04T05:30:54Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65850/6403514"
+  },
+  {
+   "title": "Versuchter Firmeneinbruch",
+   "prefix": "POL-MK",
+   "place": "Hemer",
+   "teaser": "Unbekannte Täter haben gestern Abend versucht in eine Firma an der Amerikastraße einzubrechen. 22.50 Uhr löste die Alarmanlage des Betriebes aus, als sie eine Scheibe beschädigten. Zeugen beobachteten zwei Personen, die in einen …",
+   "source": "Kreispolizeibehörde Märkischer Kreis",
+   "published": "2026-12-04T05:30:16Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65850/6403513"
+  },
+  {
+   "title": "Tödlicher Verkehrsunfall auf der Lippestraße - Zeugen gesucht",
+   "prefix": "POL-HAM",
+   "place": "Hamm-Uentrop",
+   "teaser": "Bei einem schweren Verkehrsunfall auf der Lippestraße wurden am Donnerstagabend, 3. Dezember, eine 19-Jährige und ihre 18- und 17-jährigen Beifahrer tödlich verletzt. Die Frau aus Hamm befuhr mit ihrem Ford die Lippestraße …",
+   "source": "Polizeipräsidium Hamm",
+   "published": "2026-12-03T23:49:17Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65844/6403497"
+  },
+  {
+   "title": "Wasserrohrbruch sorgt für Störungen",
+   "prefix": "FW-EN",
+   "place": "Sprockhövel",
+   "teaser": "Am Donnerstagabend wurde die Feuerwehr Sprockhövel gegen 18:45 Uhr zur Bachstraße alarmiert. Vor Ort kam es zu einem Wasserrohrbruch unter der dort verlaufenden Straße. Große Mengen Wasser traten daraufhin aus. Ein …",
+   "source": "Feuerwehr Sprockhövel",
+   "published": "2026-12-03T21:44:58Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69788/6403488"
+  },
+  {
+   "title": "FW Alpen: Ausgelöste Brandmeldeanlage",
+   "prefix": "",
+   "place": "Alpen",
+   "teaser": "Einsatzstichwort: BMA4 Meldebild: BMA-Alarm Datum: 02.12.2026 Uhrzeit: 13:41 Uhr Einsatzort: Dickstraße, Alpen Eingesetzte Einheiten: Feuerwehr Alpen In einer Pflegeeinrichtung hat ein Melder der Brandmeldeanlage ausgelöst, wodurch …",
+   "source": "Freiwillige Feuerwehr Alpen",
+   "published": "2026-12-03T20:32:44Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/131475/6403486"
+  },
+  {
+   "title": "PKW überschlägt sich auf der B54 - Eine verletzte Person",
+   "prefix": "FW-DO",
+   "place": "Dortmund",
+   "teaser": "Am Donnerstagmittag wurde die Feuerwehr Dortmund zu einem Verkehrsunfall auf der B54 zwischen der A45 und der Abfahrt Hacheney in Fahrtrichtung Stadtmitte alarmiert. Dort hatte sich ein Pkw bei einem Alleinunfall überschlagen und …",
+   "source": "Feuerwehr Dortmund",
+   "published": "2026-12-03T20:04:38Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115869/6403483"
+  },
+  {
+   "title": "Schwerer Verkehrsunfall in der Innenstadt",
+   "prefix": "POL-AC",
+   "place": "Aachen",
+   "teaser": "Am Donnerstagnachmittag (03.12.2026) ist es auf der Jülicher Straße zu einem Verkehrsunfall gekommen, bei dem ein 34-jähriger Fußgänger schwer verletzt wurde. Nach derzeitigen Erkenntnissen überquerte der Fußgänger gegen 15:35 …",
+   "source": "Polizei Aachen",
+   "published": "2026-12-03T18:07:48Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11559/6403472"
+  },
+  {
+   "title": "Versuchtes Tötungsdelikt in Möhnesee-Büecke: Polizei hat Ermittlungen aufgenommen",
    "prefix": "POL-DO",
    "place": "Dortmund",
-   "teaser": "Gemeinsame Pressemitteilung der Staatsanwaltschaft Dortmund und der Polizei Dortmund Wie bereits unter der lfd. Nr. 1017 berichtet, durchsuchten Staatsanwaltschaft und Polizei am heutigen Donnerstag (3.12.2026) zwei …",
+   "teaser": "Gemeinsame Pressemitteilung der Staatsanwaltschaft Arnsberg und der Polizei Dortmund Die Dortmunder Kriminalpolizei ermittelt nach einem versuchten Tötungsdelikt in Möhnesee-Büecke. Am Donnerstag, 3.12.2026, wurde …",
    "source": "Polizei Dortmund",
-   "published": "2026-12-03T10:14:40Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/4971/6403014"
+   "published": "2026-12-03T15:27:45Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/4971/6403440"
   },
   {
-   "title": "Bocholt - Zaun beschädigt und davongefahren",
-   "prefix": "POL-BOR",
-   "place": "Bocholt",
-   "teaser": "Tatort: Bocholt, Im Königsesch; Tatzeit: 01.12.2026, 16:00 Uhr bis 02.12.2026, 13:00 Uhr; Einen Zaun beschädigt hat der Fahrer eines bislang unbekannten Fahrzeugs in Bocholt. In der Zeit von Dienstagnachmittag bis Mittwochmittag …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-03T10:13:50Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6403009"
-  },
-  {
-   "title": "Wesel - Hausbewohner überraschen Einbrecher - Kriminalpolizei bittet um Zeugenhinweise",
-   "prefix": "POL-WES",
-   "place": "Wesel",
-   "teaser": "In der Nacht zu Donnerstag (03.12.) drangen gegen 00:20 Uhr drei Unbekannte in ein Einfamilienhaus auf der Tannenstraße ein. Die Bewohner befanden sich im Schlafzimmer im Erdgeschoss, als sie den Schein einer Taschenlampe im Flur …",
-   "source": "Kreispolizeibehörde Wesel",
-   "published": "2026-12-03T10:13:26Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65858/6403008"
-  },
-  {
-   "title": "Radfahrer nach Zusammenstoß schwer verletzt",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "SI / Bielefeld / Mitte - Auf der Kreuzung Herforder Straße / Feldstraße kam es am Dienstag, 02.12.2026, zu einem Unfall mit einem Radfahrer und einen Pkw. Der Fahrradfahrer zog sich schwere Verletzungen zu. Gegen 15:45 Uhr fuhr …",
-   "source": "Polizei Bielefeld",
-   "published": "2026-12-03T10:13:18Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6403007"
-  },
-  {
-   "title": "Gevelsberg/Mettmann: \"EK Himbeere\": Polizei vollstreckt Haftbefehle in mehreren Städten",
-   "prefix": "POL-EN",
-   "place": "Gevelsberg/Mettmann",
-   "teaser": "Gemeinsame Pressemeldung der Kreispolizeibehörde Mettmann und der Staatsanwaltschaft Wuppertal Im Auftrag der Staatsanwaltschaft Wuppertal hat das auf Betrugsdelikte spezialisierte Kriminalkommissariat 12 der …",
-   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
-   "published": "2026-12-03T10:12:06Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12726/6403000"
-  },
-  {
-   "title": "Nach Verkehrsunfall am Hamburger Tunnel - Polizei sucht beteiligte Radfahrerin",
-   "prefix": "POL-MS",
-   "place": "Münster",
-   "teaser": "Bereits am Sonntagabend (29.11., 21:29 Uhr) ist es am Hamburger Tunnel in Münster zu einem Verkehrsunfall gekommen, bei dem sich eine bislang unbekannte Radfahrerin vom Unfallort entfernt hatte. Die Polizei ist nun auf der Suche …",
-   "source": "Polizei Münster",
-   "published": "2026-12-03T10:04:23Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11187/6402989"
-  },
-  {
-   "title": "15-jährige Hagenerin von Bus getroffen: Zeugen gesucht",
-   "prefix": "POL-HA",
-   "place": "Hagen-Mitte",
-   "teaser": "Auf dem Bergischen Ring wurde am Mittwoch (02.12.) eine 15-Jährige bei einem Unfall verletzt. Gegen 07.50 Uhr sei sie von einem Linienbus angefahren worden. Die Hagenerin schilderte, dass sie den Märkischen Ring an der Kreuzung …",
-   "source": "Polizei Hagen",
-   "published": "2026-12-03T10:01:29Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6402979"
-  },
-  {
-   "title": "Dreiste Ladendiebe vorläufig festgenommen",
-   "prefix": "POL-DN",
-   "place": "Jülich",
-   "teaser": "Nach einem Ladendiebstahl in der vorletzten Woche erkannte der Filialleiter eines Drogeriemarktes die bis dahin unerkannt flüchtigen Täter am gestrigen Tag wieder und informierte die Polizei. Den Beamten gelang kurz darauf die …",
-   "source": "Polizei Düren",
-   "published": "2026-12-03T10:00:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/8/6402975"
-  },
-  {
-   "title": "Zwei Verletzte nach Verkehrsunfall",
-   "prefix": "POL-DN",
-   "place": "Jülich",
-   "teaser": "Am gestrigen Mittwochmorgen (02.12.2026) ist es im Einmündungsbereich B55 / L213 in Höhe Welldorf zu einem Zusammenstoß zweier Pkw gekommen. Dabei wurde eine Person leicht verletzt. Gegen 07:20 Uhr befuhr eine 26-jährige …",
-   "source": "Polizei Düren",
-   "published": "2026-12-03T10:00:55Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/8/6402973"
-  },
-  {
-   "title": "Zeugensuche nach Raubdelikt am Dürener Bahnhof",
-   "prefix": "POL-DN",
-   "place": "Düren",
-   "teaser": "Am gestrigen Mittwochmorgen (02.12.2026) ist es am Dürener Hauptbahnhof zu einem Raubdelikt zum Nachteil eines 36-jährigen Mannes aus Jülich gekommen. Dem Mann wurde Bargeld entwendet. Er wurde bei der Tat schwer verletzt. Der …",
-   "source": "Polizei Düren",
-   "published": "2026-12-03T10:00:55Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/8/6402972"
-  },
-  {
-   "title": "Zeugensuche nach Einbruch",
-   "prefix": "POL-DN",
-   "place": "Düren",
-   "teaser": "Zwischen Dienstag (01.12.2026, 22:15 Uhr) und Mittwoch (02.12.2026, 03:00 Uhr) brachen bislang unbekannte Täter in ein industriell genutztes Gebäude in der Glashüttenstraße ein. Die Polizei bittet um Mithilfe. Mindestens ein …",
-   "source": "Polizei Düren",
-   "published": "2026-12-03T10:00:54Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/8/6402971"
-  },
-  {
-   "title": "Zwei schwerverletzte Personen nach einem Verkehrsunfall in Dortmund-Mengede",
-   "prefix": "POL-DO",
-   "place": "Dortmund",
-   "teaser": "Am Mittwochmorgen (2. Dezember) ereignete sich auf der Königsheide in Dortmund-Mengede ein Verkehrsunfall mit zwei beteiligten Pkw, bei dem beide Fahrzeugführer schwer verletzt wurden. Ersten Erkenntnissen zufolge …",
-   "source": "Polizei Dortmund",
-   "published": "2026-12-03T09:57:06Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/4971/6402960"
-  },
-  {
-   "title": "Unbekannte dringen in zwei Einfamilienhäuser ein",
-   "prefix": "POL-GM",
-   "place": "Marienheide",
-   "teaser": "In der Scharder Straße verschafften sich Einbrecher im Zeitraum zwischen Freitag (27. November) und Mittwoch (2. Dezember) gewaltsam Zutritt zu einem Einfamilienhaus. Sie schoben zunächst einen Rollladen hoch und hebelten …",
-   "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-03T09:55:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6402959"
+   "title": "Willich: Einbruch in Einfamilienhaus - Beute steht noch nicht fest",
+   "prefix": "POL-VIE",
+   "place": "Willich",
+   "teaser": "Zwischen Sonntag, 29. November, nachmittags, und Mittwochmittag haben Unbekannte in ein Einfamilienhaus am Lärchenweg in Willich eingebrochen. Sie zerstörten ein Fenster im rückwärtigen Bereich, gelangten so in das Haus und …",
+   "source": "Kreispolizeibehörde Viersen",
+   "published": "2026-12-03T15:13:11Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65857/6403435"
   }
  ]
 }
