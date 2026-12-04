@@ -1,8 +1,71 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-04T16:08:45Z",
+ "checked": "2026-12-04T23:11:18Z",
  "items": [
+  {
+   "title": "Verkehrsunfall mit Personenschaden / 26-Jährige verletzt",
+   "prefix": "POL-SI",
+   "place": "57223 Kreuztal",
+   "teaser": "Am Freitag, 04.12.2026, gegen 21:00 Uhr, befuhr eine 26-jährige Pkw-Fahrerin die B508, Marburger Straße, in Kreuztal Ferndorf, aus Richtung Hilchenbach, in Richtung Kreuztal Stadtmitte. Zeitgleich befuhr ein 56-jähriger …",
+   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
+   "published": "2026-12-04T21:26:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65854/6404241"
+  },
+  {
+   "title": "Feuer auf einem Balkon greift auf Wohnung über - Wohnung nicht mehr nutzbar",
+   "prefix": "FW-E",
+   "place": "Essen, 04.12.2026",
+   "teaser": "Am heutigen Freitagabend wurde die Feuerwehr Essen um 20:25 Uhr zu einem Brand in einem viergeschossigen Mehrfamilienreihenhaus am Schellingweg in Essen-Freisenbruch alarmiert. Beim Eintreffen der ersten Einsatzkräfte …",
+   "source": "Feuerwehr Essen",
+   "published": "2026-12-04T21:21:55Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6404240"
+  },
+  {
+   "title": "Fußgänger (60) von Pkw erfasst - schwer verletzt",
+   "prefix": "POL-BO",
+   "place": "Bochum",
+   "teaser": "Ein Fußgänger ist bei einem Verkehrsunfall in Bochum am Freitagvormittag, 4. Dezember, schwer verletzt worden. Nach bisherigem Kenntnisstand war eine 54-jährige Bochumerin gegen 11 Uhr mit ihrem Pkw auf dem Stadionring in Richtung …",
+   "source": "Polizei Bochum",
+   "published": "2026-12-04T20:07:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11530/6404234"
+  },
+  {
+   "title": "Verkehrsunfall auf der A31 - Feuerwehr Bottrop und Dorsten im Einsatz",
+   "prefix": "FW-BOT",
+   "place": "Bottrop",
+   "teaser": "Gegen 18:37 Uhr wurde die Feuerwehr Bottrop zu einem Verkehrsunfall auf der A31 in Fahrtrichtung Oberhausen im Bereich der Anschlussstelle 39 (Feldhausen) alarmiert. Aufgrund der zunächst unklaren Lage wurde neben der Feuerwehr …",
+   "source": "Feuerwehr Bottrop",
+   "published": "2026-12-04T19:45:50Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115891/6404231"
+  },
+  {
+   "title": "Gronau - Polizeieinsatz in Gronau - Tatverdächtiger festgenommen",
+   "prefix": "POL-BOR",
+   "place": "Gronau",
+   "teaser": "Durch einen 19-jährigen Gronauer wurde am Freitagvormittag über Socialmedia in einem Livestream-Video gepostet, einen Polizeibeamten töten zu wollen. In einem weiteren Livestream am gleichen Tag war er in der Innenstadt von Gronau …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-04T18:28:02Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6404226"
+  },
+  {
+   "title": "Frühe Bescherung | Höhenretter und Nikolaus besuchen die Kinderklinik am Lukaskrankenhaus",
+   "prefix": "FW-NE",
+   "place": "Neuss",
+   "teaser": "Zwei Tage vor Nikolaus waren die Höhenretter der Feuerwehr Neuss wieder in der Kinderklinik des Lukaskrankenhauses zu Besuch. Am Freitag, dem 4. Dezember 2026, seilten sie sich gegen 12:30 Uhr gemeinsam mit dem Nikolaus an der Fassade …",
+   "source": "Feuerwehr Neuss",
+   "published": "2026-12-04T17:45:46Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/122045/6404224"
+  },
+  {
+   "title": "Marl: Schüsse in Teestube - Tatverdächtiger mit Fotos gesucht",
+   "prefix": "POL-RE",
+   "place": "Recklinghausen",
+   "teaser": "Am 28. September kam es in Marl in einer Teestube zu einem schweren Raub mit Schusswaffen und Todesfolge durch mindestens vier männliche Tatverdächtige. Die Polizei sucht mit Fotos nach einen Mann, der ebenfalls als …",
+   "source": "Polizeipräsidium Recklinghausen",
+   "published": "2026-12-04T16:21:09Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/42900/6404215"
+  },
   {
    "title": "Verkehrskontrollen - zahlreiche Verstöße festgestellt",
    "prefix": "POL-MI",
@@ -74,69 +137,6 @@
    "source": "Polizei Bochum",
    "published": "2026-12-04T13:29:11Z",
    "link": "https://www.presseportal.de/blaulicht/pm/11530/6404133"
-  },
-  {
-   "title": "Polizei Gelsenkirchen beschlagnahmt tonnenweise Feuerwerkskörper",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Durch Einsatzkräfte der Gelsenkirchener Polizei sind am Mittwochmorgen, 2. Dezember 2026, gegen 9 Uhr, tonnenweise Feuerwerkskörper beschlagnahmt worden. Wie der Polizei und der Stadt Gelsenkirchen bekannt wurde, sollen aus …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-04T13:25:26Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6404131"
-  },
-  {
-   "title": "Bocholt / Kreis Borken - Vermisste Person",
-   "prefix": "POL-BOR",
-   "place": "Kreis Borken",
-   "teaser": "Aktuell fahndet die Polizei im Kreis Borken nach einer vermissten Person. Nähere Informationen sind hinterlegt im Fahndungsportal NRW, zu erreichen über diesen Link: https://polizei.nrw/fahndung/223840 Wer Hinweise zum …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-04T13:24:27Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6404130"
-  },
-  {
-   "title": "62-jähriger Fußgänger bei Zusammenstoß schwer verletzt",
-   "prefix": "POL-ME",
-   "place": "Mettmann",
-   "teaser": "Am frühen Freitagmorgen, 4. Dezember 2026, wurde ein 62-jähriger Fußgänger in Mettmann von einem Auto erfasst. Er wurde schwer verletzt in ein Krankenhaus gebracht. Das war nach bisherigen Erkenntnissen geschehen: Gegen 6:30 Uhr …",
-   "source": "Polizei Mettmann",
-   "published": "2026-12-04T13:23:22Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6404127"
-  },
-  {
-   "title": "Kreis Viersen: Nachricht in Chatgruppen verstört Eltern",
-   "prefix": "POL-VIE",
-   "place": "Kreis Viersen",
-   "teaser": "Seit Anfang dieser Woche bekommen viele Eltern - vor allem im Westen des Kreises - eine Nachricht, in der gewarnt wird, in dieser Woche seien Kinder vor Sportplätzen nach ihrem Training angesprochen worden. Auch an Schulen …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-04T13:21:05Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6404123"
-  },
-  {
-   "title": "Wermelskirchen - Polizei bittet um Zeugenhinweise",
-   "prefix": "POL-RBK",
-   "place": "Wermelskirchen",
-   "teaser": "Nach einem Vorfall in Wermelskirchen am späten Mittwochabend (02.12.), bittet die Polizei um Zeugenhinweise. Am 02.12.2026, gegen 23:10 Uhr, kam es in Wermelskirchen auf Höhe der Anschrift \"Andersen-Weg\" an der B51 zu einem …",
-   "source": "Polizei Rheinisch-Bergischer Kreis",
-   "published": "2026-12-04T13:10:46Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/62459/6404109"
-  },
-  {
-   "title": "261204-6: Drei Autos gestohlen - Zeugensuche",
-   "prefix": "POL-REK",
-   "place": "Rhein-Erft-Kreis",
-   "teaser": "Täter entwendeten drei Autos in zwei Städten Die Polizei Rhein-Erft-Kreis fahndet nach einem oder mehreren Unbekannten, die zwischen Mittwochabend (2. Dezember) und Donnerstagmorgen (3. Dezember) zwei Fiat Ducato in …",
-   "source": "Polizei Rhein-Erft-Kreis",
-   "published": "2026-12-04T13:08:12Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/10374/6404106"
-  },
-  {
-   "title": "Große Gefühle auf vier Beinen: Platzverweis für Mufflon",
-   "prefix": "POL-AC",
-   "place": "Monschau",
-   "teaser": "Wenn die Liebe ruft, kennt mancher offenbar kein Halten mehr. Das hat in der Nacht zu Freitag (04.12.26) ein wildes Mufflon in der Eifel bewiesen. Kurz vor 1 Uhr hatten Anwohner die Polizei Aachen alarmiert, weil es an ihrem Stall …",
-   "source": "Polizei Aachen",
-   "published": "2026-12-04T13:00:00Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11559/6404100"
   }
  ]
 }
