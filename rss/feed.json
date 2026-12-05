@@ -1,8 +1,53 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-05T13:32:26Z",
+ "checked": "2026-12-05T21:28:55Z",
  "items": [
+  {
+   "title": "Feuer auf Garagenhof - Feuerwehr verhindert weitere Brandausbreitung",
+   "prefix": "FW-E",
+   "place": "Essen, 05.12.2026",
+   "teaser": "Am heutigen Nachmittag wurde die Feuerwehr Essen um 14:06 Uhr zu einem Brandereignis auf der Bäuminghausstraße im Stadtteil Altenessen-Süd alarmiert. Bereits auf der Anfahrt war für die Einsatzkräfte eine massive …",
+   "source": "Feuerwehr Essen",
+   "published": "2026-12-05T20:05:35Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6404405"
+  },
+  {
+   "title": "Niederkrüchten-Heyen Frontalzusammenstoß zwischen PKW und Kleinlaster",
+   "prefix": "POL-VIE",
+   "place": "Niederkrüchten-Heyen",
+   "teaser": "Gegen 15:20 Uhr kam es auf der B221 in Niederkrüchten Heyen zu einem Frontalzusammenstoß zwischen einem PKW und einem Klein-LKW. Der PKW befuhr die B221, aus Richtung Niederkrüchten kommend in Fahrtrichtung Brüggen. …",
+   "source": "Kreispolizeibehörde Viersen",
+   "published": "2026-12-05T18:59:09Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65857/6404399"
+  },
+  {
+   "title": "Bocholt - Fahndung intensiviert",
+   "prefix": "POL-BOR",
+   "place": "Bocholt",
+   "teaser": "Die Polizei hat am heutigen Samstag, 05.12.2026, die Fahndung nach einer vermissten Person im Raum Bocholt-Barlo intensiviert. Hinzugezogene Kräfte einer Einsatzhundertschaft beteiligen sich derzeit daran, den Außenbereich …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-05T14:40:33Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6404384"
+  },
+  {
+   "title": "FW Düren: Zimmerbrand in Düren-Gürzenich - Feuerwehr rettet Katze",
+   "prefix": "",
+   "place": "Düren",
+   "teaser": "Am heutigen Samstag, wurde die Feuerwehr Düren gegen 12:33 Uhr zu einem gemeldeten Zimmerbrand in die Valencienner Straße im Ortsteil Gürzenich alarmiert. Zahlreiche Einsatzkräfte der Feuerwehr sowie ein Rettungswagen wurden zur …",
+   "source": "Feuerwehr Düren",
+   "published": "2026-12-05T14:15:59Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/134173/6404381"
+  },
+  {
+   "title": "Einparkversuch kläglich gescheitert",
+   "prefix": "POL-DN",
+   "place": "Linnich-Körrnzig",
+   "teaser": "Ein 39jähriger PKW-Fahrer aus Linnich wollte am Freitagnachmittag in eine Parkbucht in der Nähe seiner Wohnschrift einparken. Er fuhr von der Friedhofstraße in die Parkbucht und stieß gegen einen dortigen Zaun. Als er …",
+   "source": "Polizei Düren",
+   "published": "2026-12-05T13:51:38Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/8/6404377"
+  },
   {
    "title": "Kollision zwischen Auto und Lkw: vier Personen verletzt",
    "prefix": "POL-HA",
@@ -92,51 +137,6 @@
    "source": "Polizei Gütersloh",
    "published": "2026-12-05T07:33:21Z",
    "link": "https://www.presseportal.de/blaulicht/pm/23127/6404296"
-  },
-  {
-   "title": "Aggressiver Mann leistet Widerstand gegen Polizeibeamte",
-   "prefix": "POL-HA",
-   "place": "Hagen",
-   "teaser": "In der vergangenen Nacht kam es zu einem Polizeieinsatz, nachdem ein 44-jähriger Ukrainer unter erheblichem Alkoholeinfluss durch aggressives Verhalten gegenüber Passanten aufgefallen war. Als die alarmierten Polizeibeamten vor Ort …",
-   "source": "Polizei Hagen",
-   "published": "2026-12-05T07:31:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6404295"
-  },
-  {
-   "title": "Gefährliche Körperverletzung in Buer",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Am Freitag den 04.12.2026 gegen 11:56 Uhr traf der 15-jährige Gelsenkirchener im Bereich des Goldbergplatzes in Buer auf eine Gruppe Jugendlicher, die diesem vom Augenschein her bereits bekannt gewesen sei. Zunächst habe man …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-05T07:13:11Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6404289"
-  },
-  {
-   "title": "Versuchter Kioskeinbruch - Gullydeckel gegen Tür geworfen",
-   "prefix": "POL-EN",
-   "place": "Sprockhövel",
-   "teaser": "In der Nacht zum 05.12.2026 um 02:30 Uhr versuchten Unbekannte, in einen Kiosk an der Mittelstraße in Sprockhövel Haßlinghausen einzubrechen. Die Täter warfen einen Gullydeckel gegen die Scheibe der Eingangstür und lösten …",
-   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
-   "published": "2026-12-05T06:14:07Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12726/6404277"
-  },
-  {
-   "title": "Schwelm - Einbruch in Erdgeschosswohnung, Täter schlagen Scheibe ein",
-   "prefix": "POL-EN",
-   "place": "Schwelm",
-   "teaser": "Am Freitag, den 04.12.2026, zwischen 14.45 Uhr und 22.10 Uhr, drangen unbekannte Täter über einen Balkon in eine Erdgeschosswohnung in der Straßburger Straße ein. Hierzu schlugen sie die Balkontür ein und gelangten so in die …",
-   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
-   "published": "2026-12-05T06:06:52Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12726/6404274"
-  },
-  {
-   "title": "Brand im Keller eines Mehrfamilienhauses",
-   "prefix": "FW-MG",
-   "place": "Mönchengladbach-Holt, 05.12.2026, 01:34 Uhr, Fockestraße",
-   "teaser": "Gegen halb zwei meldete ein Bewohner eines Mehrfamilienhauses auf der Fockestraße einen leichten Brandgeruch im Treppenraum. Die daraufhin alarmierten Einsatzkräfte stellten beim …",
-   "source": "Feuerwehr Mönchengladbach",
-   "published": "2026-12-05T05:52:05Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115879/6404271"
   }
  ]
 }
