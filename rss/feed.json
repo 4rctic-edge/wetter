@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-05T04:16:55Z",
+ "checked": "2026-12-05T13:32:26Z",
  "items": [
   {
-   "title": "Fußgänger von Auto erfasst und tödlich verletzt",
-   "prefix": "POL-MI",
-   "place": "Hüllhorst",
-   "teaser": "(BT) Auf der B239 in Hüllhorst-Oberbauerschaft ereignete sich am Freitagnachmittag ein schwerer Verkehrsunfall, bei dem ein Fußgänger verstarb. Der 75-jährige Hüllhorster wurde gegen 17 Uhr an einer Ampel-Kreuzung von einem …",
-   "source": "Polizei Minden-Lübbecke",
-   "published": "2026-12-04T23:17:50Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43553/6404250"
+   "title": "Kollision zwischen Auto und Lkw: vier Personen verletzt",
+   "prefix": "POL-HA",
+   "place": "Hagen-Lennetal",
+   "teaser": "Im Lennetal kam es am Freitagnachmittag (04.12.2026) zu einem schweren Unfall zwischen einem Lkw und einem Opel Astra. Der Unfall ereignete sich gegen 16.30 Uhr auf der Dolomitstraße. Der 56-jährige Lkw-Fahrer war in …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-05T12:36:48Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6404367"
   },
   {
-   "title": "POL-W: W Strategische Fahndung im Wuppertaler Stadtgebiet - Gemeinsam für mehr Sicherheit",
+   "title": "Feuer in einer Holztrocknungsanlage",
+   "prefix": "POL-GT",
+   "place": "Gütersloh",
+   "teaser": "Gütersloh (FN) Am 05.12.2026 gegen 07:30 Uhr erhielt die Polizei Gütersloh Kenntnis von einem Brand in einer Holztrockungsanlage am Nottebrocksweg in Gütersloh. Zur Trocknung in einer Absetzmulde abgestelltes Holz geriet …",
+   "source": "Polizei Gütersloh",
+   "published": "2026-12-05T11:59:09Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/23127/6404361"
+  },
+  {
+   "title": "Mehrere Wohnwagen in Arnsberg aufgebrochen",
+   "prefix": "POL-HSK",
+   "place": "Arnsberg",
+   "teaser": "Im Zeitraum von Dienstag, den 01.12.2026 bis Freitag den 04.12.2026 wurden auf einem Wohnwagenstellplatz in der Straße \"Im Wiesengrund\" in Arnsberg-Oeventrop sechs Wohnwagen aufgebrochen. Die Wohnwagen wurden durch die Täter …",
+   "source": "Kreispolizeibehörde Hochsauerlandkreis",
+   "published": "2026-12-05T10:55:02Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65847/6404349"
+  },
+  {
+   "title": "Verkehrsunfall mit Personenschaden",
+   "prefix": "POL-HS",
+   "place": "Heinsberg-Unterbruch",
+   "teaser": "Am 05.12.2026 gegen 10:33 Uhr kam es in Heinsberg auf der Bundestraße 221 zwischen den Ortslagen Unterbruch und Orsbeck zu einem Verkehrsunfall im Begegnungsverkehr. Durch den Verkehrsunfall wurden mehrere Personen …",
+   "source": "Kreispolizeibehörde Heinsberg",
+   "published": "2026-12-05T10:36:08Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65845/6404342"
+  },
+  {
+   "title": "Ortsteil Eschen - Wohnungsbrand in Mehrfamilienhaus und Containerbrand",
+   "prefix": "FW-PL",
+   "place": "Plettenberg",
+   "teaser": "Zu einem Wohnungsbrand wurde die Feuerwehr Plettenberg am Freitagabend, 4. Dezember 2026, um 21:36 Uhr in die Straße Im Erlenkamp im Ortsteil Eiringhausen alarmiert. Beim Eintreffen der ersten Einsatzkräfte bot sich eine …",
+   "source": "Feuerwehr Plettenberg",
+   "published": "2026-12-05T09:47:46Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116600/6404333"
+  },
+  {
+   "title": "POL-W: SG Randalierer in Solingen sorgt für Einsatz von Spezialeinheiten",
    "prefix": "POL-W",
    "place": "Wuppertal",
-   "teaser": "Die Polizei Wuppertal hat am heutigen Freitag (04.12.2026) zwischen 15:00 Uhr und 23:00 Uhr in den Innstadtbereichen von Barmen und Elberfeld großangelegte Kontrollen durchgeführt. Mit Hilfe der von Polizeipräsident Markus …",
+   "teaser": "Samstagmorgen (05.12.2026), gegen 06:00 Uhr alarmierten Anwohner die Polizei wegen eines Randalierers am Lohdenberg in Solingen. Ein 41-Jähriger, der augenscheinlich unter dem erheblichen Einfluss verschiedenster Betäubungsmittel …",
    "source": "Polizei Wuppertal",
-   "published": "2026-12-04T22:53:02Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11811/6404248"
+   "published": "2026-12-05T09:44:02Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11811/6404332"
   },
   {
-   "title": "Zwei Einsätze für die Feuerwehr am Freitag",
+   "title": "Kind bei Verkehrsunfall in Scholven verletzt",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Zu einer Kollision zwischen einem Auto und einem vierjährigen Kind kam es am Freitag, 4. Dezember 2026, auf der Feldhauser Straße. Der 27-jährige Vater war mit seinem Kind auf dem Gehweg der Feldhauser Straße unterwegs. …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-05T09:19:42Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6404328"
+  },
+  {
+   "title": "Lage-Billinghausen. Schwerer Verkehrsunfall fordert ein Todesopfer.",
+   "prefix": "POL-LIP",
+   "place": "Lippe",
+   "teaser": "Am Freitag (04.12.2026) gegen 18:05 Uhr kam es auf dem \"Hellweg\" zu einem tragischen Verkehrsunfall, bei dem ein Fahrzeugführer getötet und fünf weitere Personen schwer verletzt wurden. Ein 21jähriger Detmolder befuhr mit seinem …",
+   "source": "Polizei Lippe",
+   "published": "2026-12-05T08:41:38Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12727/6404319"
+  },
+  {
+   "title": "Feuerwehr löscht Mülleimer",
    "prefix": "FW-EN",
-   "place": "Ennepetal",
-   "teaser": "Die Feuerwehr Ennepetal wurde am Freitag, den 04.12.2026 zu zwei Einsätzen alarmiert. Um 07:27 Uhr wurde die Hauptwache mit dem Meldebild \"Person hinter Tür\" in den Falkenweg alarmiert. Beim Eintreffen hat die betroffene Person …",
-   "source": "Feuerwehr Ennepetal",
-   "published": "2026-12-04T22:49:28Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/69780/6404247"
+   "place": "Sprockhövel",
+   "teaser": "Am Freitag brannte gegen 20.55 Uhr ein Mülleimer am Busbahnhof am Nikolaus-Groß-Platz. Die Einsatzkräfte der freiwilligen Feuerwehr Sprockhövel löschten den Brand. An den weiteren Mülleimern auf dem Busbahnhof konnten …",
+   "source": "Feuerwehr Sprockhövel",
+   "published": "2026-12-05T08:31:17Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69788/6404315"
   },
   {
-   "title": "Verkehrsunfall mit Personenschaden / 26-Jährige verletzt",
-   "prefix": "POL-SI",
-   "place": "57223 Kreuztal",
-   "teaser": "Am Freitag, 04.12.2026, gegen 21:00 Uhr, befuhr eine 26-jährige Pkw-Fahrerin die B508, Marburger Straße, in Kreuztal Ferndorf, aus Richtung Hilchenbach, in Richtung Kreuztal Stadtmitte. Zeitgleich befuhr ein 56-jähriger …",
-   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
-   "published": "2026-12-04T21:26:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65854/6404241"
+   "title": "Brand in einem Mehrfamilienhaus",
+   "prefix": "POL-GT",
+   "place": "Gütersloh",
+   "teaser": "Rheda- Wiedenbrück (FN) Am 05.12.2026 wurde der Feuerwehr gegen 02:40 Uhr der Brand eines Mehrfamilienhauses in Rheda, Wilhelmstrasse 2 gemeldet. Vor Ort konnten die Hausbewohner angetroffen werden. Nach ersten Ermittlungen kam …",
+   "source": "Polizei Gütersloh",
+   "published": "2026-12-05T07:33:21Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/23127/6404296"
   },
   {
-   "title": "Feuer auf einem Balkon greift auf Wohnung über - Wohnung nicht mehr nutzbar",
-   "prefix": "FW-E",
-   "place": "Essen, 04.12.2026",
-   "teaser": "Am heutigen Freitagabend wurde die Feuerwehr Essen um 20:25 Uhr zu einem Brand in einem viergeschossigen Mehrfamilienreihenhaus am Schellingweg in Essen-Freisenbruch alarmiert. Beim Eintreffen der ersten Einsatzkräfte …",
-   "source": "Feuerwehr Essen",
-   "published": "2026-12-04T21:21:55Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/56893/6404240"
+   "title": "Aggressiver Mann leistet Widerstand gegen Polizeibeamte",
+   "prefix": "POL-HA",
+   "place": "Hagen",
+   "teaser": "In der vergangenen Nacht kam es zu einem Polizeieinsatz, nachdem ein 44-jähriger Ukrainer unter erheblichem Alkoholeinfluss durch aggressives Verhalten gegenüber Passanten aufgefallen war. Als die alarmierten Polizeibeamten vor Ort …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-05T07:31:41Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6404295"
   },
   {
-   "title": "Fußgänger (60) von Pkw erfasst - schwer verletzt",
-   "prefix": "POL-BO",
-   "place": "Bochum",
-   "teaser": "Ein Fußgänger ist bei einem Verkehrsunfall in Bochum am Freitagvormittag, 4. Dezember, schwer verletzt worden. Nach bisherigem Kenntnisstand war eine 54-jährige Bochumerin gegen 11 Uhr mit ihrem Pkw auf dem Stadionring in Richtung …",
-   "source": "Polizei Bochum",
-   "published": "2026-12-04T20:07:25Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11530/6404234"
+   "title": "Gefährliche Körperverletzung in Buer",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Am Freitag den 04.12.2026 gegen 11:56 Uhr traf der 15-jährige Gelsenkirchener im Bereich des Goldbergplatzes in Buer auf eine Gruppe Jugendlicher, die diesem vom Augenschein her bereits bekannt gewesen sei. Zunächst habe man …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-05T07:13:11Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6404289"
   },
   {
-   "title": "Verkehrsunfall auf der A31 - Feuerwehr Bottrop und Dorsten im Einsatz",
-   "prefix": "FW-BOT",
-   "place": "Bottrop",
-   "teaser": "Gegen 18:37 Uhr wurde die Feuerwehr Bottrop zu einem Verkehrsunfall auf der A31 in Fahrtrichtung Oberhausen im Bereich der Anschlussstelle 39 (Feldhausen) alarmiert. Aufgrund der zunächst unklaren Lage wurde neben der Feuerwehr …",
-   "source": "Feuerwehr Bottrop",
-   "published": "2026-12-04T19:45:50Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115891/6404231"
+   "title": "Versuchter Kioskeinbruch - Gullydeckel gegen Tür geworfen",
+   "prefix": "POL-EN",
+   "place": "Sprockhövel",
+   "teaser": "In der Nacht zum 05.12.2026 um 02:30 Uhr versuchten Unbekannte, in einen Kiosk an der Mittelstraße in Sprockhövel Haßlinghausen einzubrechen. Die Täter warfen einen Gullydeckel gegen die Scheibe der Eingangstür und lösten …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-05T06:14:07Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6404277"
   },
   {
-   "title": "Gronau - Polizeieinsatz in Gronau - Tatverdächtiger festgenommen",
-   "prefix": "POL-BOR",
-   "place": "Gronau",
-   "teaser": "Durch einen 19-jährigen Gronauer wurde am Freitagvormittag über Socialmedia in einem Livestream-Video gepostet, einen Polizeibeamten töten zu wollen. In einem weiteren Livestream am gleichen Tag war er in der Innenstadt von Gronau …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-04T18:28:02Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6404226"
+   "title": "Schwelm - Einbruch in Erdgeschosswohnung, Täter schlagen Scheibe ein",
+   "prefix": "POL-EN",
+   "place": "Schwelm",
+   "teaser": "Am Freitag, den 04.12.2026, zwischen 14.45 Uhr und 22.10 Uhr, drangen unbekannte Täter über einen Balkon in eine Erdgeschosswohnung in der Straßburger Straße ein. Hierzu schlugen sie die Balkontür ein und gelangten so in die …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-05T06:06:52Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6404274"
   },
   {
-   "title": "Frühe Bescherung | Höhenretter und Nikolaus besuchen die Kinderklinik am Lukaskrankenhaus",
-   "prefix": "FW-NE",
-   "place": "Neuss",
-   "teaser": "Zwei Tage vor Nikolaus waren die Höhenretter der Feuerwehr Neuss wieder in der Kinderklinik des Lukaskrankenhauses zu Besuch. Am Freitag, dem 4. Dezember 2026, seilten sie sich gegen 12:30 Uhr gemeinsam mit dem Nikolaus an der Fassade …",
-   "source": "Feuerwehr Neuss",
-   "published": "2026-12-04T17:45:46Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/122045/6404224"
-  },
-  {
-   "title": "Marl: Schüsse in Teestube - Tatverdächtiger mit Fotos gesucht",
-   "prefix": "POL-RE",
-   "place": "Recklinghausen",
-   "teaser": "Am 28. September kam es in Marl in einer Teestube zu einem schweren Raub mit Schusswaffen und Todesfolge durch mindestens vier männliche Tatverdächtige. Die Polizei sucht mit Fotos nach einen Mann, der ebenfalls als …",
-   "source": "Polizeipräsidium Recklinghausen",
-   "published": "2026-12-04T16:21:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/42900/6404215"
-  },
-  {
-   "title": "Verkehrskontrollen - zahlreiche Verstöße festgestellt",
-   "prefix": "POL-MI",
-   "place": "Bad Oeynhausen",
-   "teaser": "(DM) Der Verkehrsdienst der Polizei führte Donnerstag Verkehrskontrollen im Stadtgebiet von Bad Oeynhausen durch. Insgesamt waren 14 Polizeibeamtinnen und Polizeibeamte an drei Kontrollstandorten im Einsatz. Im Bereich des …",
-   "source": "Polizei Minden-Lübbecke",
-   "published": "2026-12-04T14:26:48Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43553/6404182"
-  },
-  {
-   "title": "E-Scooter-Fahrerin leicht verletzt - beteiligte Autofahrerin gesucht",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "MK / Bielefeld - Schildesche - An der Einmündung Engersche Straße und der Straße An der Stiftskirche soll die Fahrerin eines E-Scooters am Freitag, 04.12.2026, wegen eines abbiegenden Autos leicht verletzt worden sein. Die …",
-   "source": "Polizei Bielefeld",
-   "published": "2026-12-04T14:16:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6404175"
-  },
-  {
-   "title": "Haltern am See/ Oer-Erkenschwick: Zeugen nach Einbrüchen gesucht",
-   "prefix": "POL-RE",
-   "place": "Recklinghausen",
-   "teaser": "Haltern am See: Nach einem Einbruch an der Kantstraße bittet die Polizei um Hinweise. Nach bisherigen Ermittlungen kletterten die Einbrecher auf ein Carport eines Reihenendhauses. Anschließend hebelten sie ein Fenster im …",
-   "source": "Polizeipräsidium Recklinghausen",
-   "published": "2026-12-04T13:51:05Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/42900/6404154"
-  },
-  {
-   "title": "Gladbeck: Fahndung - Tatverdächtiger nach gefährlicher Körperverletzung gesucht",
-   "prefix": "POL-RE",
-   "place": "Recklinghausen",
-   "teaser": "Die Polizei bittet um Mithilfe bei der Suche nach einem Tatverdächtigen. Der Mann soll gemeinsam mit weiteren Tatverdächtigen einen 48-Jährigen aus Gladbeck mit Schlägen und Tritten verletzt haben. Das Foto des …",
-   "source": "Polizeipräsidium Recklinghausen",
-   "published": "2026-12-04T13:49:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/42900/6404153"
-  },
-  {
-   "title": "Beinahe-Zusammenstoß von Transporter und Linienbus - Polizei sucht eine möglicherweise verletzte Frau und weitere Zeugen",
-   "prefix": "POL-MS",
-   "place": "Münster",
-   "teaser": "Am Dienstag (01.12., 13:45 Uhr) ist es im Kreuzungsbereich Grevener Straße/ Friesenring zu einem Beinahe-Zusammenstoß zwischen einem Transporter und einem Linienbus gekommen. Dabei wurde mindestens ein weiblicher Fahrgast des …",
-   "source": "Polizei Münster",
-   "published": "2026-12-04T13:41:43Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11187/6404144"
+   "title": "Brand im Keller eines Mehrfamilienhauses",
+   "prefix": "FW-MG",
+   "place": "Mönchengladbach-Holt, 05.12.2026, 01:34 Uhr, Fockestraße",
+   "teaser": "Gegen halb zwei meldete ein Bewohner eines Mehrfamilienhauses auf der Fockestraße einen leichten Brandgeruch im Treppenraum. Die daraufhin alarmierten Einsatzkräfte stellten beim …",
+   "source": "Feuerwehr Mönchengladbach",
+   "published": "2026-12-05T05:52:05Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115879/6404271"
   }
  ]
 }
