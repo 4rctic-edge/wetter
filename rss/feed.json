@@ -1,8 +1,35 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-04T23:11:18Z",
+ "checked": "2026-12-05T04:16:55Z",
  "items": [
+  {
+   "title": "Fußgänger von Auto erfasst und tödlich verletzt",
+   "prefix": "POL-MI",
+   "place": "Hüllhorst",
+   "teaser": "(BT) Auf der B239 in Hüllhorst-Oberbauerschaft ereignete sich am Freitagnachmittag ein schwerer Verkehrsunfall, bei dem ein Fußgänger verstarb. Der 75-jährige Hüllhorster wurde gegen 17 Uhr an einer Ampel-Kreuzung von einem …",
+   "source": "Polizei Minden-Lübbecke",
+   "published": "2026-12-04T23:17:50Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43553/6404250"
+  },
+  {
+   "title": "POL-W: W Strategische Fahndung im Wuppertaler Stadtgebiet - Gemeinsam für mehr Sicherheit",
+   "prefix": "POL-W",
+   "place": "Wuppertal",
+   "teaser": "Die Polizei Wuppertal hat am heutigen Freitag (04.12.2026) zwischen 15:00 Uhr und 23:00 Uhr in den Innstadtbereichen von Barmen und Elberfeld großangelegte Kontrollen durchgeführt. Mit Hilfe der von Polizeipräsident Markus …",
+   "source": "Polizei Wuppertal",
+   "published": "2026-12-04T22:53:02Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11811/6404248"
+  },
+  {
+   "title": "Zwei Einsätze für die Feuerwehr am Freitag",
+   "prefix": "FW-EN",
+   "place": "Ennepetal",
+   "teaser": "Die Feuerwehr Ennepetal wurde am Freitag, den 04.12.2026 zu zwei Einsätzen alarmiert. Um 07:27 Uhr wurde die Hauptwache mit dem Meldebild \"Person hinter Tür\" in den Falkenweg alarmiert. Beim Eintreffen hat die betroffene Person …",
+   "source": "Feuerwehr Ennepetal",
+   "published": "2026-12-04T22:49:28Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69780/6404247"
+  },
   {
    "title": "Verkehrsunfall mit Personenschaden / 26-Jährige verletzt",
    "prefix": "POL-SI",
@@ -110,33 +137,6 @@
    "source": "Polizei Münster",
    "published": "2026-12-04T13:41:43Z",
    "link": "https://www.presseportal.de/blaulicht/pm/11187/6404144"
-  },
-  {
-   "title": "Verkehrsunfallflucht auf der Neuen Straße",
-   "prefix": "POL-MK",
-   "place": "Menden",
-   "teaser": "Zwischen Dienstag, 1. Dezember 2026, 17.30 Uhr, und Mittwoch, 2. Dezember 2026, 11 Uhr, wurde auf der Neuen Straße in Höhe der Hausnummer 26 ein abgestellter weißer Wohnwagen der Marke Bürstner beschädigt. Nach bisherigen …",
-   "source": "Kreispolizeibehörde Märkischer Kreis",
-   "published": "2026-12-04T13:38:24Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65850/6404138"
-  },
-  {
-   "title": "Feierliche Spendenübergabe der Erlöse aus dem Blaulichtlauf 2026 im Polizeipräsidium",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Der Schirmherr des Gelsenkirchener Blaulichtlaufs, Polizeipräsident Ingo Dudenhausen, lud am Donnerstag, 3. Dezember 2026, Vertreterinnen und Vertreter des 13. Blaulichtlaufs Gelsenkirchen ins Polizeipräsidium ein und …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-04T13:29:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6404134"
-  },
-  {
-   "title": "Wohnungs-Einbruchs-Radar - das Polizeipräsidium Bochum informiert wieder über die Verteilung der Wohnungseinbrüche",
-   "prefix": "POL-BO",
-   "place": "Bochum, Herne, Witten",
-   "teaser": "\"Wohnung sichern, aufmerksam sein, ,110' wählen!\" Das sind die entscheidenden Handlungsempfehlungen für alle Bürgerinnen und Bürger im Kampf gegen die Wohnungseinbrecher. Die Polizei Bochum möchte, dass sich die …",
-   "source": "Polizei Bochum",
-   "published": "2026-12-04T13:29:11Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11530/6404133"
   }
  ]
 }
