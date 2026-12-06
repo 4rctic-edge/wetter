@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-06T02:32:55Z",
+ "checked": "2026-12-06T10:51:20Z",
  "items": [
   {
-   "title": "Brand in Lagerhalle an der Hanielstraße - Feuerwehr verhindert Brandausbreitung",
-   "prefix": "FW-BO",
-   "place": "Bochum",
-   "teaser": "Am Samstagabend, 5. Dezember, kam es gegen 21:30 Uhr zu einem Brand in einer Lagerhalle an der Hanielstraße. Verletzt wurde niemand. Die Feuerwehr war mit einem Großaufgebot vor Ort und konnte eine Brandausbreitung auf die gesamte …",
-   "source": "Feuerwehr Bochum",
-   "published": "2026-12-05T22:31:45Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115868/6404416"
+   "title": "Brandgeruch im Gebäude - Feuerwehr verhindert Ausbreitung",
+   "prefix": "FW-EN",
+   "place": "Breckerfeld",
+   "teaser": "Datum: 05.12.2026/ Uhrzeit: 20:45 Uhr/ Dauer: ca. 1 Stunde/ Einsatzstelle: Schulstraße/ Einheiten: Löschzug Breckerfeld, Löschgruppe Delle, Löschgruppe Zurstraße/ Rettungsdienst/ Polizei/ Bericht (rw/hb): Am Samstagabend kam …",
+   "source": "Freiwillige Feuerwehr Breckerfeld",
+   "published": "2026-12-06T10:10:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69791/6404584"
   },
   {
-   "title": "Feuer auf Garagenhof - Feuerwehr verhindert weitere Brandausbreitung",
-   "prefix": "FW-E",
-   "place": "Essen, 05.12.2026",
-   "teaser": "Am heutigen Nachmittag wurde die Feuerwehr Essen um 14:06 Uhr zu einem Brandereignis auf der Bäuminghausstraße im Stadtteil Altenessen-Süd alarmiert. Bereits auf der Anfahrt war für die Einsatzkräfte eine massive …",
-   "source": "Feuerwehr Essen",
-   "published": "2026-12-05T20:05:35Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/56893/6404405"
+   "title": "Attraktive und sichere Innenstadt zur Weihnachtszeit - Polizeilicher Verkehrseinsatz am zweiten Adventssamstag",
+   "prefix": "POL-D",
+   "place": "Düsseldorf",
+   "teaser": "Samstag, 05. Dezember 2026, 10:00 - 22:00 Am Samstag vor dem Zweiten Advent war bereits ab Eröffnung des Weihnachtsmarktes ein kontinuierlicher Anstieg an Besucherinnen und Besucher zu verzeichnen. Das Verkehrsaufkommen stieg um …",
+   "source": "Polizei Düsseldorf",
+   "published": "2026-12-06T10:05:38Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/13248/6404583"
   },
   {
-   "title": "Niederkrüchten-Heyen Frontalzusammenstoß zwischen PKW und Kleinlaster",
-   "prefix": "POL-VIE",
-   "place": "Niederkrüchten-Heyen",
-   "teaser": "Gegen 15:20 Uhr kam es auf der B221 in Niederkrüchten Heyen zu einem Frontalzusammenstoß zwischen einem PKW und einem Klein-LKW. Der PKW befuhr die B221, aus Richtung Niederkrüchten kommend in Fahrtrichtung Brüggen. …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-05T18:59:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6404399"
+   "title": "Mit Linienbus kollidiert: Alkoholisierter Fahrradfahrer (58) schwerverletzt im Krankenhaus",
+   "prefix": "POL-BO",
+   "place": "Herne",
+   "teaser": "In der Nacht zu Sonntag, 6. Dezember, ist es in Herne-Sodingen zu einem Verkehrsunfall gekommen. Ein Fahrradfahrer (58, aus Herne) wurde schwerverletzt ins Krankenhaus gebracht. Nach bisherigen Erkenntnissen befuhr ein Linienbus der …",
+   "source": "Polizei Bochum",
+   "published": "2026-12-06T09:18:23Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11530/6404572"
   },
   {
-   "title": "Bocholt - Fahndung intensiviert",
+   "title": "Portemonnaie aus Handtasche gestohlen",
+   "prefix": "POL-GM",
+   "place": "Gummersbach",
+   "teaser": "Eine 80-jährige Gummersbacherin kaufte am Samstagvormittag (5. Dezember) in Gummersbach ein. Gegen 11:15 Uhr bezahlte sie noch einen Kaffee. Eine halbe Stunde später stellte sie fest, dass ihre Geldbörse aus ihrer Handtasche …",
+   "source": "Kreispolizeibehörde Oberbergischer Kreis",
+   "published": "2026-12-06T09:05:03Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65843/6404565"
+  },
+  {
+   "title": "Zigaretten aus Supermarkt gestohlen",
+   "prefix": "POL-GM",
+   "place": "Bergneustadt",
+   "teaser": "In der Nacht von Freitag auf Samstag (4./5. Dezember) brachen Unbekannte in einen Supermarkt in der Stadionstraße ein. Die Unbekannten hatten eine Seitentür und eine Bürotür aufgehebelt. Sie entkamen mit mehreren …",
+   "source": "Kreispolizeibehörde Oberbergischer Kreis",
+   "published": "2026-12-06T09:05:00Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65843/6404564"
+  },
+  {
+   "title": "Zwei Einbrüche in Mietwohnungen",
+   "prefix": "POL-GM",
+   "place": "Wiehl",
+   "teaser": "In der Bahnhofstraße verschafften sich Unbekannte Zutritt zu zwei Mietwohnungen eines Mehrfamilienhauses. Zwischen 17:30 Uhr am Samstag (5. Dezember) und drei Uhr am Sonntag öffneten die Einbrecher gewaltsam die Wohnungstüren. Aus …",
+   "source": "Kreispolizeibehörde Oberbergischer Kreis",
+   "published": "2026-12-06T09:00:03Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65843/6404555"
+  },
+  {
+   "title": "Einbruch in Einfamilienhaus",
+   "prefix": "POL-GM",
+   "place": "Marienheide",
+   "teaser": "Zwischen 21:30 Uhr und 21:45 Uhr am Mittwoch (2. Dezember) verschafften sich Unbekannte Zugang zu einem Einfamilienhaus in der Nähe der Haubergstraße. Eine Bewohnerin hörte ein Poltern aus dem Heizraum. Als sie nachschaute, …",
+   "source": "Kreispolizeibehörde Oberbergischer Kreis",
+   "published": "2026-12-06T09:00:00Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65843/6404554"
+  },
+  {
+   "title": "Nächtliches Treffen endet in körperlicher Auseinandersetzung",
+   "prefix": "POL-EU",
+   "place": "Euskirchen",
+   "teaser": "Eine 18-jährige verabredete sich am 05.12.2026 gegen 03.30 Uhr mit einer 19-jährigen in einem Park in Euskirchen. Das Treffen nahm hierbei eine wohl nicht gewünschte Entwicklung, welche in einem handgreiflichen Streit …",
+   "source": "Kreispolizeibehörde Euskirchen",
+   "published": "2026-12-06T08:52:20Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65841/6404549"
+  },
+  {
+   "title": "Verkehrskontrolle entwickelt sich unerwartet",
+   "prefix": "POL-EU",
+   "place": "Euskirchen",
+   "teaser": "Am 04.12.2026 gegen 19.15 Uhr beachsichtige eine Polizeistreife eine verdächtige Person auf einem Elektrofahrzeug zu kontrollieren. Die Person entzog sich jedoch der Kontrolle durch Flucht. Im Rahmen von anschließenden …",
+   "source": "Kreispolizeibehörde Euskirchen",
+   "published": "2026-12-06T08:51:33Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65841/6404545"
+  },
+  {
+   "title": "Randalierer wird Ingewahrsam genommen",
+   "prefix": "POL-EU",
+   "place": "Weilerswist - Großvernich",
+   "teaser": "Eine 22-jährige, männliche Person war fußläufig am 05.12.2026 gegen 01.30 Uhr auf der Trierer Straße in Weilerswist - Großvernich unterwegs. Hierbei warf er gezielt Pflastersteine auf Hauswände, Briefkästen …",
+   "source": "Kreispolizeibehörde Euskirchen",
+   "published": "2026-12-06T08:50:28Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65841/6404542"
+  },
+  {
+   "title": "Gronau - Einbrecher ergreift die Flucht",
+   "prefix": "POL-BOR",
+   "place": "Gronau",
+   "teaser": "Tatort: Gronau, Weidenstraße; Tatzeit: 05.12.2026, zwischen 22.40 Uhr und 22.55 Uhr; Das war ein Schock: Unbekannte verschafften sich gewaltsam Zutritt zu einem Wohnhaus an der Weidenstraße in Gronau. Im Schlafzimmer trafen sie auf …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-06T08:41:16Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6404537"
+  },
+  {
+   "title": "Gronau - In Wohnhaus eingebrochen",
+   "prefix": "POL-BOR",
+   "place": "Gronau",
+   "teaser": "Tatort: Gronau, Uferblick; Tatzeit: 05.12.2026, zwischen 15.30 Uhr und 23.00 Uhr; In ein Einfamilienhaus eingedrungen sind Unbekannte am Samstag in Gronau. Die Einbrecher verschafften sich zwischen 15.30 Uhr und 23.00 Uhr gewaltsam …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-06T08:40:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6404536"
+  },
+  {
+   "title": "Bocholt - Einbrecher entwenden Schmuck",
    "prefix": "POL-BOR",
    "place": "Bocholt",
-   "teaser": "Die Polizei hat am heutigen Samstag, 05.12.2026, die Fahndung nach einer vermissten Person im Raum Bocholt-Barlo intensiviert. Hinzugezogene Kräfte einer Einsatzhundertschaft beteiligen sich derzeit daran, den Außenbereich …",
+   "teaser": "Tatort: Bocholt, Margeritenweg; Tatzeit: 05.12.2026, zwischen 17.40 Uhr und 23.50 Uhr; Im gesamten Haus standen Schubladen und Schränke offen. Einbrecher waren gewaltsam in das Gebäude am Margeritenweg in Bocholt eingedrungen und …",
    "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-05T14:40:33Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6404384"
+   "published": "2026-12-06T08:39:46Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6404535"
   },
   {
-   "title": "FW Düren: Zimmerbrand in Düren-Gürzenich - Feuerwehr rettet Katze",
-   "prefix": "",
-   "place": "Düren",
-   "teaser": "Am heutigen Samstag, wurde die Feuerwehr Düren gegen 12:33 Uhr zu einem gemeldeten Zimmerbrand in die Valencienner Straße im Ortsteil Gürzenich alarmiert. Zahlreiche Einsatzkräfte der Feuerwehr sowie ein Rettungswagen wurden zur …",
-   "source": "Feuerwehr Düren",
-   "published": "2026-12-05T14:15:59Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/134173/6404381"
+   "title": "Bocholt-Mussum - Einbruch in Wohnhaus",
+   "prefix": "POL-BOR",
+   "place": "Bocholt-Mussum",
+   "teaser": "Tatort: Bocholt-Mussum, Kiebitzweg; Tatzeit: 05.12.2026, zwischen 17.20 Uhr und 20.15 Uhr; In ein Einfamilienhaus eingedrungen sind Unbekannte am Samstag im Bocholter Ortsteil Mussum. Die Einbrecher verschafften sich zwischen …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-06T08:38:42Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6404534"
   },
   {
-   "title": "Einparkversuch kläglich gescheitert",
-   "prefix": "POL-DN",
-   "place": "Linnich-Körrnzig",
-   "teaser": "Ein 39jähriger PKW-Fahrer aus Linnich wollte am Freitagnachmittag in eine Parkbucht in der Nähe seiner Wohnschrift einparken. Er fuhr von der Friedhofstraße in die Parkbucht und stieß gegen einen dortigen Zaun. Als er …",
-   "source": "Polizei Düren",
-   "published": "2026-12-05T13:51:38Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/8/6404377"
-  },
-  {
-   "title": "Kollision zwischen Auto und Lkw: vier Personen verletzt",
-   "prefix": "POL-HA",
-   "place": "Hagen-Lennetal",
-   "teaser": "Im Lennetal kam es am Freitagnachmittag (04.12.2026) zu einem schweren Unfall zwischen einem Lkw und einem Opel Astra. Der Unfall ereignete sich gegen 16.30 Uhr auf der Dolomitstraße. Der 56-jährige Lkw-Fahrer war in …",
-   "source": "Polizei Hagen",
-   "published": "2026-12-05T12:36:48Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6404367"
-  },
-  {
-   "title": "Feuer in einer Holztrocknungsanlage",
-   "prefix": "POL-GT",
-   "place": "Gütersloh",
-   "teaser": "Gütersloh (FN) Am 05.12.2026 gegen 07:30 Uhr erhielt die Polizei Gütersloh Kenntnis von einem Brand in einer Holztrockungsanlage am Nottebrocksweg in Gütersloh. Zur Trocknung in einer Absetzmulde abgestelltes Holz geriet …",
-   "source": "Polizei Gütersloh",
-   "published": "2026-12-05T11:59:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/23127/6404361"
-  },
-  {
-   "title": "Mehrere Wohnwagen in Arnsberg aufgebrochen",
-   "prefix": "POL-HSK",
-   "place": "Arnsberg",
-   "teaser": "Im Zeitraum von Dienstag, den 01.12.2026 bis Freitag den 04.12.2026 wurden auf einem Wohnwagenstellplatz in der Straße \"Im Wiesengrund\" in Arnsberg-Oeventrop sechs Wohnwagen aufgebrochen. Die Wohnwagen wurden durch die Täter …",
-   "source": "Kreispolizeibehörde Hochsauerlandkreis",
-   "published": "2026-12-05T10:55:02Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65847/6404349"
-  },
-  {
-   "title": "Verkehrsunfall mit Personenschaden",
-   "prefix": "POL-HS",
-   "place": "Heinsberg-Unterbruch",
-   "teaser": "Am 05.12.2026 gegen 10:33 Uhr kam es in Heinsberg auf der Bundestraße 221 zwischen den Ortslagen Unterbruch und Orsbeck zu einem Verkehrsunfall im Begegnungsverkehr. Durch den Verkehrsunfall wurden mehrere Personen …",
-   "source": "Kreispolizeibehörde Heinsberg",
-   "published": "2026-12-05T10:36:08Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65845/6404342"
-  },
-  {
-   "title": "Ortsteil Eschen - Wohnungsbrand in Mehrfamilienhaus und Containerbrand",
-   "prefix": "FW-PL",
-   "place": "Plettenberg",
-   "teaser": "Zu einem Wohnungsbrand wurde die Feuerwehr Plettenberg am Freitagabend, 4. Dezember 2026, um 21:36 Uhr in die Straße Im Erlenkamp im Ortsteil Eiringhausen alarmiert. Beim Eintreffen der ersten Einsatzkräfte bot sich eine …",
-   "source": "Feuerwehr Plettenberg",
-   "published": "2026-12-05T09:47:46Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116600/6404333"
-  },
-  {
-   "title": "POL-W: SG Randalierer in Solingen sorgt für Einsatz von Spezialeinheiten",
-   "prefix": "POL-W",
-   "place": "Wuppertal",
-   "teaser": "Samstagmorgen (05.12.2026), gegen 06:00 Uhr alarmierten Anwohner die Polizei wegen eines Randalierers am Lohdenberg in Solingen. Ein 41-Jähriger, der augenscheinlich unter dem erheblichen Einfluss verschiedenster Betäubungsmittel …",
-   "source": "Polizei Wuppertal",
-   "published": "2026-12-05T09:44:02Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11811/6404332"
-  },
-  {
-   "title": "Kind bei Verkehrsunfall in Scholven verletzt",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Zu einer Kollision zwischen einem Auto und einem vierjährigen Kind kam es am Freitag, 4. Dezember 2026, auf der Feldhauser Straße. Der 27-jährige Vater war mit seinem Kind auf dem Gehweg der Feldhauser Straße unterwegs. …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-05T09:19:42Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6404328"
-  },
-  {
-   "title": "Lage-Billinghausen. Schwerer Verkehrsunfall fordert ein Todesopfer.",
-   "prefix": "POL-LIP",
-   "place": "Lippe",
-   "teaser": "Am Freitag (04.12.2026) gegen 18:05 Uhr kam es auf dem \"Hellweg\" zu einem tragischen Verkehrsunfall, bei dem ein Fahrzeugführer getötet und fünf weitere Personen schwer verletzt wurden. Ein 21jähriger Detmolder befuhr mit seinem …",
-   "source": "Polizei Lippe",
-   "published": "2026-12-05T08:41:38Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12727/6404319"
-  },
-  {
-   "title": "Feuerwehr löscht Mülleimer",
-   "prefix": "FW-EN",
-   "place": "Sprockhövel",
-   "teaser": "Am Freitag brannte gegen 20.55 Uhr ein Mülleimer am Busbahnhof am Nikolaus-Groß-Platz. Die Einsatzkräfte der freiwilligen Feuerwehr Sprockhövel löschten den Brand. An den weiteren Mülleimern auf dem Busbahnhof konnten …",
-   "source": "Feuerwehr Sprockhövel",
-   "published": "2026-12-05T08:31:17Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/69788/6404315"
+   "title": "Groß Reken - In Einfamilienhaus eingebrochen",
+   "prefix": "POL-BOR",
+   "place": "Reken",
+   "teaser": "Tatort: Groß Reken, An der Senke; Tatzeit: 04.12.2026, zwischen 16.30 Uhr und 18.15 Uhr; In ein Einfamilienhaus eingebrochen sind bislang unbekannte Täter in Groß Reken. Die Einbrecher drangen über eine Terrassentür in das …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-06T08:37:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6404533"
   }
  ]
 }
