@@ -1,8 +1,17 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-05T21:28:55Z",
+ "checked": "2026-12-06T02:32:55Z",
  "items": [
+  {
+   "title": "Brand in Lagerhalle an der Hanielstraße - Feuerwehr verhindert Brandausbreitung",
+   "prefix": "FW-BO",
+   "place": "Bochum",
+   "teaser": "Am Samstagabend, 5. Dezember, kam es gegen 21:30 Uhr zu einem Brand in einer Lagerhalle an der Hanielstraße. Verletzt wurde niemand. Die Feuerwehr war mit einem Großaufgebot vor Ort und konnte eine Brandausbreitung auf die gesamte …",
+   "source": "Feuerwehr Bochum",
+   "published": "2026-12-05T22:31:45Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6404416"
+  },
   {
    "title": "Feuer auf Garagenhof - Feuerwehr verhindert weitere Brandausbreitung",
    "prefix": "FW-E",
@@ -128,15 +137,6 @@
    "source": "Feuerwehr Sprockhövel",
    "published": "2026-12-05T08:31:17Z",
    "link": "https://www.presseportal.de/blaulicht/pm/69788/6404315"
-  },
-  {
-   "title": "Brand in einem Mehrfamilienhaus",
-   "prefix": "POL-GT",
-   "place": "Gütersloh",
-   "teaser": "Rheda- Wiedenbrück (FN) Am 05.12.2026 wurde der Feuerwehr gegen 02:40 Uhr der Brand eines Mehrfamilienhauses in Rheda, Wilhelmstrasse 2 gemeldet. Vor Ort konnten die Hausbewohner angetroffen werden. Nach ersten Ermittlungen kam …",
-   "source": "Polizei Gütersloh",
-   "published": "2026-12-05T07:33:21Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/23127/6404296"
   }
  ]
 }
