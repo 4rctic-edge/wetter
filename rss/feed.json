@@ -1,8 +1,71 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-06T18:56:29Z",
+ "checked": "2026-12-07T00:47:45Z",
  "items": [
+  {
+   "title": "Rauchentwicklung durch brennende Kaminverkleidung",
+   "prefix": "FW-DT",
+   "place": "Detmold",
+   "teaser": "Am heutigen Abend um 18:20 Uhr wurden das hauptamtliche Personal sowie die Einheit Süd unter dem Einsatzstichwort \"Feuer 2 - Kaminbrand\" in die Straße \"In der Steinbreite\" im Ortsteil Heiligenkirchen / Schling alarmiert. Dem Notruf …",
+   "source": "Feuerwehr Detmold",
+   "published": "2026-12-06T22:10:28Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116239/6404707"
+  },
+  {
+   "title": "Jugendfeuerwehr Detmold-Nord erhält Großspende",
+   "prefix": "FW-DT",
+   "place": "Detmold",
+   "teaser": "Der Förderverein Freiwillige Feuerwehr in Brokhausen e.V. übergibt der Jugendfeuerwehr des Löschzuges Detmold-Nord einen Feuerwehr-Anhänger und 30 Paar Sicherheitsschuhe. Große Freude bei den Mitgliedern der Jugendfeuerwehr …",
+   "source": "Feuerwehr Detmold",
+   "published": "2026-12-06T22:08:33Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116239/6404706"
+  },
+  {
+   "title": "Kaminbrand in Bliedinghausen/Feuer greift auf Dachkonstruktion über",
+   "prefix": "FW-RS",
+   "place": "Remscheid",
+   "teaser": "Am heutigen Sonntag, dem 6. Dezember 2026, bemerkte die Besatzung eines Rettungswagens der Berufsfeuerwehr gegen 16:45 Uhr eine Rauchentwicklung im Bereich der Burger Straße. Bei einer unverzüglich eingeleiteten Erkundung …",
+   "source": "Feuerwehr Remscheid",
+   "published": "2026-12-06T21:53:41Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115882/6404704"
+  },
+  {
+   "title": "Brennender Adventskranz - Rauchwarnmelder und aufmerksame Nachbarn verhindern Schlimmeres",
+   "prefix": "FW-E",
+   "place": "Essen, 06.12.2026",
+   "teaser": "Am heutigen Abend, 06.12.2026, wurde die Feuerwehr Essen um 19:30 Uhr zu ausgelösten Rauchwarnmeldern in einem Mehrfamilienhaus auf der Bruchstraße im Stadtteil Essen-Stoppenberg alarmiert. Aufmerksame Nachbarn hatten das …",
+   "source": "Feuerwehr Essen",
+   "published": "2026-12-06T20:06:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6404694"
+  },
+  {
+   "title": "Dachstuhlbrand in der Hossenhauser Straße - Feuerwehr im Großeinsatz",
+   "prefix": "FW-SG",
+   "place": "Solingen",
+   "teaser": "Am späten Nachmittag kam es im Bereich der Hossenhauser Straße zu einem Brand in einem Dachstuhl. Beim Eintreffen der ersten Einsatzkräfte hatte sich das Feuer bereits so weit ausgebreitet, dass die Dachhaut des Gebäudes …",
+   "source": "Feuerwehr Solingen",
+   "published": "2026-12-06T19:50:09Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115884/6404692"
+  },
+  {
+   "title": "FW Dörentrup: Erneuter Hallenbrand bei einem Entsorgungsbetrieb in Humfeld - Feuerwehr verhindert Ausbreitung des Feuers",
+   "prefix": "",
+   "place": "Dörentrup",
+   "teaser": "Am frühen Sonntagmorgen um 06.10 Uhr wurde die Feuerwehr Dörentrup zu einem Brand auf dem Betriebsgelände eines Abfallentsorgungsunternehmens an der Industriestraße in Humfeld alarmiert. In einer Lagerhalle waren dort …",
+   "source": "Feuerwehr Dörentrup",
+   "published": "2026-12-06T18:54:23Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/179920/6404686"
+  },
+  {
+   "title": "Polizeibilanz nach Fußballeinsatz - Ausschreitungen überschatten Revierderby",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Das Revierderby in Gelsenkirchen am Sonntag, 6. Dezember 2026, zwischen dem FC Schalke 04 und Borussia Dortmund wurde im Vorfeld bereits als Hochrisiko-Spiel eingestuft und erforderte einen polizeilichen Großeinsatz in der …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-06T18:46:23Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6404685"
+  },
   {
    "title": "Freiwillige Feuerwehr bestohlen",
    "prefix": "POL-KLE",
@@ -74,69 +137,6 @@
    "source": "Feuerwehr Heiligenhaus",
    "published": "2026-12-06T13:05:13Z",
    "link": "https://www.presseportal.de/blaulicht/pm/116231/6404647"
-  },
-  {
-   "title": "Fußgänger bei Verkehrsunfall schwer verletzt",
-   "prefix": "POL-ME",
-   "place": "Velbert",
-   "teaser": "In Velbert ist am Samstagabend (5. Dezember 2026) ein 84 Jahre alter Fußgänger bei einem Verkehrsunfall von einem Auto angefahren und hierbei schwer verletzt worden. Nach dem derzeitigen Stand der Ermittlungen und nach Angabe eines …",
-   "source": "Polizei Mettmann",
-   "published": "2026-12-06T12:28:38Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6404643"
-  },
-  {
-   "title": "Stadtmitte - Räuberischer Diebstahl auf Kö - Tatverdächtiger entwendet hochwertige Brillengestelle und wird von Polizei gestellt - Festnahme",
-   "prefix": "POL-D",
-   "place": "Düsseldorf",
-   "teaser": "Tatzeit: Samstag, 05. Dezember 2026, 11:25 Uhr Dank einer schnell eingeleiteten Fahndung nahmen Polizisten der Polizeiinspektion Mitte gestern einen Mann fest, der zuvor mutmaßlich zwei hochwertige Brillen in einem Geschäft …",
-   "source": "Polizei Düsseldorf",
-   "published": "2026-12-06T11:47:13Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/13248/6404625"
-  },
-  {
-   "title": "Ausgelöste Brandmeldeanlage am Samstag",
-   "prefix": "FW-EN",
-   "place": "Wetter (Ruhr)",
-   "teaser": "Die Löscheinheiten Wengern, Esborn und Alt-Wetter wurden am gestrigen Samstag um 14:28 Uhr zu einer ausgelösten Brandmeldeanlage eines Industriebetriebes in das Industriegebiet \"Heringhäuser Feld\" alarmiert. Die Kräfte …",
-   "source": "Feuerwehr Wetter (Ruhr)",
-   "published": "2026-12-06T11:35:00Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/69783/6404621"
-  },
-  {
-   "title": "Kellerbrand in Dortmund-Kirchderne",
-   "prefix": "FW-DO",
-   "place": "Dortmund",
-   "teaser": "Am Samstagabend, dem 5. Dezember 2026, wurde die Feuerwehr Dortmund gegen 19:35 Uhr zu einem Kellerbrand in den Vrydagweg im Stadtteil Kirchderne alarmiert. Beim Eintreffen der ersten Einsatzkräfte wurden diese durch die Bewohner …",
-   "source": "Feuerwehr Dortmund",
-   "published": "2026-12-06T10:44:05Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115869/6404599"
-  },
-  {
-   "title": "Essen: Autofahrer flieht vor Polizei und beschädigt parkende Wagen - Zeugenaufruf",
-   "prefix": "POL-E",
-   "place": "Essen",
-   "teaser": "45145 E.-Holsterhausen: Am Samstagabend (5. Dezember) wollte sich der Fahrer eines Kleinwagens an der Kreuzung Münchener Str. / Martin-Luther-Str. einer Polizeikontrolle entziehen. Während der Flucht vor der Polizei beschädigte er …",
-   "source": "Polizei Essen",
-   "published": "2026-12-06T10:26:22Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11562/6404591"
-  },
-  {
-   "title": "Brandgeruch im Gebäude - Feuerwehr verhindert Ausbreitung",
-   "prefix": "FW-EN",
-   "place": "Breckerfeld",
-   "teaser": "Datum: 05.12.2026/ Uhrzeit: 20:45 Uhr/ Dauer: ca. 1 Stunde/ Einsatzstelle: Schulstraße/ Einheiten: Löschzug Breckerfeld, Löschgruppe Delle, Löschgruppe Zurstraße/ Rettungsdienst/ Polizei/ Bericht (rw/hb): Am Samstagabend kam …",
-   "source": "Freiwillige Feuerwehr Breckerfeld",
-   "published": "2026-12-06T10:10:29Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/69791/6404584"
-  },
-  {
-   "title": "Attraktive und sichere Innenstadt zur Weihnachtszeit - Polizeilicher Verkehrseinsatz am zweiten Adventssamstag",
-   "prefix": "POL-D",
-   "place": "Düsseldorf",
-   "teaser": "Samstag, 05. Dezember 2026, 10:00 - 22:00 Am Samstag vor dem Zweiten Advent war bereits ab Eröffnung des Weihnachtsmarktes ein kontinuierlicher Anstieg an Besucherinnen und Besucher zu verzeichnen. Das Verkehrsaufkommen stieg um …",
-   "source": "Polizei Düsseldorf",
-   "published": "2026-12-06T10:05:38Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/13248/6404583"
   }
  ]
 }
