@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-07T00:47:45Z",
+ "checked": "2026-12-07T09:07:49Z",
  "items": [
   {
-   "title": "Rauchentwicklung durch brennende Kaminverkleidung",
-   "prefix": "FW-DT",
-   "place": "Detmold",
-   "teaser": "Am heutigen Abend um 18:20 Uhr wurden das hauptamtliche Personal sowie die Einheit Süd unter dem Einsatzstichwort \"Feuer 2 - Kaminbrand\" in die Straße \"In der Steinbreite\" im Ortsteil Heiligenkirchen / Schling alarmiert. Dem Notruf …",
-   "source": "Feuerwehr Detmold",
-   "published": "2026-12-06T22:10:28Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116239/6404707"
+   "title": "Senden, Waldenburger Weg / Wohnungseinbruch - Zeugen gesucht!",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Bislang unbekannte Täter brachen am Freitag (04.12.2026), in der Zeit von 18.05 Uhr bis 22.20 Uhr, in ein Einfamilienhaus am Waldenburger Weg in Senden ein. Zuvor hebelten sie ein rückwärtig gelegenes Fenster auf und gelangten so …",
+   "source": "Polizei Coesfeld",
+   "published": "2026-12-07T08:36:19Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6404841"
   },
   {
-   "title": "Jugendfeuerwehr Detmold-Nord erhält Großspende",
-   "prefix": "FW-DT",
-   "place": "Detmold",
-   "teaser": "Der Förderverein Freiwillige Feuerwehr in Brokhausen e.V. übergibt der Jugendfeuerwehr des Löschzuges Detmold-Nord einen Feuerwehr-Anhänger und 30 Paar Sicherheitsschuhe. Große Freude bei den Mitgliedern der Jugendfeuerwehr …",
-   "source": "Feuerwehr Detmold",
-   "published": "2026-12-06T22:08:33Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116239/6404706"
+   "title": "Dülmen, L611/ Alkoholisiert Unfall verursacht",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Eine 22-jährige Autofahrerin aus Reken verlor am Samstag (5.12.2026) die Kontrolle über das Auto. Gegen 06:15 Uhr war sie auf der L611 in Richtung Coesfeld unterwegs, als sie von der Straße abkam. Das Auto stieß mit einer …",
+   "source": "Polizei Coesfeld",
+   "published": "2026-12-07T08:34:37Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6404836"
   },
   {
-   "title": "Kaminbrand in Bliedinghausen/Feuer greift auf Dachkonstruktion über",
-   "prefix": "FW-RS",
-   "place": "Remscheid",
-   "teaser": "Am heutigen Sonntag, dem 6. Dezember 2026, bemerkte die Besatzung eines Rettungswagens der Berufsfeuerwehr gegen 16:45 Uhr eine Rauchentwicklung im Bereich der Burger Straße. Bei einer unverzüglich eingeleiteten Erkundung …",
-   "source": "Feuerwehr Remscheid",
-   "published": "2026-12-06T21:53:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115882/6404704"
+   "title": "Graffiti-Sprayer in Dortmund-Wambel gestellt: Aufmerksame Zeugin führt Polizei auf die Spur eines 17-Jährigen",
+   "prefix": "POL-DO",
+   "place": "Dortmund",
+   "teaser": "Polizisten stellten in der Nacht zum Sonntag (06.12.) einen Tatverdächtigen nach Farbschmierereien an der Fassade eines Geschäfts am Wambeler Hellweg in Dortmund-Wambel. Eine aufmerksame Zeugin meldete gegen 00:30 …",
+   "source": "Polizei Dortmund",
+   "published": "2026-12-07T08:31:43Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/4971/6404830"
   },
   {
-   "title": "Brennender Adventskranz - Rauchwarnmelder und aufmerksame Nachbarn verhindern Schlimmeres",
+   "title": "BMW prallt gegen Baum",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "FR / Bielefeld / Vilsendorf - In der Nacht von Sonntag, 06.12.2026, auf Montag, kollidierte ein BMW-Fahrer mit einem Baum an der Vilsendorfer Straße. Die drei Insassen erlitten leichte Verletzungen, am Auto entstand ein …",
+   "source": "Polizei Bielefeld",
+   "published": "2026-12-07T08:12:19Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6404810"
+  },
+  {
+   "title": "Xanten - Einbruch in eine Bäckerei / Polizei sucht Zeugen",
+   "prefix": "POL-WES",
+   "place": "Xanten",
+   "teaser": "Unbekannte Täter sind in der Zeit von Sonntag (12:30 Uhr) bis Montag (03:55 Uhr) in eine Bäckereifiliale an der Kalkarer Straße eingebrochen. Ein Zeitungsbote hatte heute Morgen gegen 03:55 Uhr eine offenstehende Tür zu einer …",
+   "source": "Kreispolizeibehörde Wesel",
+   "published": "2026-12-07T08:05:49Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65858/6404804"
+  },
+  {
+   "title": "Rücknahme einer Vermisstenfahndung - Muck Maurice L. wohlbehalten nach Hause zurückgekehrt",
+   "prefix": "POL-HA",
+   "place": "Hagen",
+   "teaser": "Der seit Mittwochmittag vermisste 20-jährige Muck Maurice L. ist in der Nacht auf Samstag (05.12.2026) eigenständig und wohlbehalten zur elterlichen Wohnung zurückgekehrt. Die Öffentlichkeitsfahndung wird hiermit zurückgenommen. …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-07T07:51:36Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6404780"
+  },
+  {
+   "title": "Dülmen, Hausdülmen, An der Heide/ Versuchter Einbruch",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "In Hausdülmen gelang es Unbekannten an der Straße An der Heide am Samstag (5.12.2026) nicht, in ein Haus einzubrechen. Zwischen 16:00 Uhr und 18:15 Uhr wollten die Täter über die Garage in das Haus gelangen. Die Polizei in …",
+   "source": "Polizei Coesfeld",
+   "published": "2026-12-07T07:49:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6404779"
+  },
+  {
+   "title": "Dülmen, Buldern, Weseler Straße/ Zeugen nach Vandalismus gesucht",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Die Polizei in Dülmen sucht weitere Zeugen nach einem Vandalismus am Samstag (5.12.2026) vor dem Spieker in Buldern. Unbekannte entwurzelten einen Jungbaum, rissen Holzpfosten aus dem Boden und beschädigten einen Mülleimer. Zudem …",
+   "source": "Polizei Coesfeld",
+   "published": "2026-12-07T07:43:57Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6404776"
+  },
+  {
+   "title": "Essen: E-Scooter-Fahrer fährt Fußgängerin an und flüchtet - Zeugen gesucht",
+   "prefix": "POL-E",
+   "place": "Essen",
+   "teaser": "45130 E.-Rüttenscheid: Am Samstagabend (5. Dezember) fuhr ein bislang unbekannter E-Scooter-Fahrer auf der Alfredstraße eine 66-jährige Fußgängerin an und flüchtete anschließend. Die Polizei sucht Zeugen. Gegen 19:30 Uhr …",
+   "source": "Polizei Essen",
+   "published": "2026-12-07T07:35:00Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11562/6404773"
+  },
+  {
+   "title": "Dülmen, Lüdinghauser Straße/ Zeugen nach Auseinandersetzung gesucht",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Drei Männer gerieten am Samstag (5.12.2026) am Kirchplatz der St. Viktor Kirche in Streit. Gegen 03:50 Uhr attackierten zwei Unbekannte daraufhin einen 33-jährigen Dülmener. Medizinische Betreuung lehnte er ab. Die Polizei in …",
+   "source": "Polizei Coesfeld",
+   "published": "2026-12-07T07:24:11Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6404769"
+  },
+  {
+   "title": "Küchenbrand in Mehrfamilienhaus - Feuerwehr rettet lebensgefährlich verletzte Frau aus verrauchter Wohnung",
    "prefix": "FW-E",
-   "place": "Essen, 06.12.2026",
-   "teaser": "Am heutigen Abend, 06.12.2026, wurde die Feuerwehr Essen um 19:30 Uhr zu ausgelösten Rauchwarnmeldern in einem Mehrfamilienhaus auf der Bruchstraße im Stadtteil Essen-Stoppenberg alarmiert. Aufmerksame Nachbarn hatten das …",
+   "place": "Essen, 07.12.2026",
+   "teaser": "In der vergangenen Nacht wurde die Feuerwehr Essen um 02:22 Uhr zu einem gemeldeten Brand in einem Mehrfamilienhaus in der Ripshorster Straße in Essen-Dellwig alarmiert. Bewohner des Gebäudes hatten der Leitstelle von …",
    "source": "Feuerwehr Essen",
-   "published": "2026-12-06T20:06:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/56893/6404694"
+   "published": "2026-12-07T07:23:59Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6404768"
   },
   {
-   "title": "Dachstuhlbrand in der Hossenhauser Straße - Feuerwehr im Großeinsatz",
-   "prefix": "FW-SG",
-   "place": "Solingen",
-   "teaser": "Am späten Nachmittag kam es im Bereich der Hossenhauser Straße zu einem Brand in einem Dachstuhl. Beim Eintreffen der ersten Einsatzkräfte hatte sich das Feuer bereits so weit ausgebreitet, dass die Dachhaut des Gebäudes …",
-   "source": "Feuerwehr Solingen",
-   "published": "2026-12-06T19:50:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115884/6404692"
+   "title": "26-Jähriger nach Unfallflucht gestellt - Führerschein sichergestellt",
+   "prefix": "POL-SO",
+   "place": "Geseke",
+   "teaser": "In der Nacht zum Sonntag (06.12.2026) ereignete sich auf der Störmeder Straße in Geseke ein Verkehrsunfall. Zeugen beobachteten einen gelbem Renault, der mit unsicherer Fahrweise die Störmeder Straße in Richtung Geseke befuhr. …",
+   "source": "Kreispolizeibehörde Soest",
+   "published": "2026-12-07T07:19:21Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65855/6404763"
   },
   {
-   "title": "FW Dörentrup: Erneuter Hallenbrand bei einem Entsorgungsbetrieb in Humfeld - Feuerwehr verhindert Ausbreitung des Feuers",
-   "prefix": "",
-   "place": "Dörentrup",
-   "teaser": "Am frühen Sonntagmorgen um 06.10 Uhr wurde die Feuerwehr Dörentrup zu einem Brand auf dem Betriebsgelände eines Abfallentsorgungsunternehmens an der Industriestraße in Humfeld alarmiert. In einer Lagerhalle waren dort …",
-   "source": "Feuerwehr Dörentrup",
-   "published": "2026-12-06T18:54:23Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/179920/6404686"
+   "title": "Dülmen, Nordlandwehr/ Einbruch",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "An der Nordlandwehr sind Unbekannte am Montag (7.12.2026) in eine Gastronomie eingebrochen. Gegen 3:00 Uhr beobachtete ein Zeuge zwei flüchtende Personen. Zuvor hatten die Täter ein Fenster aufgebrochen, um ins Innere zu gelangen. …",
+   "source": "Polizei Coesfeld",
+   "published": "2026-12-07T07:17:06Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6404761"
   },
   {
-   "title": "Polizeibilanz nach Fußballeinsatz - Ausschreitungen überschatten Revierderby",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Das Revierderby in Gelsenkirchen am Sonntag, 6. Dezember 2026, zwischen dem FC Schalke 04 und Borussia Dortmund wurde im Vorfeld bereits als Hochrisiko-Spiel eingestuft und erforderte einen polizeilichen Großeinsatz in der …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-06T18:46:23Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6404685"
+   "title": "Dülmen, Rorup, Empter Weg/ Einbruch",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Drei unbekannte Männer sind am Sonntag (06.12.2026) am Empter Weg in Rorup in eine Firma eingebrochen. Zwischen 02:40 Uhr und 03:00 Uhr schlugen die Täter eine Scheibe ein, um ins Innere zu gelangen. Ob etwas entwendet wurde, ist …",
+   "source": "Polizei Coesfeld",
+   "published": "2026-12-07T07:06:43Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6404759"
   },
   {
-   "title": "Freiwillige Feuerwehr bestohlen",
-   "prefix": "POL-KLE",
-   "place": "Uedem-Keppeln",
-   "teaser": "Am Samstag 05.12.2026 in der Zeit von 02:15 Uhr bis 09:00 Uhr brachen unbekannte Täter in das Gerätehaus der Freiwilligen Feuerwehr an der Rosenstraße in Uedem-Keppel ein. Aus einem dort abgestellten Feuerwehrfahrzeug wurde …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-06T17:24:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6404680"
-  },
-  {
-   "title": "Kleinbrand im Hinterhof eines Mehrfamilienhauses in Wuppertal",
-   "prefix": "FW-W",
-   "place": "Wuppertal",
-   "teaser": "Am Sonntag, 6. Dezember 2026, kam es gegen 10:20 Uhr in der Spitzenstraße zu einem Brand im Hinterhof eines Mehrfamilienhauses. Unter einer Überdachung brannte eine Restmülltonne vollständig aus. Die zuerst eintreffenden …",
-   "source": "Feuerwehr Wuppertal",
-   "published": "2026-12-06T16:18:27Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115885/6404676"
-  },
-  {
-   "title": "Flingern - Kollision zweier Fahrzeuge eines Fahrdienstvermittlers - Pkw prallt gegen Mauer - Fahrer schwer verletzt",
-   "prefix": "POL-D",
-   "place": "Düsseldorf",
-   "teaser": "Unfallzeit: Samstag, 05. Dezember 2026, 17:38 Uhr Schwer verletzt wurde gestern ein 38 Jahre alter Mönchengladbacher, der aufgrund eines Unfalls gegen die Begrenzung eines U-Bahn-Abgangs gefahren war. Ein 32-jähriger Fahrer aus …",
-   "source": "Polizei Düsseldorf",
-   "published": "2026-12-06T16:06:31Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/13248/6404674"
-  },
-  {
-   "title": "Versuchter Einbruch in Herne - Polizei sucht Zeugen",
-   "prefix": "POL-BO",
-   "place": "Herne",
-   "teaser": "Nach einem Einbruchsversuch in Herne am Samstagmittag, 5. Dezember, sucht die Polizei Zeugen. Gegen 12.05 Uhr versuchten zwei unbekannte Täter, sich Zutritt zu einer Wohnung in einem Mehrfamilienhaus am Koßmanns Hof zu verschaffen. …",
-   "source": "Polizei Bochum",
-   "published": "2026-12-06T15:59:04Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11530/6404670"
-  },
-  {
-   "title": "Kellerbrand in Mehrfamilienhaus auf der Hauptstraße - sieben Personen und eine Katze über Drehleitern gerettet",
-   "prefix": "FW-SG",
-   "place": "Solingen",
-   "teaser": "Am Sonntag, 06.12.2026, wurde die Feuerwehr Solingen um 10:34 Uhr zu einem Kellerbrand auf der Hauptstraße alarmiert. Bereits beim Eintreffen der ersten Einsatzkräfte drang dichter schwarzer Rauch aus den Kellerlichtschächten …",
-   "source": "Feuerwehr Solingen",
-   "published": "2026-12-06T15:46:38Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115884/6404668"
-  },
-  {
-   "title": "Nikolauswochenende hält auch für den Kölner Zoll am Flughafen eine Überraschung bereit / Rund 56 Kilogramm Drogen mit einem Straßenverkaufswert von mehr als einer Million Euro sichergestellt",
-   "prefix": "HZA-K",
-   "place": "Köln",
-   "teaser": "Rund 56 Kilogramm Drogen mit einem Straßenverkaufswert von mehr als einer Million Euro, hat der Kölner Zoll allein am Nikolauswochenende (05. - 06.12.) in 25 Paketsendungen am Flughafen sichergestellt. \"Während fast 19 Kilogramm …",
-   "source": "Hauptzollamt Köln",
-   "published": "2026-12-06T14:58:52Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/121251/6404663"
-  },
-  {
-   "title": "Bonn-Röttgen: 77-jähriger Fahrradfahrer nach Sturz auf Waldweg verstorben",
-   "prefix": "POL-BN",
-   "place": "Bonn",
-   "teaser": "Ein 77-jähriger Fahrradfahrer ist am Sonntagmittag (06.12.2026) nach einem Alleinunfall auf einem Waldweg im Kottenforst verstorben. Nach Zeugenaussagen war der Senior gegen 12:07 Uhr auf seinem Fahrrad auf dem Waldweg (Villiper Allee) …",
-   "source": "Polizei Bonn",
-   "published": "2026-12-06T14:12:14Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/7304/6404656"
-  },
-  {
-   "title": "FW-Heiligenhaus: Feuerwehr Heiligenhaus blickt auf das vergangene Jahr 2026 zurück",
-   "prefix": "",
-   "place": "Heiligenhaus",
-   "teaser": "Am Freitag, den 04.12.2026 blickte die Feuerwehr Heiligenhaus mit vielen geladenen Gästen aus der Stadtverwaltung und Rat, den Hilfsorganisationen und den Angehörigen der Feuerwehr auf das vergangene Jahr 2026 zurück. …",
-   "source": "Feuerwehr Heiligenhaus",
-   "published": "2026-12-06T13:05:13Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116231/6404647"
+   "title": "Voerde - Polizei bittet um Zeugenhinweise nach Pkw-Diebstahl",
+   "prefix": "POL-WES",
+   "place": "Voerde",
+   "teaser": "In der Zeit vom 02.12.26, 12:00 Uhr, bis 04.12.26, 07:20 Uhr, entwendeten bislang unbekannte Personen einen Pkw auf dem Grafenweg. Der Pkw parkte dort auf einem Garagenhof. Bei dem entwendeten Fahrzeug handelt es sich um einen grauen …",
+   "source": "Kreispolizeibehörde Wesel",
+   "published": "2026-12-07T07:03:00Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65858/6404757"
   }
  ]
 }
