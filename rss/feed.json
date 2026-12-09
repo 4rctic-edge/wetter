@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-09T04:22:55Z",
+ "checked": "2026-12-09T18:07:00Z",
  "items": [
   {
-   "title": "FW Ratingen: Schlussmeldung: Brand in Hochhaus am Berliner Platz gelöscht - Gebäude vorerst nicht nutzbar",
-   "prefix": "",
-   "place": "Ratingen",
-   "teaser": "Die Feuerwehr hat den Brand in einem Hochhaus am Berliner Platz in Ratingen-West gelöscht. Im Anschluss werden derzeit alle Wohnungen erneut kontrolliert, um sicherzustellen, dass sich keine Personen oder Tiere mehr im Gebäude …",
-   "source": "Feuerwehr Ratingen",
-   "published": "2026-12-09T00:15:11Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70701/6406396"
+   "title": "Brand am Bahnhofsgebäude führt zu Einschränkungen im Bus- und Bahnverkehr",
+   "prefix": "FW-BN",
+   "place": "Bonn",
+   "teaser": "Am heutigen Mittwoch um 13:23 Uhr wurde der Leitstelle von Feuerwehr und Rettungsdienst eine Rauchentwicklung am U-Bahnhof Ramersdorf in der Oberkasseler Straße gemeldet. Weitere Notrufe deuteten darauf hin, dass die Rauchentwicklung …",
+   "source": "Feuerwehr und Rettungsdienst Bonn",
+   "published": "2026-12-09T17:06:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115888/6407134"
   },
   {
-   "title": "Wohnungsbrand in der Bochumer Innenstadt",
+   "title": "FW Dinslaken: Mehrere Einsätze am Mittwoch",
+   "prefix": "",
+   "place": "Dinslaken",
+   "teaser": "Am Mittwoch wurde die Feuerwehr bereits viermal alarmiert. Der erste Einsatz erfolgte um 10:00 Uhr und führte die Feuerwehr zu einer vermeintlichen Tierrettung. Noch vor dem Eintreffen des Hilfeleistungslöschfahrzeugs hatte sich …",
+   "source": "Feuerwehr Dinslaken",
+   "published": "2026-12-09T16:48:36Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116534/6407131"
+  },
+  {
+   "title": "Verkehrsunfall mit drei Fahrzeugen",
+   "prefix": "FW-BOT",
+   "place": "Bottrop",
+   "teaser": "Am heutigen Tag kam es auf der Kirchhellener Straße in Bottrop, in Höhe der Autobahnabfahrt der A2, zu einem Verkehrsunfall mit drei beteiligten Fahrzeugen. Nach ersten Erkenntnissen fuhr ein Pkw auf zwei vor einer Ampel stehenden …",
+   "source": "Feuerwehr Bottrop",
+   "published": "2026-12-09T16:28:24Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115891/6407126"
+  },
+  {
+   "title": "Jahrestreffen der Feuerwehr Kirchhundem: 158 Einsätze und wichtige Weichenstellungen für die Zukunft",
+   "prefix": "FW-OE",
+   "place": "Kirchhundem",
+   "teaser": "Beim Jahrestreffen der Freiwilligen Feuerwehr der Gemeinde Kirchhundem am 27. November in der Schützenhalle Marmecke standen der Jahresrückblick, die Entwicklung der Feuerwehr und anstehende Investitionen im Mittelpunkt. Zudem …",
+   "source": "Feuerwehr Kirchhundem",
+   "published": "2026-12-09T15:32:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116945/6407112"
+  },
+  {
+   "title": "Baum stürzt auf Oberleitung: Feuerwehr unterstützt bei Evakuierung einer S-Bahn",
    "prefix": "FW-BO",
    "place": "Bochum",
-   "teaser": "Am Dienstagabend kam es gegen 20:30 Uhr in der Unteren Markstraße zu einem schweren Wohnungsbrand, dessen Brandgeruch bis auf den Weihnachtsmarkt wahrnehmbar war. Die Brandsicherheitswache in der Weihnachtsmarkthütte der Feuerwehr …",
+   "teaser": "Am Mittwochnachmittag wurde die Feuerwehr Bochum gegen 14:00 Uhr zur Unterstützung der Deutschen Bahn auf die S-Bahnstrecke zwischen Bochum-Langendreer und Witten alarmiert. Dort war ein Baum auf eine Oberleitung gestürzt, wodurch …",
    "source": "Feuerwehr Bochum",
-   "published": "2026-12-08T23:19:52Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115868/6406394"
+   "published": "2026-12-09T15:11:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6407105"
   },
   {
-   "title": "FW Hünxe: Ausgelöste Brandmeldeanlage in Bucholtwelmen",
+   "title": "Steinfurt, Einbruch in Produktionshalle",
+   "prefix": "POL-ST",
+   "place": "Steinfurt",
+   "teaser": "In der Zeit von Dienstag (08.12.), 18.30 Uhr bis Mittwoch (09.12.), 05.20 Uhr sind Unbekannte in die Produktionshalle einer Firma an der Färbereistraße eingestiegen. Nach ersten Ermittlungen verschafften die Täter sich auf noch …",
+   "source": "Polizei Steinfurt",
+   "published": "2026-12-09T14:49:21Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43526/6407093"
+  },
+  {
+   "title": "Rheine, Glasfaserkabel durchtrennt",
+   "prefix": "POL-ST",
+   "place": "Rheine",
+   "teaser": "Unbekannte haben an der Lindenstraße in der Zeit von Dienstag (08.12.), 16.00 Uhr bis Mittwoch (09.12.), 07.30 Uhr ein Glasfaserkabel durchtrennt. In Höhe der Hausnummer 43 befindet sich vor dem dortigen Parkhaus eine Baustelle. …",
+   "source": "Polizei Steinfurt",
+   "published": "2026-12-09T14:46:58Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43526/6407090"
+  },
+  {
+   "title": "FW-Velbert: Einsatzreicher Tag mit Brandbekämpfung, Technischer Hilfe und überörtlicher Unterstützung",
    "prefix": "",
-   "place": "Hünxe",
-   "teaser": "Die Einheiten Hünxe, Bruckhausen und Bucholtwelmen wurden am 8. Dezember 2026 um 21:43 Uhr mit dem Einsatzstichwort \"Ausgelöste Brandmeldeanlage\" zur Werner-Heisenberg-Straße im Ortsteil Bucholtwelmen alarmiert. Bei der Erkundung …",
-   "source": "Freiwillige Feuerwehr Hünxe",
-   "published": "2026-12-08T22:53:10Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/133631/6406391"
+   "place": "Velbert",
+   "teaser": "Die Feuerwehr Velbert wurde am 8. Dezember 2026 zu zahlreichen Einsätzen im gesamten Stadtgebiet alarmiert. Das Einsatzspektrum reichte von mehreren Hilfeleistungen für den Rettungsdienst und der Beseitigung von Ölspuren über …",
+   "source": "Feuerwehr Velbert",
+   "published": "2026-12-09T14:22:53Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/118285/6407075"
   },
   {
-   "title": "Update zur Vermisstenfahndung: Markus H. wohlbehalten angetroffen",
-   "prefix": "POL-BO",
-   "place": "Witten",
-   "teaser": "Der seit Montag (7. Dezember) vermisste Markus H. aus Witten ist wieder da. Der 42-Jährige wurde am Dienstagabend, 8. Dezember, gegen 21.30 Uhr wohlbehalten in Dortmund angetroffen. Wir bedanken uns für die Unterstützung und bitten …",
-   "source": "Polizei Bochum",
-   "published": "2026-12-08T21:46:16Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11530/6406388"
+   "title": "Odenthal - Einbrecher zweimal erfolgreich",
+   "prefix": "POL-RBK",
+   "place": "Odenthal",
+   "teaser": "Gestern (08.12.) nahm die Polizei zwei Strafanzeigen wegen Einbrüchen in Odenthal auf. Die Tatorte sind rund 6 Kilometer voneinander entfernt. Die Polizei sucht nun Zeugen, die Hinweise zu diesen beiden Taten geben können. Die …",
+   "source": "Polizei Rheinisch-Bergischer Kreis",
+   "published": "2026-12-09T14:17:58Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/62459/6407068"
   },
   {
-   "title": "FW Ratingen: Folgemeldung: Brandeinsatz Berliner Platz",
-   "prefix": "",
-   "place": "Ratingen",
-   "teaser": "Die Einsatzmaßnahmen am Berliner Platz in Ratingen-West dauern an. Nach dem Brand in einem Kellerraum eines Hochhauses kontrollieren Einsatzkräfte derzeit weitere Etagen. 57 Personen aus dem Gebäude werden aktuell in umliegenden …",
-   "source": "Feuerwehr Ratingen",
-   "published": "2026-12-08T21:43:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70701/6406387"
-  },
-  {
-   "title": "Brennender Wäschetrockner sorgt für starke Rauchentwicklung in Neheim",
-   "prefix": "FW-AR",
-   "place": "Arnsberg",
-   "teaser": "Am Dienstagabend, 8. Dezember, wurde die Feuerwehr Arnsberg um 18:57 Uhr zu einem Kellerbrand in die Schobbostraße nach Neheim alarmiert. Beim Eintreffen der ersten Einsatzkräfte drang bereits dichter Rauch aus einem Kellerfenster …",
-   "source": "Feuerwehr der Stadt Arnsberg",
-   "published": "2026-12-08T21:35:24Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116297/6406386"
-  },
-  {
-   "title": "Bekämpfung krimineller Netzwerke - Erneuter Schwerpunkteinsatz im Kreis Herford",
-   "prefix": "POL-HF",
-   "place": "Herford, Bünde, Löhne",
-   "teaser": "Am heutigen Abend fand erneut ein weiterer Schwerpunkteinsatz mit zahlreichen Einsatzkräften statt. Diesmal lag der Einsatzschwerpunkt im Bereich der Kommunen Bünde und Löhne sowie der dazu gehörigen Verkehrswege. …",
-   "source": "Kreispolizeibehörde Herford",
-   "published": "2026-12-08T21:28:14Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65846/6406384"
-  },
-  {
-   "title": "Kaminbrand in Fachwerkhaus in der Beyeröhde",
-   "prefix": "FW-W",
-   "place": "Wuppertal",
-   "teaser": "Am frühen Dienstagabend wurde die Feuerwehr zu einem Kaminbrand an einem Fachwerkhaus in der Beyeröhde alarmiert. Beim Eintreffen der Einsatzkräfte waren Flammenschein und Funkenflug aus dem Kamin sichtbar. Der Kamin wurde …",
-   "source": "Feuerwehr Wuppertal",
-   "published": "2026-12-08T21:23:30Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115885/6406382"
-  },
-  {
-   "title": "FW Ratingen: Brand in Hochhaus am Berliner Platz - Gebäude wird evakuiert",
-   "prefix": "",
-   "place": "Ratingen",
-   "teaser": "Am Dienstag, 8. Dezember 2026, wurde die Feuerwehr Ratingen um 19:07 Uhr zu einem gemeldeten Brand in einem Kellerraum am Berliner Platz in Ratingen-West alarmiert. Beim Eintreffen der Einsatzkräfte war eine leichte …",
-   "source": "Feuerwehr Ratingen",
-   "published": "2026-12-08T20:34:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70701/6406380"
-  },
-  {
-   "title": "Oer-Erkenschwick: Mann nach Explosion tot aufgefunden",
-   "prefix": "POL-RE",
-   "place": "Recklinghausen",
-   "teaser": "Nach der Explosion in einem Mehrfamilienhaus wurde am Abend gegen 20:00 h ein Mann tot in den Trümmern des Hauses aufgefunden. Ein weiterer Mann war bereits am Nachmittag, kurz nach der Explosion verletzt aufgefunden worden. …",
-   "source": "Polizeipräsidium Recklinghausen",
-   "published": "2026-12-08T20:33:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/42900/6406379"
-  },
-  {
-   "title": "Küchenbrand in der Ruhrstraße",
-   "prefix": "FW-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Um 13:54 Uhr wurde die Feuerwehr Gelsenkirchen nach mehreren Notrufen unter dem Einsatzstichwort \"Feuer -Menschenleben in Gefahr\" zur Ruhrstraße alarmiert. Beim Eintreffen der Einsatzkräfte war das Treppenhaus verraucht. …",
-   "source": "Feuerwehr Gelsenkirchen",
-   "published": "2026-12-08T19:50:14Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116260/6406377"
-  },
-  {
-   "title": "Fußgängerin schwer verletzt - beteiligter Autofahrer gesucht",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "JZ / Bielefeld / Gadderbaum - Auf der Kreuzung Deckertstraße / Höchte kam es am Dienstag, 08.12.2026 gegen 16:40 Uhr, zu einem Verkehrsunfall zwischen einer Fußgängerin und einem Pkw. Dabei wurde die Fußgängerin schwer …",
-   "source": "Polizei Bielefeld",
-   "published": "2026-12-08T16:38:58Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6406353"
-  },
-  {
-   "title": "Oer-Erkenschwick: Mehrere Verletzte nach Explosion",
-   "prefix": "POL-RE",
-   "place": "Recklinghausen",
-   "teaser": "Seit 15:40 Uhr sind Einsatzkräfte der Polizei und der Feuerwehr an der Straße \"An der Aue\" im Einsatz. Dort kam es zu einer Explosion im Bereich eines Mehrfamilienhauses. Nach bisherigen Erkenntnissen wurden mehrere Personen …",
-   "source": "Polizeipräsidium Recklinghausen",
-   "published": "2026-12-08T16:18:27Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/42900/6406342"
-  },
-  {
-   "title": "Marl: Tatverdächtiger in Untersuchungshaft",
-   "prefix": "POL-RE",
-   "place": "Recklinghausen",
-   "teaser": "Der gestern in Hannover festgenommene Tatverdächtige wurde heute auf Antrag der Staatsanwaltschaft Essen einem Ermittlungsrichter vorgeführt. Ein Untersuchungshaftbefehl gegen den 30-Jährigen wurde erlassen. Die …",
-   "source": "Polizeipräsidium Recklinghausen",
-   "published": "2026-12-08T16:15:30Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/42900/6406341"
-  },
-  {
-   "title": "Diensthund schnappt Einbrecher: 38-Jähriger in Haft",
+   "title": "Mehrere hochwertige E-Mountainbikes entwendet: Polizei ermittelt",
    "prefix": "POL-ME",
-   "place": "Langenfeld",
-   "teaser": "In Langenfeld hat die Polizei in der Nacht auf Sonntag (6. Dezember 2026) unter der tatkräftigen Hilfe eines Polizeidiensthundes einen 38 Jahre alten Einbrecher auf frischer Tat festgenommen. Folgendes war geschehen: Nach dem …",
+   "place": "Hilden",
+   "teaser": "In Hilden haben in der Nacht auf Dienstag (8. Dezember 2026) bislang noch unbekannte Täter mehrere hochwertige E-Mountainbikes aus den Tiefgaragen zweier Mehrfamilienhäuser entwendet. Die Polizei geht von einem Tatzusammenhang aus …",
    "source": "Polizei Mettmann",
-   "published": "2026-12-08T15:13:10Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6406315"
+   "published": "2026-12-09T14:15:24Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43777/6407066"
+  },
+  {
+   "title": "Nachtragsmeldung zu: \"Kellerbrand in Hochhaus: Polizei ermittelt zur Brandursache\"",
+   "prefix": "POL-ME",
+   "place": "Ratingen",
+   "teaser": "Wie bereits in einer ersten Pressemitteilung am heutigen Mittwoch, 9. Dezember 2026, mitgeteilt, kam es am Dienstagabend, 8. Dezember 2026, zu einem Brandausbruch im Keller eines Hochhauses am Berliner Platz 4 in Ratingen-West …",
+   "source": "Polizei Mettmann",
+   "published": "2026-12-09T14:14:18Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43777/6407064"
+  },
+  {
+   "title": "Rheinberg - Motorradfahrer fällt durch verkehrswidriges Verhalten auf",
+   "prefix": "POL-WES",
+   "place": "Rheinberg",
+   "teaser": "Am Montag (07.12.) befuhr gegen 13:45 Uhr ein Motorradfahrer die Xantener Straße im Rheinberger Innenstadtbereich und fiel einem zivilen Polizeifahrzeug auf. Der männliche Fahrer bog mit hoher Geschwindigkeit auf den Außenwall …",
+   "source": "Kreispolizeibehörde Wesel",
+   "published": "2026-12-09T14:14:06Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65858/6407062"
+  },
+  {
+   "title": "Tönisvorst-St. Tönis: Traktor gestohlen - Polizei sucht Zeuginnen und Zeugen",
+   "prefix": "POL-VIE",
+   "place": "Tönisvorst-St. Tönis",
+   "teaser": "Zwischen dem 04.12.2026, 10:40 Uhr, und dem 07.12.2026, 09:00 Uhr, ist ein Traktor von mindestens einem Unbekannten gestohlen worden. Das Fahrzeug war auf einem Firmengelände am Tempelsweg in Tönisvorst-St. Tönis …",
+   "source": "Kreispolizeibehörde Viersen",
+   "published": "2026-12-09T14:13:24Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65857/6407059"
+  },
+  {
+   "title": "Viersen-Süchteln: Zusammenstoß zwischen E-Scooter und Pkw",
+   "prefix": "POL-VIE",
+   "place": "Viersen-Süchteln",
+   "teaser": "Am Dienstag, 08.12.2026 ist es gegen 05:45 Uhr zu einem Zusammenstoß zwischen einer E-Scooter Fahrerin und einem abbiegenden Pkw gekommen. Die E-Scooter Fahrerin wurde durch den Zusammenstoß leicht verletzt. Der …",
+   "source": "Kreispolizeibehörde Viersen",
+   "published": "2026-12-09T14:12:31Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65857/6407056"
+  },
+  {
+   "title": "Wesel - 33-jährige E-Scooter-Fahrerin verletzt sich nach Ausweichmanöver / Zeugen gesucht",
+   "prefix": "POL-WES",
+   "place": "Wesel",
+   "teaser": "Am Dienstag (08.12.) kam es gegen 06:35 Uhr auf der Caspar-Baur-Straße in Wesel zu einem Zwischenfall zwischen einer 33-jährigen E-Scooter-Fahrerin und einem bislang unbekannten Pkw-Fahrer. Die 33-Jährige befuhr die …",
+   "source": "Kreispolizeibehörde Wesel",
+   "published": "2026-12-09T14:12:28Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65858/6407055"
   }
  ]
 }
