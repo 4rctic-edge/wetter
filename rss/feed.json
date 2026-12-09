@@ -1,8 +1,107 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-08T19:51:46Z",
+ "checked": "2026-12-09T04:22:55Z",
  "items": [
+  {
+   "title": "FW Ratingen: Schlussmeldung: Brand in Hochhaus am Berliner Platz gelöscht - Gebäude vorerst nicht nutzbar",
+   "prefix": "",
+   "place": "Ratingen",
+   "teaser": "Die Feuerwehr hat den Brand in einem Hochhaus am Berliner Platz in Ratingen-West gelöscht. Im Anschluss werden derzeit alle Wohnungen erneut kontrolliert, um sicherzustellen, dass sich keine Personen oder Tiere mehr im Gebäude …",
+   "source": "Feuerwehr Ratingen",
+   "published": "2026-12-09T00:15:11Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/70701/6406396"
+  },
+  {
+   "title": "Wohnungsbrand in der Bochumer Innenstadt",
+   "prefix": "FW-BO",
+   "place": "Bochum",
+   "teaser": "Am Dienstagabend kam es gegen 20:30 Uhr in der Unteren Markstraße zu einem schweren Wohnungsbrand, dessen Brandgeruch bis auf den Weihnachtsmarkt wahrnehmbar war. Die Brandsicherheitswache in der Weihnachtsmarkthütte der Feuerwehr …",
+   "source": "Feuerwehr Bochum",
+   "published": "2026-12-08T23:19:52Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6406394"
+  },
+  {
+   "title": "FW Hünxe: Ausgelöste Brandmeldeanlage in Bucholtwelmen",
+   "prefix": "",
+   "place": "Hünxe",
+   "teaser": "Die Einheiten Hünxe, Bruckhausen und Bucholtwelmen wurden am 8. Dezember 2026 um 21:43 Uhr mit dem Einsatzstichwort \"Ausgelöste Brandmeldeanlage\" zur Werner-Heisenberg-Straße im Ortsteil Bucholtwelmen alarmiert. Bei der Erkundung …",
+   "source": "Freiwillige Feuerwehr Hünxe",
+   "published": "2026-12-08T22:53:10Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/133631/6406391"
+  },
+  {
+   "title": "Update zur Vermisstenfahndung: Markus H. wohlbehalten angetroffen",
+   "prefix": "POL-BO",
+   "place": "Witten",
+   "teaser": "Der seit Montag (7. Dezember) vermisste Markus H. aus Witten ist wieder da. Der 42-Jährige wurde am Dienstagabend, 8. Dezember, gegen 21.30 Uhr wohlbehalten in Dortmund angetroffen. Wir bedanken uns für die Unterstützung und bitten …",
+   "source": "Polizei Bochum",
+   "published": "2026-12-08T21:46:16Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11530/6406388"
+  },
+  {
+   "title": "FW Ratingen: Folgemeldung: Brandeinsatz Berliner Platz",
+   "prefix": "",
+   "place": "Ratingen",
+   "teaser": "Die Einsatzmaßnahmen am Berliner Platz in Ratingen-West dauern an. Nach dem Brand in einem Kellerraum eines Hochhauses kontrollieren Einsatzkräfte derzeit weitere Etagen. 57 Personen aus dem Gebäude werden aktuell in umliegenden …",
+   "source": "Feuerwehr Ratingen",
+   "published": "2026-12-08T21:43:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/70701/6406387"
+  },
+  {
+   "title": "Brennender Wäschetrockner sorgt für starke Rauchentwicklung in Neheim",
+   "prefix": "FW-AR",
+   "place": "Arnsberg",
+   "teaser": "Am Dienstagabend, 8. Dezember, wurde die Feuerwehr Arnsberg um 18:57 Uhr zu einem Kellerbrand in die Schobbostraße nach Neheim alarmiert. Beim Eintreffen der ersten Einsatzkräfte drang bereits dichter Rauch aus einem Kellerfenster …",
+   "source": "Feuerwehr der Stadt Arnsberg",
+   "published": "2026-12-08T21:35:24Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116297/6406386"
+  },
+  {
+   "title": "Bekämpfung krimineller Netzwerke - Erneuter Schwerpunkteinsatz im Kreis Herford",
+   "prefix": "POL-HF",
+   "place": "Herford, Bünde, Löhne",
+   "teaser": "Am heutigen Abend fand erneut ein weiterer Schwerpunkteinsatz mit zahlreichen Einsatzkräften statt. Diesmal lag der Einsatzschwerpunkt im Bereich der Kommunen Bünde und Löhne sowie der dazu gehörigen Verkehrswege. …",
+   "source": "Kreispolizeibehörde Herford",
+   "published": "2026-12-08T21:28:14Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65846/6406384"
+  },
+  {
+   "title": "Kaminbrand in Fachwerkhaus in der Beyeröhde",
+   "prefix": "FW-W",
+   "place": "Wuppertal",
+   "teaser": "Am frühen Dienstagabend wurde die Feuerwehr zu einem Kaminbrand an einem Fachwerkhaus in der Beyeröhde alarmiert. Beim Eintreffen der Einsatzkräfte waren Flammenschein und Funkenflug aus dem Kamin sichtbar. Der Kamin wurde …",
+   "source": "Feuerwehr Wuppertal",
+   "published": "2026-12-08T21:23:30Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6406382"
+  },
+  {
+   "title": "FW Ratingen: Brand in Hochhaus am Berliner Platz - Gebäude wird evakuiert",
+   "prefix": "",
+   "place": "Ratingen",
+   "teaser": "Am Dienstag, 8. Dezember 2026, wurde die Feuerwehr Ratingen um 19:07 Uhr zu einem gemeldeten Brand in einem Kellerraum am Berliner Platz in Ratingen-West alarmiert. Beim Eintreffen der Einsatzkräfte war eine leichte …",
+   "source": "Feuerwehr Ratingen",
+   "published": "2026-12-08T20:34:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/70701/6406380"
+  },
+  {
+   "title": "Oer-Erkenschwick: Mann nach Explosion tot aufgefunden",
+   "prefix": "POL-RE",
+   "place": "Recklinghausen",
+   "teaser": "Nach der Explosion in einem Mehrfamilienhaus wurde am Abend gegen 20:00 h ein Mann tot in den Trümmern des Hauses aufgefunden. Ein weiterer Mann war bereits am Nachmittag, kurz nach der Explosion verletzt aufgefunden worden. …",
+   "source": "Polizeipräsidium Recklinghausen",
+   "published": "2026-12-08T20:33:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/42900/6406379"
+  },
+  {
+   "title": "Küchenbrand in der Ruhrstraße",
+   "prefix": "FW-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Um 13:54 Uhr wurde die Feuerwehr Gelsenkirchen nach mehreren Notrufen unter dem Einsatzstichwort \"Feuer -Menschenleben in Gefahr\" zur Ruhrstraße alarmiert. Beim Eintreffen der Einsatzkräfte war das Treppenhaus verraucht. …",
+   "source": "Feuerwehr Gelsenkirchen",
+   "published": "2026-12-08T19:50:14Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116260/6406377"
+  },
   {
    "title": "Fußgängerin schwer verletzt - beteiligter Autofahrer gesucht",
    "prefix": "POL-BI",
@@ -38,105 +137,6 @@
    "source": "Polizei Mettmann",
    "published": "2026-12-08T15:13:10Z",
    "link": "https://www.presseportal.de/blaulicht/pm/43777/6406315"
-  },
-  {
-   "title": "Verkehrsunfallfluchten aus dem Kreisgebiet",
-   "prefix": "POL-ME",
-   "place": "Erkrath / Langenfeld / Monheim am Rhein",
-   "teaser": "In den vergangenen Tagen registrierte die Polizei im Kreis Mettmann folgende Verkehrsunfallfluchten: - Eine Verkehrsunfallflucht ist kein Kavaliersdelikt, sondern eine Straftat! - Melden Sie …",
-   "source": "Polizei Mettmann",
-   "published": "2026-12-08T15:06:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6406310"
-  },
-  {
-   "title": "Borken - Schaden verursacht und vom Unfallort geflüchtet Tatort: Borken, Lütke Esch;",
-   "prefix": "POL-BOR",
-   "place": "Borken",
-   "teaser": "Tatzeit: 05.12.2026, 23.00 Uhr, bis 06.12.2026, 10.00 Uhr; Einen geparkten PKW beschädigt hat ein Unbekannter von Samstag, 23.00 Uhr, auf Sonntag, 10.00 Uhr, in Borken. Auf der Straße Lüdtke Esch fuhr der Flüchtige gegen einen …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-08T14:38:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6406296"
-  },
-  {
-   "title": "Gronau - Versuchter Einbruch in Einfamilienhaus",
-   "prefix": "POL-BOR",
-   "place": "Gronau",
-   "teaser": "Tatort: Gronau, Begonienweg; Tatzeit: zwischen 06.12.2026, 17.00 Uhr, und 07.12.2026, 11.00 Uhr; In ein Einfamilienhaus eindringen wollten bislang unbekannte Täter zwischen Sonntagabend und Montagvormittag in Gronau. Die Unbekannten …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-08T14:37:53Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6406293"
-  },
-  {
-   "title": "Gemeinsam für Ordnung und Sicherheit",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Einmal im Jahr treffen sich alle Behörden und Institutionen, die in Gelsenkirchen gemeinsam dafür da sind, Ordnung und Sicherheit für die Bürgerinnen und Bürger zu gewährleisten. Dieses Treffen hat heute, 8. Dezember …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-08T14:37:45Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6406292"
-  },
-  {
-   "title": "Dorsten: An Vape gezogen - mehrere Verletzte",
-   "prefix": "POL-RE",
-   "place": "Recklinghausen",
-   "teaser": "Am späten Dienstagvormittag (ca. 11:40 Uhr) wurde die Polizei zu einem Einsatz an einer Dorstener Schule an der Bismarckstraße gerufen. Mehrere Schülerinnen, Schüler und Lehrkräfte klagten über gesundheitliche Probleme. …",
-   "source": "Polizeipräsidium Recklinghausen",
-   "published": "2026-12-08T14:34:22Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/42900/6406288"
-  },
-  {
-   "title": "Fußgängerin angefahren und geflüchtet - Polizei sucht Zeugen",
-   "prefix": "POL-PB",
-   "place": "Paderborn",
-   "teaser": "(mh) Bei einem Unfall im Kreuzungsbereich der Straße Am Westerntor mit dem Le-Mans-Walls in Paderborn hat sich am Montagmorgen, 07. Dezember, eine Fußgängerin leichte Verletzungen zugezogen. Ein beteiligter Autofahrer flüchtete …",
-   "source": "Polizei Paderborn",
-   "published": "2026-12-08T14:24:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/55625/6406281"
-  },
-  {
-   "title": "Kempen: Seniorin übergibt Schmuck an Betrüger - Zeuginnen und Zeugen gesucht",
-   "prefix": "POL-VIE",
-   "place": "Kempen",
-   "teaser": "Am Montag ist eine Seniorin aus Kempen Opfer von Betrügern geworden. Die Polizei appelliert an Angehörige, diese für das Thema zu sensibilisieren. Die Seniorin erhielt gegen 13:15 Uhr einen Anruf von einem vermeintlichen …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-08T14:24:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6406280"
-  },
-  {
-   "title": "Seniorin niedergeschlagen und ausgeraubt: Polizei ermittelt",
-   "prefix": "POL-ME",
-   "place": "Ratingen",
-   "teaser": "In Ratingen hat ein bislang noch unbekannter Täter am Dienstag (8. Dezember 2026) eine 85 Jahre alte Seniorin niedergeschlagen und ausgeraubt. Die Polizei ermittelt und bittet um Hinweise. Nach dem derzeitigen Stand der …",
-   "source": "Polizei Mettmann",
-   "published": "2026-12-08T14:23:46Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6406278"
-  },
-  {
-   "title": "Verdacht der Nötigung im Straßenverkehr - Polizei sucht Zeugen",
-   "prefix": "POL-MK",
-   "place": "Schalksmühle",
-   "teaser": "Am Donnerstag, 03.12.2026, kam es in der Zeit zwischen 14:50 Uhr und 15:10 Uhr in Schalksmühle, Am Mathagen, im Bereich der Einmündung Bergstraße, zu einer Auseinandersetzung zwischen einem Busfahrer und einer Pkw-Fahrerin. …",
-   "source": "Kreispolizeibehörde Märkischer Kreis",
-   "published": "2026-12-08T14:20:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65850/6406271"
-  },
-  {
-   "title": "Brennende Reifen in der Nordstadt - Polizei sucht Zeugen",
-   "prefix": "POL-DO",
-   "place": "Dortmund",
-   "teaser": "In der Nacht zu Freitag (4. Dezember) brannten im Hinterhof eines Mehrfamilienhauses an der Wambeler Straße Reifen. Verletzt wurde niemand. Die Polizei sucht nun Zeugen. Nach bisherigem Kenntnisstand kam es gegen …",
-   "source": "Polizei Dortmund",
-   "published": "2026-12-08T14:19:46Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/4971/6406268"
-  },
-  {
-   "title": "Viersen-Süchteln: Einbruch in Schule- Polizei sucht Zeuginnen und Zeugen",
-   "prefix": "POL-VIE",
-   "place": "Viersen-Süchteln",
-   "teaser": "In der Zeit zwischen dem 5. Dezember, 14 Uhr, und dem 7. Dezember, 7 Uhr, wurde in eine Schule in Viersen-Süchteln, Friedensstraße, eingebrochen. Dabei wurden diverse Eingangstüren und Zwischentüren aufgehebelt. …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-08T14:16:25Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6406266"
   }
  ]
 }
