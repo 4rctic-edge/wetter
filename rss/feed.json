@@ -1,8 +1,89 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-09T18:07:00Z",
+ "checked": "2026-12-10T07:34:13Z",
  "items": [
+  {
+   "title": "Unfallflüchtiger bei Fahndung gefunden - Auto und Führerschein sichergestellt",
+   "prefix": "POL-SO",
+   "place": "Warstein",
+   "teaser": "Eine 17-jährige E-Scooter-Fahrerin wurde am frühen Mittwochmorgen (9. Dezember) bei einem Verkehrsunfall in Warstein verletzt. Der beteiligte Autofahrer flüchtete, doch die Polizei fand ihn kurz darauf. Nach bisherigen …",
+   "source": "Kreispolizeibehörde Soest",
+   "published": "2026-12-10T06:55:35Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65855/6407196"
+  },
+  {
+   "title": "Bonn-Lengsdorf: Unbekannter bei Wohnungseinbruch überrascht",
+   "prefix": "POL-BN",
+   "place": "Bonn",
+   "teaser": "Ein bislang unbekannter Mann ist am frühen Mittwochabend (09.12.2026) in ein Einfamilienhaus in der Straße Zur Marterkapelle in Bonn-Lengsdorf eingebrochen. Zur Tatzeit gegen 17:15 Uhr brach der Unbekannte eine Terrassentüre auf und …",
+   "source": "Polizei Bonn",
+   "published": "2026-12-10T06:30:26Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/7304/6407193"
+  },
+  {
+   "title": "Unbekannte versuchen Zigarettenautomat aufzubrechen - Zeugen gesucht",
+   "prefix": "POL-HSK",
+   "place": "Olsberg",
+   "teaser": "Bislang unbekannte Täter versuchten am gestrigen Mittwoch, den 09.12.2026, zwischen 03:50 Uhr und 04:00 Uhr einen Zigarettenautomaten in der Hochsauerlandstraße in Olsberg-Bruchhausen aufzubrechen. Nachdem ein Zeuge durch laute …",
+   "source": "Kreispolizeibehörde Hochsauerlandkreis",
+   "published": "2026-12-10T06:19:23Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65847/6407190"
+  },
+  {
+   "title": "Dinslaken - Zeugensuche nach Diebstahl eines Pkw",
+   "prefix": "POL-WES",
+   "place": "Dinslaken",
+   "teaser": "In der Zeit zwischen Dienstag, den 08.12.2026, 14:30 Uhr und Mittwoch, den 09.12.2026, 15:30 Uhr entwendeten unbekannte Täter einen Pkw, der am Fahrbahnrand der Buchenstraße in Höhe Hausnummer 71 abgestellt war. Bei dem …",
+   "source": "Kreispolizeibehörde Wesel",
+   "published": "2026-12-10T06:18:17Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65858/6407189"
+  },
+  {
+   "title": "Versuchter Einbruch in Arnsberg - Polizei sucht Zeugen",
+   "prefix": "POL-HSK",
+   "place": "Arnsberg",
+   "teaser": "Bislang unbekannte Täter haben zwischen Freitag, den 04.12.2026, gegen 18:00 Uhr und Mittwoch, den 09.12.2026, gegen 18:00 Uhr versucht, die Eingangstür eines Wohnhauses in der Straße \"Schuhmachers Kopf\" aufzuhebeln. Als eine …",
+   "source": "Kreispolizeibehörde Hochsauerlandkreis",
+   "published": "2026-12-10T05:49:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65847/6407176"
+  },
+  {
+   "title": "BPOL NRW: 5 Anzeigen in einer Kontrolle - Bundespolizei stellt Verkehrssünder fest",
+   "prefix": "",
+   "place": "Aachen, Herzogenrath",
+   "teaser": "5 Anzeigen in einer Kontrolle fertigten Beamte der Bundespolizei Aachen Mittwochnacht. In Herzogenrath fiel den Beamten ein 25-jähriger Deutscher auf, bei dessen Fahrzeug es augenscheinlich Unstimmigkeiten mit seinem …",
+   "source": "Bundespolizeidirektion Sankt Augustin",
+   "published": "2026-12-10T05:14:51Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/70116/6407172"
+  },
+  {
+   "title": "FW Alpen: Verkehrsunfall A57",
+   "prefix": "",
+   "place": "Alpen",
+   "teaser": "Einsatzstichwort: CBRN2 Meldebild: Auslaufende Betriebsmittel Datum: 09.12.2026 Uhrzeit: 15:39 Uhr Einsatzort: A57, Fahrtrichtung Krefeld Eingesetzte Einheiten: Einheit Alpen Vor Ort war es zu einem Unfall zwischen zwei Pkw gekommen. …",
+   "source": "Freiwillige Feuerwehr Alpen",
+   "published": "2026-12-10T05:02:14Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/131475/6407171"
+  },
+  {
+   "title": "Kellerbrand in der Bebelstraße - Feuerwehr bringt Feuer schnell unter Kontrolle",
+   "prefix": "FW-OB",
+   "place": "Oberhausen",
+   "teaser": "Am Mittwochabend gegen 19:14 Uhr wurde die Feuerwehr Oberhausen zu einem Kellerbrand in der Bebelstraße alarmiert. Zu diesem Zeitpunkt waren bereits mehrere Anrufe bei der Feuerwehrleitstelle eingegangen. Bereits vor dem …",
+   "source": "Feuerwehr Oberhausen",
+   "published": "2026-12-09T20:40:03Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115881/6407149"
+  },
+  {
+   "title": "Feuerwehr nimmt Betriebsmittel auf",
+   "prefix": "FW-EN",
+   "place": "Sprockhövel",
+   "teaser": "Nach einem Auffahrunfall von zwei Fahrzeugen nahm die Feuerwehr Sprockhövel am Mittwoch auslaufende Betriebsmittel mit Bindemittel auf. Die beiden Insassen des Unfalles wurden vom Rettungsdienst gesichtet und waren unverletzt. …",
+   "source": "Feuerwehr Sprockhövel",
+   "published": "2026-12-09T17:45:07Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69788/6407135"
+  },
   {
    "title": "Brand am Bahnhofsgebäude führt zu Einschränkungen im Bus- und Bahnverkehr",
    "prefix": "FW-BN",
@@ -56,87 +137,6 @@
    "source": "Polizei Steinfurt",
    "published": "2026-12-09T14:49:21Z",
    "link": "https://www.presseportal.de/blaulicht/pm/43526/6407093"
-  },
-  {
-   "title": "Rheine, Glasfaserkabel durchtrennt",
-   "prefix": "POL-ST",
-   "place": "Rheine",
-   "teaser": "Unbekannte haben an der Lindenstraße in der Zeit von Dienstag (08.12.), 16.00 Uhr bis Mittwoch (09.12.), 07.30 Uhr ein Glasfaserkabel durchtrennt. In Höhe der Hausnummer 43 befindet sich vor dem dortigen Parkhaus eine Baustelle. …",
-   "source": "Polizei Steinfurt",
-   "published": "2026-12-09T14:46:58Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43526/6407090"
-  },
-  {
-   "title": "FW-Velbert: Einsatzreicher Tag mit Brandbekämpfung, Technischer Hilfe und überörtlicher Unterstützung",
-   "prefix": "",
-   "place": "Velbert",
-   "teaser": "Die Feuerwehr Velbert wurde am 8. Dezember 2026 zu zahlreichen Einsätzen im gesamten Stadtgebiet alarmiert. Das Einsatzspektrum reichte von mehreren Hilfeleistungen für den Rettungsdienst und der Beseitigung von Ölspuren über …",
-   "source": "Feuerwehr Velbert",
-   "published": "2026-12-09T14:22:53Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/118285/6407075"
-  },
-  {
-   "title": "Odenthal - Einbrecher zweimal erfolgreich",
-   "prefix": "POL-RBK",
-   "place": "Odenthal",
-   "teaser": "Gestern (08.12.) nahm die Polizei zwei Strafanzeigen wegen Einbrüchen in Odenthal auf. Die Tatorte sind rund 6 Kilometer voneinander entfernt. Die Polizei sucht nun Zeugen, die Hinweise zu diesen beiden Taten geben können. Die …",
-   "source": "Polizei Rheinisch-Bergischer Kreis",
-   "published": "2026-12-09T14:17:58Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/62459/6407068"
-  },
-  {
-   "title": "Mehrere hochwertige E-Mountainbikes entwendet: Polizei ermittelt",
-   "prefix": "POL-ME",
-   "place": "Hilden",
-   "teaser": "In Hilden haben in der Nacht auf Dienstag (8. Dezember 2026) bislang noch unbekannte Täter mehrere hochwertige E-Mountainbikes aus den Tiefgaragen zweier Mehrfamilienhäuser entwendet. Die Polizei geht von einem Tatzusammenhang aus …",
-   "source": "Polizei Mettmann",
-   "published": "2026-12-09T14:15:24Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6407066"
-  },
-  {
-   "title": "Nachtragsmeldung zu: \"Kellerbrand in Hochhaus: Polizei ermittelt zur Brandursache\"",
-   "prefix": "POL-ME",
-   "place": "Ratingen",
-   "teaser": "Wie bereits in einer ersten Pressemitteilung am heutigen Mittwoch, 9. Dezember 2026, mitgeteilt, kam es am Dienstagabend, 8. Dezember 2026, zu einem Brandausbruch im Keller eines Hochhauses am Berliner Platz 4 in Ratingen-West …",
-   "source": "Polizei Mettmann",
-   "published": "2026-12-09T14:14:18Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6407064"
-  },
-  {
-   "title": "Rheinberg - Motorradfahrer fällt durch verkehrswidriges Verhalten auf",
-   "prefix": "POL-WES",
-   "place": "Rheinberg",
-   "teaser": "Am Montag (07.12.) befuhr gegen 13:45 Uhr ein Motorradfahrer die Xantener Straße im Rheinberger Innenstadtbereich und fiel einem zivilen Polizeifahrzeug auf. Der männliche Fahrer bog mit hoher Geschwindigkeit auf den Außenwall …",
-   "source": "Kreispolizeibehörde Wesel",
-   "published": "2026-12-09T14:14:06Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65858/6407062"
-  },
-  {
-   "title": "Tönisvorst-St. Tönis: Traktor gestohlen - Polizei sucht Zeuginnen und Zeugen",
-   "prefix": "POL-VIE",
-   "place": "Tönisvorst-St. Tönis",
-   "teaser": "Zwischen dem 04.12.2026, 10:40 Uhr, und dem 07.12.2026, 09:00 Uhr, ist ein Traktor von mindestens einem Unbekannten gestohlen worden. Das Fahrzeug war auf einem Firmengelände am Tempelsweg in Tönisvorst-St. Tönis …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-09T14:13:24Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6407059"
-  },
-  {
-   "title": "Viersen-Süchteln: Zusammenstoß zwischen E-Scooter und Pkw",
-   "prefix": "POL-VIE",
-   "place": "Viersen-Süchteln",
-   "teaser": "Am Dienstag, 08.12.2026 ist es gegen 05:45 Uhr zu einem Zusammenstoß zwischen einer E-Scooter Fahrerin und einem abbiegenden Pkw gekommen. Die E-Scooter Fahrerin wurde durch den Zusammenstoß leicht verletzt. Der …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-09T14:12:31Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6407056"
-  },
-  {
-   "title": "Wesel - 33-jährige E-Scooter-Fahrerin verletzt sich nach Ausweichmanöver / Zeugen gesucht",
-   "prefix": "POL-WES",
-   "place": "Wesel",
-   "teaser": "Am Dienstag (08.12.) kam es gegen 06:35 Uhr auf der Caspar-Baur-Straße in Wesel zu einem Zwischenfall zwischen einer 33-jährigen E-Scooter-Fahrerin und einem bislang unbekannten Pkw-Fahrer. Die 33-Jährige befuhr die …",
-   "source": "Kreispolizeibehörde Wesel",
-   "published": "2026-12-09T14:12:28Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65858/6407055"
   }
  ]
 }
