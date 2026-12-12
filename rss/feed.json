@@ -1,8 +1,125 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-11T15:45:34Z",
+ "checked": "2026-12-12T07:54:35Z",
  "items": [
+  {
+   "title": "Schwerer Verkehrsunfall auf der Marienfelder Straße in Gütersloh",
+   "prefix": "POL-GT",
+   "place": "Gütersloh",
+   "teaser": "Gütersloh (CJ) - Am 12.12.2026 wurde der Polizei und auch der Rettungsleitstelle der Feuerwehr in Gütersloh gegen 01:12 Uhr über die jeweiligen Nortrufnummern ein Verkehrsunfall in Gütersloh auf der Marienfelder Straße …",
+   "source": "Polizei Gütersloh",
+   "published": "2026-12-12T07:16:16Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/23127/6408879"
+  },
+  {
+   "title": "Falsche Polizisten am Telefon - Seniorin erkennt Betrugsversuch",
+   "prefix": "POL-HA",
+   "place": "Hagen",
+   "teaser": "Am Freitag (11.12.2026, 11:30 Uhr) erhielt eine 79-jährige Frau aus Hagen einen Anruf auf ihrem Festnetztelefon. Ein Mann gab sich am Telefon als Polizist aus. Er fragte die Seniorin nach Wertsachen in ihrem Haus. Der Frau kam das …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-12T07:08:12Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6408877"
+  },
+  {
+   "title": "Kollision zweier Pkw: Eine verletzte Person",
+   "prefix": "POL-HA",
+   "place": "Hagen",
+   "teaser": "Am 11.12.2026 um 18:15 Uhr ereignete sich im Hagener Stadtteil Hohenlimburg (Ortslage Henkhausen) ein Verkehrsunfall. An der Kreuzung Henkhauser Str./Am Berge stießen zwei Pkw zusammen. Eine Person wurde verletzt. Eine 25-jährige …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-12T06:29:55Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6408870"
+  },
+  {
+   "title": "Hattingen: Zwei Firmeneinbrüche; Werkzeug entwendet",
+   "prefix": "POL-EN",
+   "place": "Hattingen",
+   "teaser": "Zwischen dem 10.12.2026, 18:00 Uhr und 11.12.2026, 05:00 Uhr, kam es zu zwei Firmeneinbrüchen in der Gießereistraße. Die Täter gelangten in die Firmen jeweils durch Einschlagen einer Fensterscheibe und Einschlagen eines …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-12T06:00:03Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6408867"
+  },
+  {
+   "title": "Gevelsberg: Einbruch in Bekleidungsgeschäft",
+   "prefix": "POL-EN",
+   "place": "Gevelsberg",
+   "teaser": "Zwischen dem 10.12.2026, 18:00 Uhr und 11.12.2026, 09:30 Uhr, brachen unbekannte Täter das Türschloss an der Haupteingangstür eines an der Mittelstraße gelegenen Bekleidungsgeschäfts heraus und gelangten so in das Geschäft. …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-12T06:00:00Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6408866"
+  },
+  {
+   "title": "Ehestreit endet in der Gewahrsamszelle",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Im Rahmen eines Streites wurde der 37jährige Geschädigte durch seine 42jährige Ehefrau mittels einer Schere oberflächlich verletzt. Die Sachverhaltsklärung verlief auf Grund der erheblichen Alkoholisierung der …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-12T05:58:41Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6408864"
+  },
+  {
+   "title": "Schwelm - eine leichtverletzte Person nach Auffahrunfall",
+   "prefix": "POL-EN",
+   "place": "Schwelm",
+   "teaser": "Am Freitag, den 11.12.2026, gegen 13.50 Uhr, befuhr eine 40-jährige Wuppertalerin in ihrem Renault die Gevelsberger Straße und beabsichtigte nach rechts in die Hattinger Straße abzubiegen. Hierbei musste sie abbremsen, um …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-12T05:24:06Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6408857"
+  },
+  {
+   "title": "Zwei Einsätze für die Feuerwehr Ennepetal",
+   "prefix": "FW-EN",
+   "place": "Ennepetal",
+   "teaser": "Am 11.12.2026 wurde die Hauptwache zweimal alarmiert. Um 09:42 Uhr wurde eine hilflose Person in einer Wohnung im Stadtteil Büttenberg gemeldet. Die Wohnung wurde durch die Feuerwehr geöffnet und an den Rettungsdienst übergeben. …",
+   "source": "Feuerwehr Ennepetal",
+   "published": "2026-12-12T04:56:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69780/6408855"
+  },
+  {
+   "title": "Wadersloh-Diestedde. Einbruch in Einfamilienhaus - Bargeld und Schmuck gestohlen",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Freitag (11.12.2026) brachen Unbekannte zwischen 10.00 Uhr und 10.30 Uhr in ein Einfamilienhaus in der Straße Im Claesfeld ein. Während einer kurzen Abwesenheit der Bewohner gelangten sie über eine Terrassentür ins Haus und …",
+   "source": "Polizei Warendorf",
+   "published": "2026-12-11T21:14:31Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6408826"
+  },
+  {
+   "title": "Unfallflucht in Herne: Verkehrskommissariat ermittelt und bittet um Hinweise",
+   "prefix": "POL-BO",
+   "place": "Herne",
+   "teaser": "Das Verkehrskommissariat ermittelt nach einer Unfallflucht, die sich am Freitag, 11. Dezember, in Herne ereignet hat und bittet um Zeugenhinweise. Ein 13-jähriges Mädchen aus Herne war gegen 7.45 Uhr zu Fuß auf der Shamrockstraße …",
+   "source": "Polizei Bochum",
+   "published": "2026-12-11T19:49:58Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11530/6408822"
+  },
+  {
+   "title": "Kreis Borken - Betrugsmasche",
+   "prefix": "POL-BOR",
+   "place": "Kreis Borken",
+   "teaser": "Warnhinweis der Polizei an die Bevölkerung: Momentan sind im Kreis Borken Betrüger unterwegs, die sich als Teppichhändler ausgeben. Unter zweifelhaften Begründungen haben sie es bereits mehrfach geschafft, sich Zugang zu …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-11T19:15:42Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6408818"
+  },
+  {
+   "title": "Brand im Industriegebiet in Mastholte",
+   "prefix": "POL-GT",
+   "place": "Gütersloh",
+   "teaser": "Rietberg (JK) - Am Nachmittag des 11.12.2026 wurde der Feuerwehr gegen 15:50 Uhr der Brand in einer Lackiererei im Rietberger Ortsteil Mastholte gemeldet. Bereits vor dem Eintreffen der vier eingesetzten Feuerwehr-Löschzüge aus …",
+   "source": "Polizei Gütersloh",
+   "published": "2026-12-11T18:21:37Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/23127/6408812"
+  },
+  {
+   "title": "Preußen Münster gegen SV Meppen - Polizei appelliert an friedliche Fans",
+   "prefix": "POL-MS",
+   "place": "Münster",
+   "teaser": "Am Samstag (12.12.) trifft der SC Preußen Münster im heimischen Stadion auf den SV Meppen. Im Zuge der polizeilichen Einsatzplanung werden seit Saisonbeginn auch in Münster die Vereinbarungen im Rahmen der \"Stadionallianzen NRW\" …",
+   "source": "Polizei Münster",
+   "published": "2026-12-11T16:32:37Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11187/6408792"
+  },
   {
    "title": "Polizei bittet um Hinweise nach Verkehrsunfall bei dem eine 68-Jährige schwer verletzt wurde - #polsiwi",
    "prefix": "POL-SI",
@@ -20,123 +137,6 @@
    "source": "Polizei Köln",
    "published": "2026-12-11T15:00:21Z",
    "link": "https://www.presseportal.de/blaulicht/pm/12415/6408778"
-  },
-  {
-   "title": "Gemeinsamer Infostand der Polizei Münster und der Bundespolizei zum Thema Taschendiebstahl - Sicher über den Weihnachtsmarkt",
-   "prefix": "POL-MS",
-   "place": "Münster",
-   "teaser": "Gemeinsame Pressemeldung der Polizei Münster und der Bundespolizei Die Einsatzkräfte des Kommissariats Kriminalprävention/Opferschutz der Polizei Münster und ein Präventionsteam der Bundespolizei informieren gemeinsam am …",
-   "source": "Polizei Münster",
-   "published": "2026-12-11T14:59:32Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11187/6408777"
-  },
-  {
-   "title": "Zivilcourage in der Nordstadt: Dortmunder kommt Frau zur Hilfe und wird angegriffen - Polizei sucht wichtige Zeugin",
-   "prefix": "POL-DO",
-   "place": "Dortmund",
-   "teaser": "Nachdem ein Dortmunder am Freitagmittag (30. Oktober 2026) in der Nordstadt einer mutmaßlich belästigten Frau zur Hilfe geeilt war, wurde er von einem Tatverdächtigen angegriffen und leicht verletzt. Die Polizei …",
-   "source": "Polizei Dortmund",
-   "published": "2026-12-11T14:50:24Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/4971/6408772"
-  },
-  {
-   "title": "Unfall auf der A31 zwischen Gronau/Ochtrup und Ochtrup-Nord",
-   "prefix": "POL-MS",
-   "place": "Münster/ Ochtrup",
-   "teaser": "Am Freitagnachmittag (11.12., 14:08 Uhr) ist es auf der Autobahn 31 in Fahrtrichtung Emden zwischen den Anschlussstellen Gronau/Ochtrup und Ochtrup-Nord zu einem schweren Verkehrsunfall gekommen. Bei dem Unfall zwischen …",
-   "source": "Polizei Münster",
-   "published": "2026-12-11T14:46:39Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11187/6408769"
-  },
-  {
-   "title": "Herten: Schüsse in Café - Fahndung erledigt - Korrektur!",
-   "prefix": "POL-RE",
-   "place": "Recklinghausen",
-   "teaser": "Nach Schüssen in einem Café an der Ewaldstraße suchte die Polizei Recklinghausen mit Fotos nach einem tatverdächtigen Mann. Er konnte bei einem Polizeieinsatz in Offenbach am Main angetroffen und aufgrund eines zuvor …",
-   "source": "Polizeipräsidium Recklinghausen",
-   "published": "2026-12-11T14:32:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/42900/6408762"
-  },
-  {
-   "title": "Mittelmeiderich: 15-Jähriger flüchtet mit gestohlenem Motorrad - Strafanzeige",
-   "prefix": "POL-DU",
-   "place": "Duisburg",
-   "teaser": "Ein 15-Jähriger hat am Donnerstagabend (10. Dezember, 21:15 Uhr) im Bereich der Bahnhofstraße / Westender Straße versucht, sich einer Polizeikontrolle zu entziehen. Einsatzkräfte waren auf den Jugendlichen aufmerksam geworden, …",
-   "source": "Polizei Duisburg",
-   "published": "2026-12-11T14:30:00Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/50510/6408760"
-  },
-  {
-   "title": "Verkehrsunfall mit Wohnmobil",
-   "prefix": "FW-OB",
-   "place": "Oberhausen",
-   "teaser": "Gegen 13:15 Uhr am heutigen Freitag gingen bei der Leitstelle der Feuerwehr Oberhausen mehrere Notrufe zu einem schweren Verkehrsunfall auf der BAB 3, Fahrtrichtung Köln, unweit des AK Oberhausen-West ein. Die Anrufenden meldeten …",
-   "source": "Feuerwehr Oberhausen",
-   "published": "2026-12-11T14:26:40Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115881/6408758"
-  },
-  {
-   "title": "Polizei bittet um Hinweise zum Aufenthaltsort einer 16-Jährigen",
-   "prefix": "POL-SI",
-   "place": "Kreuztal",
-   "teaser": "Die Jugendliche kehrte in der Vergangenheit wiederholt nicht zu ihrer Wohnanschrift zurück. Zuletzt wurde sie am 29.11.2026 am Bahnhof in Kreuztal gesehen. Am 02.12.2026 bestand letztmalig telefonischer Kontakt zu der Vermissten. …",
-   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
-   "published": "2026-12-11T14:20:45Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65854/6408749"
-  },
-  {
-   "title": "Unbekannter Autofahrer beschädigt parkenden Pkw an der Blücherstraße - Zeugen gesucht",
-   "prefix": "POL-MS",
-   "place": "Münster",
-   "teaser": "Nachdem ein bislang unbekannter Autofahrer am Sonntag (06.12., 18:40 Uhr) im Einmündungsbereich Friedrich-Ebert-Straße/Blücherstraße einen parkenden Pkw beschädigt hat, ist die Polizei auf der Suche nach dem flüchtigen Fahrer …",
-   "source": "Polizei Münster",
-   "published": "2026-12-11T14:12:38Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11187/6408746"
-  },
-  {
-   "title": "261211-2-K Angriff in der KVB - Festnahme nach versuchten Tötungsdelikt",
-   "prefix": "POL-K",
-   "place": "Köln",
-   "teaser": "Pressemeldung der Staatsanwaltschaft und Polizei Köln Nach einem versuchten Tötungsdelikt in Köln-Kalk hat die Polizei in der Nacht zu Freitag (11. Dezember) einen 18-Jährigen festgenommen. Nach ersten Ermittlungen soll er zuvor …",
-   "source": "Polizei Köln",
-   "published": "2026-12-11T13:59:16Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6408738"
-  },
-  {
-   "title": "Recklinghausen: E-Bike-Fahrer nach Zusammenstoß mit 12-Jähriger gesucht",
-   "prefix": "POL-RE",
-   "place": "Recklinghausen",
-   "teaser": "Nach einem Unfall zwischen zwei Fahrradfahrern bittet die Polizei bei der Suche nach einem E-Bike-Fahrer um Mithilfe. Am Freitagmorgen (07:40 Uhr) war eine 12-jährige Recklinghäuserin gemeinsam mit ihrer Schwester mit dem …",
-   "source": "Polizeipräsidium Recklinghausen",
-   "published": "2026-12-11T13:56:18Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/42900/6408735"
-  },
-  {
-   "title": "FW Hünxe: Baum fällt auf Telefonmast",
-   "prefix": "",
-   "place": "Hünxe",
-   "teaser": "Die Einheit Hünxe wurde am 11. Dezember 2026 um 05:06 Uhr mit dem Einsatzstichwort \"Sturmschaden\" zum Düsterfurthweg alarmiert. An der Einsatzstelle war ein Baum gegen den Mast einer darunter verlaufenden Telefonleitung gekippt und …",
-   "source": "Freiwillige Feuerwehr Hünxe",
-   "published": "2026-12-11T13:51:40Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/133631/6408732"
-  },
-  {
-   "title": "Vreden - Beim Überholversuch Radfahrerin angefahren und geflüchtet",
-   "prefix": "POL-BOR",
-   "place": "Vreden",
-   "teaser": "Tatort: Vreden, Breslauer Straße; Tatzeit: 11.12.2026, 09.25 Uhr; Leichte Verletzungen erlitten hat eine Fahrradfahrerin am Freitagmorgen in Vreden. Die Frau war gegen 09.25 Uhr auf der Breslauer Straße in Richtung Ottensteiner …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-11T13:49:08Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6408730"
-  },
-  {
-   "title": "Bocholt - In Haus eingebrochen und Bargeld entwendet",
-   "prefix": "POL-BOR",
-   "place": "Bocholt",
-   "teaser": "Tatort: Bocholt, Up de Breede; Tatzeit: 11.12.2026, zwischen 10.00 Uhr und 11.15 Uhr; In eine Einliegerwohnung eines Einfamilienhauses eingebrochen sind unbekannte Täter am Freitagmorgen. Zwischen 10.00 Uhr und 11:15 Uhr …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-11T13:38:51Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6408726"
   }
  ]
 }
