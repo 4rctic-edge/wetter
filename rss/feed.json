@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-15T12:53:49Z",
+ "checked": "2026-12-16T06:10:35Z",
  "items": [
   {
-   "title": "Bad Salzuflen. Betrug durch falschen Stadtwerke-Mitarbeiter - Zeugen gesucht.",
-   "prefix": "POL-LIP",
-   "place": "Lippe",
-   "teaser": "In der Alten Vlothoer Straße wurde am 09.12.2026 eine Seniorin durch einen Betrüger bestohlen. Gegen 16 Uhr klingelte ein bislang Unbekannter an ihrer Haustür und gab sich als Mitarbeiter der Stadtwerke aus. Sie ließ ihn in ihre …",
-   "source": "Polizei Lippe",
-   "published": "2026-12-15T12:23:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12727/6410869"
+   "title": "Brand in Filteranlage eines Industriebetriebes",
+   "prefix": "FW-OB",
+   "place": "Oberhausen",
+   "teaser": "In der Nacht zu Mittwoch (16.12.2026) wurde die Feuerwehr Oberhausen gegen 01:30 Uhr zu einem Brand in einem Industriebetrieb an der Duisburger Straße alarmiert. Auf dem Betriebsgelände der Calderys Metalcasting Germany GmbH, …",
+   "source": "Feuerwehr Oberhausen",
+   "published": "2026-12-16T05:30:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115881/6411131"
   },
   {
-   "title": "FW Hagen: Gemeinsame Pressemitteilung von Feuerwehr und Polizei Hagen - Reizgas in der Liselotte-Funcke-Schule versprüht",
-   "prefix": "",
-   "place": "Hagen",
-   "teaser": "Die Feuerwehr wurde um 09:45 zur Lieselotte Funke Schule alarmiert, dort kam es im Bereich einer Toilette zur Freisetzung von Reizgas, bei der fünf Personen betroffen sein sollten. Es wurden daraufhin Einsatzkräfte von Feuerwehr, …",
-   "source": "Feuerwehr Hagen",
-   "published": "2026-12-15T12:21:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/129251/6410867"
+   "title": "Unna - Rücknahme der Öffentlichkeitsfahndung nach vermissten 72- Jährigem",
+   "prefix": "POL-UN",
+   "place": "Unna",
+   "teaser": "Der seit Montagmittag (14.12.2026) vermisste 72-jährige Mann aus Unna konnte wohlbehalten aufgefunden werden. Die Öffentlichkeitsfahndung wird hiermit zurückgenommen. Medien werden gebeten, das Lichtbild nicht mehr zu verwenden und …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-16T03:29:27Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6411120"
   },
   {
-   "title": "261215-3: Unbekannte sollen Gegenstand gegen Glastür geworfen haben",
-   "prefix": "POL-REK",
-   "place": "Frechen",
-   "teaser": "Sachbeschädigung an Wohnhaus Die Polizei Rhein-Erft-Kreis fahndet derzeit nach einem oder mehreren Unbekannten, die am Samstag (12. Dezember) die Eingangstüre eines Hauses in Frechen-Königsdorf beschädigt haben sollen. Die …",
-   "source": "Polizei Rhein-Erft-Kreis",
-   "published": "2026-12-15T12:18:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/10374/6410863"
-  },
-  {
-   "title": "261215-2: Zeugensuche nach Einbruch in Haus und Wohnung",
-   "prefix": "POL-REK",
-   "place": "Rhein-Erft-Kreis",
-   "teaser": "Fensterscheibe beschädigt Die Polizei Rhein-Erft-Kreis sucht derzeit nach einem oder mehreren Unbekannten, die am Montag (14. Dezember) in Wohnräume in Kerpen und Frechen eingebrochen sind. Die Ermittlerinnen und Ermittler …",
-   "source": "Polizei Rhein-Erft-Kreis",
-   "published": "2026-12-15T12:17:21Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/10374/6410859"
-  },
-  {
-   "title": "Gemeinsame Pressemitteilung von Feuerwehr und Polizei Hagen - Reizgas in der Liselotte-Funcke-Schule versprüht",
-   "prefix": "POL-HA",
-   "place": "Hagen-Mittelstadt",
-   "teaser": "Die Feuerwehr wurde um 09:45 zur Lieselotte Funke Schule alarmiert, dort kam es im Bereich einer Toilette zur Freisetzung von Reizgas, bei der fünf Personen betroffen sein sollten. Es wurden daraufhin Einsatzkräfte von …",
-   "source": "Polizei Hagen",
-   "published": "2026-12-15T12:15:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6410856"
-  },
-  {
-   "title": "Schwarzer Audi Q7 von Privatgrundstück entwendet - Polizei sucht Zeugen",
-   "prefix": "POL-MG",
-   "place": "Mönchengladbach",
-   "teaser": "In der Nacht zu Montag, 14.12.2026, kam es auf der Straße Am Bökelberg zu einem Pkw-Diebstahl. Nach bisherigen Erkenntnissen entwendeten bislang unbekannte Täter im Zeitraum zwischen 2:30 Uhr und 3:30 Uhr einen schwarzen …",
-   "source": "Polizei Mönchengladbach",
-   "published": "2026-12-15T12:11:05Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30127/6410850"
-  },
-  {
-   "title": "Fußgängerin erfasst",
-   "prefix": "POL-EU",
-   "place": "Mechernich-Kommern",
-   "teaser": "Gestern (14. Dezember) kam es gegen 16 Uhr zu einem Verkehrsunfall auf dem Mechernicher Weg in Kommern. Eine 61-jährige Mechernicherin befuhr mit ihrem Pkw die Straße \"An den zwei Höfen\" und beabsichtigte nach links auf …",
-   "source": "Kreispolizeibehörde Euskirchen",
-   "published": "2026-12-15T12:10:45Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65841/6410849"
-  },
-  {
-   "title": "Beschädigte Scheiben und Farbschmierereien an Parteibüro an der Hammer Straße - Polizei bittet um Hinweise",
+   "title": "38. Castortransport von Jülich in Ahaus angekommen - Protestaktion auf der Autobahnbrücke",
    "prefix": "POL-MS",
    "place": "Münster",
-   "teaser": "Unbekannte haben in der Nacht zu Dienstag (15.12.) an einem Parteibüro an der Hammer Straße Ecke Boeckmannstiege Sachbeschädigungen in Form von Farbschmierereien und beschädigten Scheiben begangen. Die Polizei bittet um …",
+   "teaser": "Der 38. Castortransport aus Jülich hat am frühen Mittwochmorgen (16.Dezember, 00:34 Uhr) das Brennelemente-Zwischenlager in Ahaus erreicht. Die Polizei Münster hat den Transport zur sicheren Durchführung erneut mit …",
    "source": "Polizei Münster",
-   "published": "2026-12-15T12:10:11Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11187/6410848"
+   "published": "2026-12-16T01:15:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11187/6411118"
   },
   {
-   "title": "Einbruch in Rohbau",
-   "prefix": "POL-EU",
-   "place": "Euskirchen- Kuchenheim",
-   "teaser": "Unbekannte verschafften sich im Zeitraum von Freitag (11. Dezember), 12 Uhr, bis Montag (14. Dezember), 9 Uhr, Zutritt zu einem im Rohbau befindlichen Mehrfamilienhaus in der Kuchenheimer Straße in …",
-   "source": "Kreispolizeibehörde Euskirchen",
-   "published": "2026-12-15T12:09:51Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65841/6410846"
+   "title": "Sprengung eines Zigarettenautomaten in Mülfort",
+   "prefix": "POL-MG",
+   "place": "Mönchengladbach",
+   "teaser": "Gestern Abend, 15.12.2016, wurde im Stadtteil Mülfort ein Zigarettenautomat gesprengt. Gegen 22:00 Uhr nahm ein Zeuge auf der Straße Altmülfort einen lauten Knall wahr und alarmierte die Polizei. Die Einsatzkräfte …",
+   "source": "Polizei Mönchengladbach",
+   "published": "2026-12-16T00:23:33Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30127/6411116"
   },
   {
-   "title": "Bescherung auf kriminelle Art",
-   "prefix": "POL-EU",
-   "place": "Weilerswist",
-   "teaser": "Während der Coca-Cola-Truck in der Weihnachtszeit für leuchtende Augen und eine kühle Erfrischung sorgt, hinterließen Diebe in Weilerswist vorallem einen Sachschaden und einen weniger erfreulichen Einsatz. Zwischen Samstag …",
-   "source": "Kreispolizeibehörde Euskirchen",
-   "published": "2026-12-15T12:06:13Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65841/6410840"
+   "title": "Fahrzeug vom Landweg abgekommen - droht ins Wasser zu rutschen",
+   "prefix": "FW-SG",
+   "place": "Solingen",
+   "teaser": "Am Dienstagnachmittag gegen 15.30 Uhr wurde die Feuerwehr zu einem Einsatz nahe der Wupper zum Heiler Kotten in Solingen Widdert gerufen. Der Notruf ist unter anderen per \"e-Call\" bei der Leitstelle eingegangen. \"Fahrzeug vom …",
+   "source": "Feuerwehr Solingen",
+   "published": "2026-12-15T23:07:47Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115884/6411110"
   },
   {
-   "title": "Kevelaer - Zeugen nach Raub auf Niersstraße gesucht / Drei Täter flüchtig",
-   "prefix": "POL-KLE",
-   "place": "Kevelaer-Winnekendonk",
-   "teaser": "Am Montag (14. Dezember 2026) gegen kurz vor 16:00 Uhr wurde ein 63-Jähriger aus Kevelaer nach eigenen Angaben auf der Niersstraße von drei unbekannten Tätern überfallen. Der Mann entlud gerade den Kofferraum seines …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-15T12:06:07Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6410839"
+   "title": "Außergewöhnlicher Verkehrsunfall auf der Autobahn 1",
+   "prefix": "FW-RS",
+   "place": "Remscheid",
+   "teaser": "Die Feuerwehr Remscheid wurde um 12:56 Uhr zu einem Verkehrsunfall im Bereich der Anschlussstelle Ronsdorf in Fahrtrichtung Remscheid-Lennep alarmiert. An der Einsatzstelle fanden die Einsatzkräfte zwei verunfallte Pkw, sowie zwei …",
+   "source": "Feuerwehr Remscheid",
+   "published": "2026-12-15T21:25:18Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115882/6411106"
   },
   {
-   "title": "Betrunkener bei Diebstahl erwischt",
-   "prefix": "POL-EU",
-   "place": "Weilerswist",
-   "teaser": "Am Montag (14. Dezember) kam es um 16 Uhr zu einem Ladendiebstahl in einem Supermarkt in der Bonner Straße in Weilerswist. Ein 39-jähriger Weilerswister konnte durch einen Mitarbeiter dabei beobachtet werden, wie dieser sich …",
-   "source": "Kreispolizeibehörde Euskirchen",
-   "published": "2026-12-15T12:04:57Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65841/6410837"
+   "title": "FF Bad Salzuflen: Einfamilienhaus nach Kellerbrand nicht mehr bewohnbar / Feuerwehr Bad Salzuflen ist am Dienstagabend mit 70 Einsatzkräften in Werl-Aspe im Einsatz",
+   "prefix": "",
+   "place": "Bad Salzuflen",
+   "teaser": "(LAS). Zu einem Kellerbrand ist die Feuerwehr Bad Salzuflen am Dienstagabend (15.12.2026) gegen 17.20 Uhr in die Weberstraße im Ortsteil Werl-Aspe gerufen worden. Bereits auf der Anfahrt war eine deutliche Rauchentwicklung aus …",
+   "source": "Freiwillige Feuerwehr Bad Salzuflen",
+   "published": "2026-12-15T20:07:00Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/135948/6411103"
   },
   {
-   "title": "Zeugenaufruf nach Sachbeschädigung in Bunker",
-   "prefix": "POL-EU",
-   "place": "Euskirchen-Kreuzweingarten",
-   "teaser": "Zwischen dem 11. und 14. Dezember sind Unbekannte in einen stillgelegten Bunker in Euskirchen eingedrungen. Im Eingangsbereich wurden drei Feuerlöscher entleert, ein Schreibtisch sowie mehrere Regale wurden …",
-   "source": "Kreispolizeibehörde Euskirchen",
-   "published": "2026-12-15T12:02:57Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65841/6410833"
+   "title": "FW Menden: Aufmerksamer Passant löscht Pkw-Brand in der Mendener Innenstadt",
+   "prefix": "",
+   "place": "Menden",
+   "teaser": "Zu einem gemeldeten Pkw-Brand rückte die hauptamtliche Wache der Feuerwehr Menden am heutigen Dienstagnachmittag gegen 16:49 Uhr in die Pastor-Quade-Straße in der Mendener Innenstadt aus. Dort war im Motorraum eines Pkw ein Brand …",
+   "source": "Freiwillige Feuerwehr Menden",
+   "published": "2026-12-15T16:16:11Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/119161/6411075"
   },
   {
-   "title": "Technischer Defekt führt zu Rauchentwicklung",
-   "prefix": "POL-EU",
-   "place": "Weilerswist",
-   "teaser": "Am gestrigen Montag (14. Dezember) wurde gegen 19 Uhr eine Frau in Weilerswist durch einen Rauchmelder geweckt. Aufgrund eines technischen Defekts an einer Gasheizung kam es in dem Einfamilienhaus in der Martin-Luther-Straße zu …",
-   "source": "Kreispolizeibehörde Euskirchen",
-   "published": "2026-12-15T12:00:38Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65841/6410830"
+   "title": "Bonn-Dottendorf: Tatverdächtige nach Handtaschenraub ermittelt - Meldung -2-",
+   "prefix": "POL-BN",
+   "place": "Bonn",
+   "teaser": "Am 25.11.2026 war einer 79-jährigen Frau in der Dottendorfer Harleßstraße von zwei Unbekannten ihre Handtasche geraubt worden (siehe hierzu unsere Pressemeldung vom 26.11.2026, 10:30 Uhr: …",
+   "source": "Polizei Bonn",
+   "published": "2026-12-15T15:02:12Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/7304/6411054"
   },
   {
-   "title": "Werkzeugdiebstahl aus Firmenfahrzeugen",
-   "prefix": "POL-HS",
-   "place": "Übach-Palenberg-Palenberg/-Marienberg",
-   "teaser": "Unbekannte gelangten zwischen dem 14. Dezember (Montag), 17.30 Uhr, und dem 15. Dezember (Dienstag), 06.40 Uhr, auf der Carolus-Magnus-Allee in ein Firmenfahrzeug, aus dem sie mehrere Werkzeuge stahlen. …",
-   "source": "Kreispolizeibehörde Heinsberg",
-   "published": "2026-12-15T12:00:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65845/6410826"
+   "title": "Reh in Gartentor eingeklemmt",
+   "prefix": "FW-EN",
+   "place": "Sprockhövel",
+   "teaser": "Am Dienstag wurde die Feuerwehr Sprockhövel gegen 9.55 Uhr in die Untere Heide gerufen. Dort hatte sich ein Reh in einem Gartentor verfangen und konnte sich nicht mehr aus eigener Kraft befreien. Das Tier wurde dem zuständigen …",
+   "source": "Feuerwehr Sprockhövel",
+   "published": "2026-12-15T14:46:16Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69788/6411045"
+  },
+  {
+   "title": "A 52 bei Ratingen in Fahrtrichtung Düsseldorf - AK Breitscheid - Lkw kippt auf Fahrzeugseite und blockiert Fahrbahn - Lkw-Fahrer leicht verletzt - Erhebliche Verkehrsstörungen",
+   "prefix": "POL-D",
+   "place": "Düsseldorf",
+   "teaser": "Dienstag, 15. Dezember 2026, 05:12 Uhr Bei einem Alleinunfall auf der A 52 bei Ratingen am frühen Dienstagmorgen wurde ein Lkw-Fahrer leicht verletzt. Die Richtungsfahrbahn Düsseldorf musste für mehrere Stunden voll gesperrt …",
+   "source": "Polizei Düsseldorf",
+   "published": "2026-12-15T14:32:26Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/13248/6411038"
+  },
+  {
+   "title": "Unna - Öffentlichkeitsfahndung nach vermisstem 72-Jährigen",
+   "prefix": "POL-UN",
+   "place": "Unna",
+   "teaser": "Seit Montag (14.12.2026) wird ein 72-jähriger Mann aus Unna vermisst. Der Vermisste verließ gegen 14.00 Uhr seine Wohnanschrift in Unna fußläufig, um einen Hörakustiker in Unna aufzusuchen. Dort kam er jedoch nicht an. Die …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-15T14:32:03Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6411037"
+  },
+  {
+   "title": "Bergkamen - Verkehrsunfall mit 2 verletzten auf der Industriestraße Am Dienstag (15.12.2026, 07.55 Uhr) kam es auf der Industriestraße / Hansastraße zu einem Verkehrsunfall beim Abbiegen.",
+   "prefix": "POL-UN",
+   "place": "Bergkamen",
+   "teaser": "Ein 66-jähriger Hammer Bürger befuhr die Industriestraße in Bergkamen in Richtung Ostenhellweg und beabsichtigte nach links in die Hansastraße abzubiegen. Dabei kollidierte er mit einem entgegenkommenden Fahrzeug eines …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-15T14:31:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6411036"
+  },
+  {
+   "title": "Gronau-Epe - Mann nach Streit angegriffen und verletzt - Polizei sucht Zeugen",
+   "prefix": "POL-BOR",
+   "place": "Gronau",
+   "teaser": "Tatort: Gronau-Epe, Vennstraße / Kohlingstraße; Tatzeit: 14.12.2026, 17.00 Uhr; Nach einer körperlichen Auseinandersetzung in Gronau-Epe sucht die Polizei den bislang unbekannten Täter. Am Montag kam es gegen 17.00 Uhr im Bereich …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-15T14:30:39Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6411035"
+  },
+  {
+   "title": "Hünxe - Einbruch in Lagerhalle / Polizei sucht Zeugen",
+   "prefix": "POL-WES",
+   "place": "Hünxe",
+   "teaser": "Unbekannte Täter sind in der Zeit von Montag (17:00 Uhr) bis Dienstag (08:00 Uhr) in eine Lagerhalle am Sternweg eingebrochen. Die Täter hebelten eine Tür auf und verschafften sich so Zutritt zum Gebäude. Aus der Halle entwendeten …",
+   "source": "Kreispolizeibehörde Wesel",
+   "published": "2026-12-15T14:28:51Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65858/6411033"
   }
  ]
 }
