@@ -1,8 +1,71 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-16T17:05:32Z",
+ "checked": "2026-12-16T23:25:06Z",
  "items": [
+  {
+   "title": "Polizeieinsatz im Umfeld der LVR-Klinik beendet",
+   "prefix": "POL-DN",
+   "place": "Düren",
+   "teaser": "Am 16.12.2026 kam es gegen 17:00 Uhr im Umfeld der LVR-Klinik zu einem polizeilichen Einsatz, der umfangreiche Fahndungsmaßnahmen erforderlich machte. Wir berichteten ( https://www.presseportal.de/blaulicht/pm/8/6411903 ) Am …",
+   "source": "Polizei Düren",
+   "published": "2026-12-16T22:11:48Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/8/6411909"
+  },
+  {
+   "title": "RS Suche nach vermisstem 10-Jährigen - Polizei bittet die Öffentlichkeit um Mithilfe",
+   "prefix": "POL-W",
+   "place": "Wuppertal",
+   "teaser": "Seit heute Abend (16.12.2026) wird der 10-jährige Ömer Faruk Y. vermisst. Gegen 17:20 Uhr war er in einem Supermarkt am Kremenholl einkaufen. Zuletzt gesehen wurde er auf dem Remscheider Weihnachtsmarkt gegen 18:30 Uhr. Der …",
+   "source": "Polizei Wuppertal",
+   "published": "2026-12-16T21:03:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11811/6411906"
+  },
+  {
+   "title": "Auffahrunfall auf der Autobahn",
+   "prefix": "FW-EN",
+   "place": "Sprockhövel",
+   "teaser": "Am Mittwoch kam es gegen 17.50 Uhr auf der Autobahn 43 in Fahrtrichtung Münster zu einem Auffahrunfall. Im Bereich der Baustelle waren dabei drei Fahrzeuge betroffen. In den Fahrzeugen waren insgesamt 7 Personen, die von der …",
+   "source": "Feuerwehr Sprockhövel",
+   "published": "2026-12-16T20:59:45Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69788/6411905"
+  },
+  {
+   "title": "Polizeieinsatz im Umfeld der LVR-Klinik",
+   "prefix": "POL-DN",
+   "place": "Düren",
+   "teaser": "Am 16.12.2026 kam es gegen 17:00 Uhr zu einem polizeilichen Einsatz auf dem Gelände der LVR-Klinik Düren. Zeugen hatten Schussgeräusche gehört und eine Person beobachtet, die im Anschluss das Klinikgelände verließ. Personen …",
+   "source": "Polizei Düren",
+   "published": "2026-12-16T20:49:53Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/8/6411903"
+  },
+  {
+   "title": "FW Sonsbeck: Verkehrsunfall auf der A57",
+   "prefix": "",
+   "place": "Sonsbeck",
+   "teaser": "Mittwoch, 16.12.2026, 17:34 Uhr, Einsatz 097/2026 - Bei einem Verkehrsunfall auf der A57 wurde eine Person verletzt. Die Feuerwehr Sonsbeck wurde wegen auslaufender Betriebsmittel alarmiert. Am Mittwochabend wurden die Einheit …",
+   "source": "Freiwillige Feuerwehr der Gemeinde Sonsbeck",
+   "published": "2026-12-16T19:05:19Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/140447/6411895"
+  },
+  {
+   "title": "FFW Schwalmtal: Drei Einsätze am Mittwochvormittag für den Löschzug Amern",
+   "prefix": "",
+   "place": "Schwalmtal",
+   "teaser": "Am Mittwochvormittag, dem 16. Dezember 2026, wurde der Löschzug Amern der Freiwilligen Feuerwehr Schwalmtal zu drei Einsätzen alarmiert. Neben zwei Unterstützungen für den Rettungsdienst beschäftigte eine bei Baggerarbeiten …",
+   "source": "FFW Gemeinde Schwalmtal",
+   "published": "2026-12-16T19:01:43Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/170081/6411894"
+  },
+  {
+   "title": "Polizeiwache Nord aufgrund von aktuellen Baumaßnahmen für den Publikumsverkehr vorübergehend geschlossen",
+   "prefix": "POL-DO",
+   "place": "Dortmund",
+   "teaser": "Aufgrund von kurzfristigen und unaufschiebbaren Baumaßnahmen ist derzeit ausschließlich der Bereich für den täglichen Publikumsverkehr der Polizeiwache Nord vorübergehend geschlossen worden. Die polizeilichen …",
+   "source": "Polizei Dortmund",
+   "published": "2026-12-16T16:58:47Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/4971/6411882"
+  },
   {
    "title": "FW-Dorsten: Wechsel an der Spitze der Feuerwehr Dorsten: Florian Brandt folgt auf Andreas Fischer",
    "prefix": "",
@@ -74,69 +137,6 @@
    "source": "Polizei Duisburg",
    "published": "2026-12-16T14:20:01Z",
    "link": "https://www.presseportal.de/blaulicht/pm/50510/6411798"
-  },
-  {
-   "title": "Wasserschutzpolizei NRW führt Präventionsaktion gegen den Diebstahl von Außenbordmotoren durch",
-   "prefix": "POL-DU",
-   "place": "NRW/Duisburg",
-   "teaser": "Nach mehreren Diebstählen von Außenbordmotoren in NRW, von denen unter anderem ein Rettungsboot der Feuerwehr Leverkusen betroffen war (wir berichteten: https://www.presseportal.de/blaulicht/pm/50510/6402517 und …",
-   "source": "Polizei Duisburg",
-   "published": "2026-12-16T14:19:23Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/50510/6411796"
-  },
-  {
-   "title": "Unna - Bürgersprechstunde des Bezirks- und Schwerpunktdienstes mit Polizeihauptkommissarin Beate Fastnacht und Polizeihauptkommissar Dirk Schneck",
-   "prefix": "POL-UN",
-   "place": "Unna",
-   "teaser": "Polizeihauptkommissarin Beate Fastnacht und Polizeihauptkommissar Dirk Schneck führen im Dezember ihre gemeinsame Bürgersprechstunde in Unna durch. Alle interessierten Bürgerinnen und Bürger Unnas sind herzlich willkommen, die …",
-   "source": "Kreispolizeibehörde Unna",
-   "published": "2026-12-16T14:15:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65856/6411794"
-  },
-  {
-   "title": "Durchsuchungen in sechs Wohnobjekten - Vier Tatverdächtige wegen bandenmäßigen Drogenhandels in Untersuchungshaft",
-   "prefix": "POL-MG",
-   "place": "Mönchengladbach",
-   "teaser": "Am frühen Morgen des Dienstags, 15. Dezember, haben Einsatzkräfte der Kriminalpolizei Mönchengladbach im Rahmen eines umfangreichen Ermittlungsverfahrens wegen des Verdachts des bandenmäßigen Drogenhandels insgesamt …",
-   "source": "Polizei Mönchengladbach",
-   "published": "2026-12-16T14:14:27Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30127/6411792"
-  },
-  {
-   "title": "Öffentlichkeitsfahndung - Gefährliche Körperverletzung in Park",
-   "prefix": "POL-BO",
-   "place": "Bochum",
-   "teaser": "Die Polizei veröffentlicht mit richterlichem Beschluss ein Foto eines unbekannten Tatverdächtigen und fragt: Wer kennt diesen Mann? Der Tatverdächtige soll am 3. März 2025, im Rechener Park an der Königsallee in Bochum auf eine …",
-   "source": "Polizei Bochum",
-   "published": "2026-12-16T14:14:12Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11530/6411791"
-  },
-  {
-   "title": "Wohnungseinbruchsradar Oberhausen",
-   "prefix": "POL-OB",
-   "place": "Oberhausen",
-   "teaser": "In der vergangenen Woche (07. bis 13. Dezember 2026) sind in Oberhausen zehn Wohnungseinbrüche angezeigt worden. In einem Fall in Lirich gelangten drei unbekannte Täter in ein Einfamilienhaus, entwendeten Schmuck und Bargeld und …",
-   "source": "Polizeipräsidium Oberhausen",
-   "published": "2026-12-16T14:02:43Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/62138/6411781"
-  },
-  {
-   "title": "Falsche Handwerker in der Ricarda-Huch-Straße - Polizei sucht Zeugen",
-   "prefix": "POL-MS",
-   "place": "Münster",
-   "teaser": "Nachdem bislang unbekannte Betrüger am Donnerstag (10.12., zwischen 13:20 Uhr und 15 Uhr) ein Ehepaar in der Ricarda-Huch-Straße um Schmuck gebracht haben, ist die Polizei auf der Suche nach Zeugen. Nach Angaben der Betroffenen …",
-   "source": "Polizei Münster",
-   "published": "2026-12-16T13:49:33Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11187/6411766"
-  },
-  {
-   "title": "Dorsten/Haltern am See: Zwei Einbrüche - in beiden Fällen Terrassentür aufgebrochen",
-   "prefix": "POL-RE",
-   "place": "Recklinghausen",
-   "teaser": "Dorsten: Auf der Hans-Pfitzner-Straße sind unbekannte Täter am Dienstag in ein Reihenhaus eingebrochen. Die Täter hebelten eine Terrassentür auf und durchsuchten dann die Räume im Haus. Nach bisherigen Erkenntnissen wurde …",
-   "source": "Polizeipräsidium Recklinghausen",
-   "published": "2026-12-16T13:49:19Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/42900/6411765"
   }
  ]
 }
