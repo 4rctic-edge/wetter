@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-16T06:10:35Z",
+ "checked": "2026-12-16T17:05:32Z",
  "items": [
   {
-   "title": "Brand in Filteranlage eines Industriebetriebes",
-   "prefix": "FW-OB",
-   "place": "Oberhausen",
-   "teaser": "In der Nacht zu Mittwoch (16.12.2026) wurde die Feuerwehr Oberhausen gegen 01:30 Uhr zu einem Brand in einem Industriebetrieb an der Duisburger Straße alarmiert. Auf dem Betriebsgelände der Calderys Metalcasting Germany GmbH, …",
-   "source": "Feuerwehr Oberhausen",
-   "published": "2026-12-16T05:30:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115881/6411131"
+   "title": "FW-Dorsten: Wechsel an der Spitze der Feuerwehr Dorsten: Florian Brandt folgt auf Andreas Fischer",
+   "prefix": "",
+   "place": "Dorsten",
+   "teaser": "Am Mittwoch, 16. Dezember 2026, hat der Rat der Stadt Dorsten Stadtbrandrat Florian Brandt einstimmig für sechs Jahre zum Leiter der Freiwilligen Feuerwehr Dorsten bestellt. Damit folgt Brandt zum 1. Februar 2027 auf Andreas …",
+   "source": "Feuerwehr Dorsten",
+   "published": "2026-12-16T16:19:40Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116242/6411870"
   },
   {
-   "title": "Unna - Rücknahme der Öffentlichkeitsfahndung nach vermissten 72- Jährigem",
+   "title": "FW Alpen: Freiwillige Feuerwehr Alpen erhält Spende",
+   "prefix": "",
+   "place": "Alpen",
+   "teaser": "Nach dem die Mitglieder aller drei Einheiten der Freiwilligen Feuerwehr Alpen von EDEKA Luft vor einigen Monaten mit einer sogenannten EDEKA-Vereinskarte ausgestattet wurden, konnte nun die erste Spende für die einheitsübergreifende …",
+   "source": "Freiwillige Feuerwehr Alpen",
+   "published": "2026-12-16T15:31:39Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/131475/6411849"
+  },
+  {
+   "title": "Geschwindigkeitskontrolle durch die Polizei: Mit 102 km/h bei erlaubten 50 km/h gemessen",
+   "prefix": "POL-ME",
+   "place": "Ratingen",
+   "teaser": "Der Verkehrsdienst der Kreispolizeibehörde Mettmann kontrollierte am Mittwoch, 16. Dezember 2026, die Geschwindigkeit auf der innerörtlichen Kalkumer Straße in Ratingen. Um 10:30 Uhr wurde dabei ein 16-jähriger Motorradfahrer …",
+   "source": "Polizei Mettmann",
+   "published": "2026-12-16T15:18:58Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43777/6411844"
+  },
+  {
+   "title": "Verkehrsunfall unter Drogeneinfluss: Hoher Sachschaden",
+   "prefix": "POL-ME",
+   "place": "Langenfeld",
+   "teaser": "In Langefeld ist bei einem Verkehrsunfall am Mittwochmorgen (16. Dezember 2026) ein hoher Sachschaden an zwei Autos entstanden. Folgendes war geschehen: Gegen 8:25 Uhr fuhr ein 37-jähriger Mettmanner mit seinem Ford Transit auf …",
+   "source": "Polizei Mettmann",
+   "published": "2026-12-16T14:55:19Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43777/6411829"
+  },
+  {
+   "title": "Öffentlichkeitsfahndung: 13-jährige Lilianna H. vermisst",
+   "prefix": "POL-HA",
+   "place": "Hagen",
+   "teaser": "Seit Montag (14.12.2016) wird die 13-jährige Lilianna H. vermisst. Sie ist von ihrer Wohnanschrift in Hagen-Hohenlimburg abgängig. Es kann nicht ausgeschlossen werden, dass sie sich in einer hilflosen Lage befindet. Wer kann Angaben …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-16T14:55:15Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6411828"
+  },
+  {
+   "title": "Öffentlichkeitsfahndung nach Erpressung",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "HC/ Bielefeld- Innenstadt- Zwischen dem gesuchten Täter und dem Opfer entstand über eine Datingplattform ein Kontakt. Der Unbekannte setzte den Bielefelder unter Druck und nötigte ihn zu Geldzahlungen. Die Polizei bittet um …",
+   "source": "Polizei Bielefeld",
+   "published": "2026-12-16T14:26:28Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6411803"
+  },
+  {
+   "title": "Zeugen gesucht: Betrüger bringen Bochumer Seniorin um ihr Erspartes",
+   "prefix": "POL-BO",
+   "place": "Bochum",
+   "teaser": "Die Polizei fahndet nach einem Betrugsdelikt in Bochum-Stiepel nach falschen Polizeibeamten und bittet um Zeugenhinweise. Am Dienstagnachmittag, 15. Dezember, meldeten sich Betrüger gegen 10 Uhr telefonisch bei einer 89-jährigen …",
+   "source": "Polizei Bochum",
+   "published": "2026-12-16T14:23:42Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11530/6411802"
+  },
+  {
+   "title": "Hochheide: Brennendes Zweirad - Zeugensuche",
+   "prefix": "POL-DU",
+   "place": "Duisburg",
+   "teaser": "Unbekannte setzten am Dienstagabend (15. Dezember, 18:12 Uhr) ein Kleinkraftrad auf einem Spielplatz an der Ottostraße in Brand. Ein Hausmeister meldete das brennende Fahrzeug. Als die Beamten eintrafen, stand der Roller lichterloh …",
+   "source": "Polizei Duisburg",
+   "published": "2026-12-16T14:20:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/50510/6411798"
+  },
+  {
+   "title": "Wasserschutzpolizei NRW führt Präventionsaktion gegen den Diebstahl von Außenbordmotoren durch",
+   "prefix": "POL-DU",
+   "place": "NRW/Duisburg",
+   "teaser": "Nach mehreren Diebstählen von Außenbordmotoren in NRW, von denen unter anderem ein Rettungsboot der Feuerwehr Leverkusen betroffen war (wir berichteten: https://www.presseportal.de/blaulicht/pm/50510/6402517 und …",
+   "source": "Polizei Duisburg",
+   "published": "2026-12-16T14:19:23Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/50510/6411796"
+  },
+  {
+   "title": "Unna - Bürgersprechstunde des Bezirks- und Schwerpunktdienstes mit Polizeihauptkommissarin Beate Fastnacht und Polizeihauptkommissar Dirk Schneck",
    "prefix": "POL-UN",
    "place": "Unna",
-   "teaser": "Der seit Montagmittag (14.12.2026) vermisste 72-jährige Mann aus Unna konnte wohlbehalten aufgefunden werden. Die Öffentlichkeitsfahndung wird hiermit zurückgenommen. Medien werden gebeten, das Lichtbild nicht mehr zu verwenden und …",
+   "teaser": "Polizeihauptkommissarin Beate Fastnacht und Polizeihauptkommissar Dirk Schneck führen im Dezember ihre gemeinsame Bürgersprechstunde in Unna durch. Alle interessierten Bürgerinnen und Bürger Unnas sind herzlich willkommen, die …",
    "source": "Kreispolizeibehörde Unna",
-   "published": "2026-12-16T03:29:27Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65856/6411120"
+   "published": "2026-12-16T14:15:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6411794"
   },
   {
-   "title": "38. Castortransport von Jülich in Ahaus angekommen - Protestaktion auf der Autobahnbrücke",
-   "prefix": "POL-MS",
-   "place": "Münster",
-   "teaser": "Der 38. Castortransport aus Jülich hat am frühen Mittwochmorgen (16.Dezember, 00:34 Uhr) das Brennelemente-Zwischenlager in Ahaus erreicht. Die Polizei Münster hat den Transport zur sicheren Durchführung erneut mit …",
-   "source": "Polizei Münster",
-   "published": "2026-12-16T01:15:29Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11187/6411118"
-  },
-  {
-   "title": "Sprengung eines Zigarettenautomaten in Mülfort",
+   "title": "Durchsuchungen in sechs Wohnobjekten - Vier Tatverdächtige wegen bandenmäßigen Drogenhandels in Untersuchungshaft",
    "prefix": "POL-MG",
    "place": "Mönchengladbach",
-   "teaser": "Gestern Abend, 15.12.2016, wurde im Stadtteil Mülfort ein Zigarettenautomat gesprengt. Gegen 22:00 Uhr nahm ein Zeuge auf der Straße Altmülfort einen lauten Knall wahr und alarmierte die Polizei. Die Einsatzkräfte …",
+   "teaser": "Am frühen Morgen des Dienstags, 15. Dezember, haben Einsatzkräfte der Kriminalpolizei Mönchengladbach im Rahmen eines umfangreichen Ermittlungsverfahrens wegen des Verdachts des bandenmäßigen Drogenhandels insgesamt …",
    "source": "Polizei Mönchengladbach",
-   "published": "2026-12-16T00:23:33Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30127/6411116"
+   "published": "2026-12-16T14:14:27Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30127/6411792"
   },
   {
-   "title": "Fahrzeug vom Landweg abgekommen - droht ins Wasser zu rutschen",
-   "prefix": "FW-SG",
-   "place": "Solingen",
-   "teaser": "Am Dienstagnachmittag gegen 15.30 Uhr wurde die Feuerwehr zu einem Einsatz nahe der Wupper zum Heiler Kotten in Solingen Widdert gerufen. Der Notruf ist unter anderen per \"e-Call\" bei der Leitstelle eingegangen. \"Fahrzeug vom …",
-   "source": "Feuerwehr Solingen",
-   "published": "2026-12-15T23:07:47Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115884/6411110"
+   "title": "Öffentlichkeitsfahndung - Gefährliche Körperverletzung in Park",
+   "prefix": "POL-BO",
+   "place": "Bochum",
+   "teaser": "Die Polizei veröffentlicht mit richterlichem Beschluss ein Foto eines unbekannten Tatverdächtigen und fragt: Wer kennt diesen Mann? Der Tatverdächtige soll am 3. März 2025, im Rechener Park an der Königsallee in Bochum auf eine …",
+   "source": "Polizei Bochum",
+   "published": "2026-12-16T14:14:12Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11530/6411791"
   },
   {
-   "title": "Außergewöhnlicher Verkehrsunfall auf der Autobahn 1",
-   "prefix": "FW-RS",
-   "place": "Remscheid",
-   "teaser": "Die Feuerwehr Remscheid wurde um 12:56 Uhr zu einem Verkehrsunfall im Bereich der Anschlussstelle Ronsdorf in Fahrtrichtung Remscheid-Lennep alarmiert. An der Einsatzstelle fanden die Einsatzkräfte zwei verunfallte Pkw, sowie zwei …",
-   "source": "Feuerwehr Remscheid",
-   "published": "2026-12-15T21:25:18Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115882/6411106"
+   "title": "Wohnungseinbruchsradar Oberhausen",
+   "prefix": "POL-OB",
+   "place": "Oberhausen",
+   "teaser": "In der vergangenen Woche (07. bis 13. Dezember 2026) sind in Oberhausen zehn Wohnungseinbrüche angezeigt worden. In einem Fall in Lirich gelangten drei unbekannte Täter in ein Einfamilienhaus, entwendeten Schmuck und Bargeld und …",
+   "source": "Polizeipräsidium Oberhausen",
+   "published": "2026-12-16T14:02:43Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/62138/6411781"
   },
   {
-   "title": "FF Bad Salzuflen: Einfamilienhaus nach Kellerbrand nicht mehr bewohnbar / Feuerwehr Bad Salzuflen ist am Dienstagabend mit 70 Einsatzkräften in Werl-Aspe im Einsatz",
-   "prefix": "",
-   "place": "Bad Salzuflen",
-   "teaser": "(LAS). Zu einem Kellerbrand ist die Feuerwehr Bad Salzuflen am Dienstagabend (15.12.2026) gegen 17.20 Uhr in die Weberstraße im Ortsteil Werl-Aspe gerufen worden. Bereits auf der Anfahrt war eine deutliche Rauchentwicklung aus …",
-   "source": "Freiwillige Feuerwehr Bad Salzuflen",
-   "published": "2026-12-15T20:07:00Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/135948/6411103"
+   "title": "Falsche Handwerker in der Ricarda-Huch-Straße - Polizei sucht Zeugen",
+   "prefix": "POL-MS",
+   "place": "Münster",
+   "teaser": "Nachdem bislang unbekannte Betrüger am Donnerstag (10.12., zwischen 13:20 Uhr und 15 Uhr) ein Ehepaar in der Ricarda-Huch-Straße um Schmuck gebracht haben, ist die Polizei auf der Suche nach Zeugen. Nach Angaben der Betroffenen …",
+   "source": "Polizei Münster",
+   "published": "2026-12-16T13:49:33Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11187/6411766"
   },
   {
-   "title": "FW Menden: Aufmerksamer Passant löscht Pkw-Brand in der Mendener Innenstadt",
-   "prefix": "",
-   "place": "Menden",
-   "teaser": "Zu einem gemeldeten Pkw-Brand rückte die hauptamtliche Wache der Feuerwehr Menden am heutigen Dienstagnachmittag gegen 16:49 Uhr in die Pastor-Quade-Straße in der Mendener Innenstadt aus. Dort war im Motorraum eines Pkw ein Brand …",
-   "source": "Freiwillige Feuerwehr Menden",
-   "published": "2026-12-15T16:16:11Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/119161/6411075"
-  },
-  {
-   "title": "Bonn-Dottendorf: Tatverdächtige nach Handtaschenraub ermittelt - Meldung -2-",
-   "prefix": "POL-BN",
-   "place": "Bonn",
-   "teaser": "Am 25.11.2026 war einer 79-jährigen Frau in der Dottendorfer Harleßstraße von zwei Unbekannten ihre Handtasche geraubt worden (siehe hierzu unsere Pressemeldung vom 26.11.2026, 10:30 Uhr: …",
-   "source": "Polizei Bonn",
-   "published": "2026-12-15T15:02:12Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/7304/6411054"
-  },
-  {
-   "title": "Reh in Gartentor eingeklemmt",
-   "prefix": "FW-EN",
-   "place": "Sprockhövel",
-   "teaser": "Am Dienstag wurde die Feuerwehr Sprockhövel gegen 9.55 Uhr in die Untere Heide gerufen. Dort hatte sich ein Reh in einem Gartentor verfangen und konnte sich nicht mehr aus eigener Kraft befreien. Das Tier wurde dem zuständigen …",
-   "source": "Feuerwehr Sprockhövel",
-   "published": "2026-12-15T14:46:16Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/69788/6411045"
-  },
-  {
-   "title": "A 52 bei Ratingen in Fahrtrichtung Düsseldorf - AK Breitscheid - Lkw kippt auf Fahrzeugseite und blockiert Fahrbahn - Lkw-Fahrer leicht verletzt - Erhebliche Verkehrsstörungen",
-   "prefix": "POL-D",
-   "place": "Düsseldorf",
-   "teaser": "Dienstag, 15. Dezember 2026, 05:12 Uhr Bei einem Alleinunfall auf der A 52 bei Ratingen am frühen Dienstagmorgen wurde ein Lkw-Fahrer leicht verletzt. Die Richtungsfahrbahn Düsseldorf musste für mehrere Stunden voll gesperrt …",
-   "source": "Polizei Düsseldorf",
-   "published": "2026-12-15T14:32:26Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/13248/6411038"
-  },
-  {
-   "title": "Unna - Öffentlichkeitsfahndung nach vermisstem 72-Jährigen",
-   "prefix": "POL-UN",
-   "place": "Unna",
-   "teaser": "Seit Montag (14.12.2026) wird ein 72-jähriger Mann aus Unna vermisst. Der Vermisste verließ gegen 14.00 Uhr seine Wohnanschrift in Unna fußläufig, um einen Hörakustiker in Unna aufzusuchen. Dort kam er jedoch nicht an. Die …",
-   "source": "Kreispolizeibehörde Unna",
-   "published": "2026-12-15T14:32:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65856/6411037"
-  },
-  {
-   "title": "Bergkamen - Verkehrsunfall mit 2 verletzten auf der Industriestraße Am Dienstag (15.12.2026, 07.55 Uhr) kam es auf der Industriestraße / Hansastraße zu einem Verkehrsunfall beim Abbiegen.",
-   "prefix": "POL-UN",
-   "place": "Bergkamen",
-   "teaser": "Ein 66-jähriger Hammer Bürger befuhr die Industriestraße in Bergkamen in Richtung Ostenhellweg und beabsichtigte nach links in die Hansastraße abzubiegen. Dabei kollidierte er mit einem entgegenkommenden Fahrzeug eines …",
-   "source": "Kreispolizeibehörde Unna",
-   "published": "2026-12-15T14:31:25Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65856/6411036"
-  },
-  {
-   "title": "Gronau-Epe - Mann nach Streit angegriffen und verletzt - Polizei sucht Zeugen",
-   "prefix": "POL-BOR",
-   "place": "Gronau",
-   "teaser": "Tatort: Gronau-Epe, Vennstraße / Kohlingstraße; Tatzeit: 14.12.2026, 17.00 Uhr; Nach einer körperlichen Auseinandersetzung in Gronau-Epe sucht die Polizei den bislang unbekannten Täter. Am Montag kam es gegen 17.00 Uhr im Bereich …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-15T14:30:39Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6411035"
-  },
-  {
-   "title": "Hünxe - Einbruch in Lagerhalle / Polizei sucht Zeugen",
-   "prefix": "POL-WES",
-   "place": "Hünxe",
-   "teaser": "Unbekannte Täter sind in der Zeit von Montag (17:00 Uhr) bis Dienstag (08:00 Uhr) in eine Lagerhalle am Sternweg eingebrochen. Die Täter hebelten eine Tür auf und verschafften sich so Zutritt zum Gebäude. Aus der Halle entwendeten …",
-   "source": "Kreispolizeibehörde Wesel",
-   "published": "2026-12-15T14:28:51Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65858/6411033"
+   "title": "Dorsten/Haltern am See: Zwei Einbrüche - in beiden Fällen Terrassentür aufgebrochen",
+   "prefix": "POL-RE",
+   "place": "Recklinghausen",
+   "teaser": "Dorsten: Auf der Hans-Pfitzner-Straße sind unbekannte Täter am Dienstag in ein Reihenhaus eingebrochen. Die Täter hebelten eine Terrassentür auf und durchsuchten dann die Räume im Haus. Nach bisherigen Erkenntnissen wurde …",
+   "source": "Polizeipräsidium Recklinghausen",
+   "published": "2026-12-16T13:49:19Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/42900/6411765"
   }
  ]
 }
