@@ -1,8 +1,62 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-17T16:30:19Z",
+ "checked": "2026-12-17T20:41:38Z",
  "items": [
+  {
+   "title": "Sechs Einsätze für die Feuerwehr Gevelsberg am Donnerstag",
+   "prefix": "FW-EN",
+   "place": "Gevelsberg",
+   "teaser": "Gevelsberg, 17. Dezember 2026. Zu insgesamt sechs Einsätzen rückte die Feuerwehr Gevelsberg am Donnerstag aus. Die Bandbreite reichte von Ölspuren über eine Personenrettung am Steilhang bis zur Befreiung eines Schafs. …",
+   "source": "Feuerwehr Gevelsberg",
+   "published": "2026-12-17T19:44:18Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69782/6412693"
+  },
+  {
+   "title": "Verkehrsunfall auf Einsatzfahrt - Einsatzfahrzeug kollidiert mit PKW",
+   "prefix": "FW-D",
+   "place": "Düsseldorf",
+   "teaser": "Donnerstag, 17. Dezember 2026, 15.40 Uhr, Münsterstraße, Mörsenbroich Am Donnerstagnachmittag kam es am Mörsenbroicher Ei zu einem Zusammenstoß zwischen einem Einsatzfahrzeug der Feuerwehr Düsseldorf und einem PKW. Das …",
+   "source": "Feuerwehr Düsseldorf",
+   "published": "2026-12-17T19:09:05Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115876/6412690"
+  },
+  {
+   "title": "FW Rheurdt: Neues Gerätehaus für Schaephuysen: Feuerwehr unterstützt Planungen aktiv",
+   "prefix": "",
+   "place": "Rheurdt-Schaephuysen",
+   "teaser": "Beim geplanten Neubau des Feuerwehrgerätehauses in Schaephuysen geht es weiter voran. Nach dem Ratsbeschluss im Februar (23. Februar 2026) zum Standort Hauptstraße/Kornweg östlich der Turnhalle haben in den …",
+   "source": "Feuerwehr Gemeinde Rheurdt",
+   "published": "2026-12-17T18:08:48Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/130323/6412684"
+  },
+  {
+   "title": "Polizeilicher Einsatz nach häuslicher Gewalt in Euskirchen - Spezialkräfte überwältigen Mann",
+   "prefix": "POL-EU",
+   "place": "Euskirchen",
+   "teaser": "Am heutigen Donnerstag (17. Dezember) kam es in den späten Nachmittagsstunden im Bereich der Billiger Straße in Euskirchen zu einem Polizeieinsatz unter Beteiligung des Ordnungsamtes, des Gesundheitsamtes und des …",
+   "source": "Kreispolizeibehörde Euskirchen",
+   "published": "2026-12-17T18:01:17Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65841/6412683"
+  },
+  {
+   "title": "261217-2-K Aktueller Einsatz: Fußgängerin in Lindenthal von Stadtbahn erfasst und schwer verletzt - VU-Team im Einsatz",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Am Donnerstagabend (17. Dezember) ist eine Fußgängerin (23) im Stadtteil Lindenthal beim Überqueren des Lindenthalgürtels von einer Stadtbahn erfasst und schwer verletzt worden. Sie wird aktuell in einem Krankenhaus behandelt. Der …",
+   "source": "Polizei Köln",
+   "published": "2026-12-17T17:50:14Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6412680"
+  },
+  {
+   "title": "Kellerbrand",
+   "prefix": "FW-BOT",
+   "place": "Bottrop",
+   "teaser": "Die Feuerwehr Bottrop wurde heute gegen 14:42 Uhr zu einem Kellerbrand alarmiert. Nach Angaben der Anruferin war vermutlich eine Waschmaschine aufgrund eines technischen Defekts in Brand geraten. Durch die Leitstelle wurden der …",
+   "source": "Feuerwehr Bottrop",
+   "published": "2026-12-17T16:15:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115891/6412668"
+  },
   {
    "title": "Forstunfall im Endertal: Zwei Schwerverletzte nach aufwendiger Rettung im unwegsamen Gelände",
    "prefix": "FW-EN",
@@ -83,60 +137,6 @@
    "source": "Polizei Rheinisch-Bergischer Kreis",
    "published": "2026-12-17T14:24:22Z",
    "link": "https://www.presseportal.de/blaulicht/pm/62459/6412610"
-  },
-  {
-   "title": "Mülheim a. d. R.: Gemeinsame Pressemitteilung der Staatsanwaltschaft Duisburg und der Polizei Essen: Zwei Männer mit Stichwaffe lebensgefährlich verletzt - 1. Folgemeldung - Hinweise auf weitere Tat",
-   "prefix": "POL-E",
-   "place": "Essen",
-   "teaser": "45468 MH-Altstadt: Nachdem es in der vergangenen Woche (9./ 10. Dezember) innerhalb von 24 Stunden zu zwei Gewalttaten in Mülheim gekommen war, bei denen zwei Männer lebensgefährlich verletzt wurden, bestehen Hinweise auf eine …",
-   "source": "Polizei Essen",
-   "published": "2026-12-17T14:00:10Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11562/6412584"
-  },
-  {
-   "title": "Verkehrsunfallflucht nach Blendung durch Fernlicht - Polizei sucht Zeugen",
-   "prefix": "POL-NE",
-   "place": "Neuss",
-   "teaser": "Nach einem Verkehrsunfall auf der Lövelinger Straße in Grefrath am frühen Montagmorgen (14.12.) gegen 05:35 Uhr sucht die Polizei nach dem Fahrer oder der Fahrerin eines bislang unbekannten Wagens sowie nach möglichen Zeugen des …",
-   "source": "Kreispolizeibehörde Rhein-Kreis Neuss",
-   "published": "2026-12-17T13:53:27Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65851/6412575"
-  },
-  {
-   "title": "Kleve - Verletzter Radfahrer flüchtet vom Unfallort / Polizei sucht den Radfahrer sowie Zeugen und zwei Helfer",
-   "prefix": "POL-KLE",
-   "place": "Kleve",
-   "teaser": "An der Kreuzung Kreuzhofstraße/Ander Kirche in Kleve-Kellen wurde am Donnerstag (17. Dezember 2026) gegen 00:17 Uhr ein bisher unbekannter Radfahrer bei einem Verkehrsunfall augenscheinlich verletzt und flüchtete anschließend vom …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-17T13:50:31Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6412573"
-  },
-  {
-   "title": "Duisburg: Polizei sucht mit Foto nach Verdächtigem",
-   "prefix": "POL-DU",
-   "place": "Duisburg",
-   "teaser": "Das Kriminalkommissariat 32 der Duisburger Polizei sucht mit einem Foto nach einem Verdächtigen. Der Unbekannte soll bereits am Montag, den 7. September um 7.55 Uhr mit einer betrügerisch erlangten EC-Karte einer 41-jährigen Frau …",
-   "source": "Polizei Duisburg",
-   "published": "2026-12-17T13:49:48Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/50510/6412571"
-  },
-  {
-   "title": "Stadtlohn - Portemonnaie gestohlen",
-   "prefix": "POL-BOR",
-   "place": "Stadtlohn",
-   "teaser": "Tatzeit: 16.12.2026, zwischen 13.00 Uhr und 13.30 Uhr; Tatort: Stadtlohn, Schützenweg; Böse Überraschung: Als der Kunde eines Verbrauchermarkts am Mittwoch in Stadtlohn seinen Einkauf bezahlen wollte, fehlte die Geldbörse. …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-17T13:49:37Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6412570"
-  },
-  {
-   "title": "Gemeinsame Pressemitteilung der Staatsanwaltschaft Dortmund und der Polizei Hamm: Durchsuchungen im Stadtbezirk Pelkum",
-   "prefix": "POL-HAM",
-   "place": "Hamm-Pelkum",
-   "teaser": "Unter Beteiligung eines Spezialeinsatzkommandos durchsuchten Einsatzkräfte der Polizei Hamm am Donnerstag, 17. Dezember, in den frühen Morgenstunden ein Wohnhaus und ein Café auf der Großen Werlstraße. Hintergrund sind …",
-   "source": "Polizeipräsidium Hamm",
-   "published": "2026-12-17T13:44:51Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65844/6412565"
   }
  ]
 }
