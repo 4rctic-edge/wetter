@@ -1,8 +1,17 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-17T20:41:38Z",
+ "checked": "2026-12-17T23:52:27Z",
  "items": [
+  {
+   "title": "Update zur Vermisstenfahndung: Jörg B. ist wieder da!",
+   "prefix": "POL-BO",
+   "place": "Bochum, Dortmund",
+   "teaser": "Der seit Mittwoch (16. Dezember) vermisste Jörg B. aus Bochum ist wieder da. Die Ermittlungen ergaben, dass sich der 61-Jährige derzeit zur stationären Behandlung in einem Dortmunder Krankenhaus befindet. Die Polizei …",
+   "source": "Polizei Bochum",
+   "published": "2026-12-17T20:23:57Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11530/6412697"
+  },
   {
    "title": "Sechs Einsätze für die Feuerwehr Gevelsberg am Donnerstag",
    "prefix": "FW-EN",
@@ -128,15 +137,6 @@
    "source": "Hauptzollamt Krefeld",
    "published": "2026-12-17T14:28:06Z",
    "link": "https://www.presseportal.de/blaulicht/pm/121252/6412612"
-  },
-  {
-   "title": "Rheinisch-Bergischer Kreis - Empfang des Friedenslichts von Bethlehem in den drei Polizeiwachen möglich",
-   "prefix": "POL-RBK",
-   "place": "Rheinisch-Bergischer Kreis",
-   "teaser": "Dieser Besuch ist ein ganz besonderer in der Adventszeit: Heute (17.12.) hat Polizeiseelsorger Norbert Schmitz das Friedenslicht von Bethlehem ins Rheinisch-Bergische gebracht. Er hat es in den Polizeiwachen …",
-   "source": "Polizei Rheinisch-Bergischer Kreis",
-   "published": "2026-12-17T14:24:22Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/62459/6412610"
   }
  ]
 }
