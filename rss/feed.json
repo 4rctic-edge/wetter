@@ -1,8 +1,89 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-18T15:28:40Z",
+ "checked": "2026-12-18T19:55:39Z",
  "items": [
+  {
+   "title": "Stufe für Stufe zum guten Zweck - Polizeinachwuchskräfte bezwingen beim \"LVMountain-Run 2026\" den Mount Everest",
+   "prefix": "POL-MS",
+   "place": "Münster",
+   "teaser": "Gemeinsame Pressemitteilung der Polizei Münster und der LVM Versicherung Nachtrag zur Pressemitteilung \"Vom Brocken bis zum Mount Everest - im Münsteraner Treppenhaus: LVMountain-Run 2026 am 18. Dezember\" (ots vom 14.12., 10:54 …",
+   "source": "Polizei Münster",
+   "published": "2026-12-18T19:23:19Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11187/6413420"
+  },
+  {
+   "title": "Verkehrsunfall mit tödlich verletzter Radfahrerin",
+   "prefix": "FW-MG",
+   "place": "Mönchengladbach, 18.12.2027, 14:17 Uhr, Fliehstraße Kreuzung Flieschermühle",
+   "teaser": "Am Freitag, 18. Dezember 2026, kam es gegen 14 Uhr im Kreuzungsbereich Fliethstraße/Rheydter Straße zu einem Verkehrsunfall, bei dem eine 20-jährige …",
+   "source": "Feuerwehr Mönchengladbach",
+   "published": "2026-12-18T19:23:03Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115879/6413419"
+  },
+  {
+   "title": "FW-Schermbeck: Mehrere Einsätze in den vergangenden 14 Tagen",
+   "prefix": "",
+   "place": "Schermbeck",
+   "teaser": "In den vergangenen Tagen wurde die Feuerwehr Schermbeck zu mehreren Einsätzen alarmiert. Am 04.12.2026 wurde der Löschzug Schermbeck um 10:22 Uhr mit dem Einsatzstichwort \"H 2 - Person in Wohnung\" zur Einsatzstelle \"Im …",
+   "source": "Feuerwehr Schermbeck",
+   "published": "2026-12-18T19:15:49Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/118232/6413417"
+  },
+  {
+   "title": "Verkehrsunfall auf der BAB A42 in Fahrtrichtung Oberhausen",
+   "prefix": "FW-BOT",
+   "place": "Bottrop",
+   "teaser": "Auf der Bundesautobahn 42 in Fahrtrichtung Oberhausen kam es kurz vor der Anschlussstelle Oberhausen-Neue Mitte zu einem Verkehrsunfall mit einem PKW. Aus bislang ungeklärter Ursache fuhr ein Pkw im Bereich der …",
+   "source": "Feuerwehr Bottrop",
+   "published": "2026-12-18T17:14:07Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115891/6413403"
+  },
+  {
+   "title": "261218-6-K 53-Jähriger bei Freigang aus Maßregelvollzug geflüchtet - Fahndung der Polizei läuft",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Während eines begleiteten Freigangs in der Kölner Innenstadt ist am Freitagvormittag (18. Dezember) ein Mann geflüchtet, der im Maßregelvollzug einer Klinik in Porz untergebracht ist. Die Polizei Köln hat umgehend …",
+   "source": "Polizei Köln",
+   "published": "2026-12-18T16:12:17Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413400"
+  },
+  {
+   "title": "Verkehrsunfall mit tödlich verletzter Radfahrerin",
+   "prefix": "POL-MG",
+   "place": "Mönchengladbach",
+   "teaser": "Am Freitag, 18. Dezember 2026, kam es gegen 14 Uhr im Kreuzungsbereich Fliethstraße/Rheydter Straße zu einem Verkehrsunfall, bei dem eine 20-jährige Radfahrerin tödlich verletzt wurde. Nach bisherigem Ermittlungsstand …",
+   "source": "Polizei Mönchengladbach",
+   "published": "2026-12-18T15:56:12Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30127/6413392"
+  },
+  {
+   "title": "Goch - Damenfahrrad aufgefunden und sichergestellt: Kripo sucht Eigentümer",
+   "prefix": "POL-KLE",
+   "place": "Goch",
+   "teaser": "Durch einen aufmerksamen Bürger und seinen Sohn wurde am Donnerstag (10. Dezember 2026) ein Damenfahrrad, im Bereich der Schützenstraße in Goch, aufgefunden. Das Rad der Marke \"Anno 1900\", bei welchem die Bremsen defekt sind, wurde …",
+   "source": "Kreispolizeibehörde Kleve",
+   "published": "2026-12-18T15:13:05Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65849/6413380"
+  },
+  {
+   "title": "261218-5-K Mutmaßliches Tötungsdelikt in Neuehrenfeld - Mordkommission sucht Zeugen",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Staatsanwaltschaft und Polizei Köln geben bekannt: Am Freitagmittag (18. Dezember) haben Rettungskräfte eine schwer verletzte Frau in einer Wohnung in der Merkensstraße im Kölner Stadtteil Neuehrenfeld gefunden. Trotz sofort …",
+   "source": "Polizei Köln",
+   "published": "2026-12-18T15:05:59Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413377"
+  },
+  {
+   "title": "261218-4-K/SI Vermisstenfahndung - Bezüge nach Köln",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Pressemeldung der Polizei Siegen-Wittgenstein Die Polizei sucht erneut eine vermisste 16-Jährige. Nachdem das Mädchen am letzten Wochenende wohlbehalten aufgefunden werden konnte (wir berichteten …",
+   "source": "Polizei Köln",
+   "published": "2026-12-18T15:00:28Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413375"
+  },
   {
    "title": "Hochfeld: Schusswaffen und Kokain sichergestellt - 21-Jähriger gefasst",
    "prefix": "POL-DU",
@@ -56,87 +137,6 @@
    "source": "Polizei Mönchengladbach",
    "published": "2026-12-18T14:16:21Z",
    "link": "https://www.presseportal.de/blaulicht/pm/30127/6413351"
-  },
-  {
-   "title": "Viersen-Dülken: Polizei erwischt Einbrecher auf frischer Tat",
-   "prefix": "POL-VIE",
-   "place": "Viersen-Dülken",
-   "teaser": "Am Donnerstagabend hat die Polizei einen Einbrecher vorläufig festgenommen. Am 17. Dezember wurde der Polizei gegen 21:15 Uhr ein Einbruch in ein Vereinsheim eines Tennisclubs im Birkenweg in Dülken gemeldet. Als die …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-18T14:04:12Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6413344"
-  },
-  {
-   "title": "261218-3-K Mutmaßliche Motorraddiebe in flagranti gestellt - Haftrichter",
-   "prefix": "POL-K",
-   "place": "Köln",
-   "teaser": "Die Polizei Köln hat in der Nacht auf Freitag (18. Dezember) gegen 4.40 Uhr an der Longericher Straße in Nippes zwei 25- und 26-Jährige festgenommen, die kurz zuvor zwei Motorräder aus einer Garage an der Werkstattstraße gestohlen …",
-   "source": "Polizei Köln",
-   "published": "2026-12-18T14:00:14Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413342"
-  },
-  {
-   "title": "Angeblicher Messerschleifer bestiehlt 80-Jährige in ihrer Wohnung",
-   "prefix": "POL-OB",
-   "place": "Oberhausen",
-   "teaser": "Am Donnerstag (17.12.) wurde eine 80-jährige Oberhausenerin Opfer eines Trickdiebstahls in ihrer Wohnung. Gegen 12 Uhr klingelte ein bislang unbekannter Mann an ihrer Wohnungstür und gab sich als Messerschleifer aus. Er bot der …",
-   "source": "Polizeipräsidium Oberhausen",
-   "published": "2026-12-18T14:00:04Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/62138/6413341"
-  },
-  {
-   "title": "Duisburg-Nord: Gemeinsamer Schwerpunkteinsatz mit Netzwerkpartnern - Bilanz",
-   "prefix": "POL-DU",
-   "place": "Duisburg",
-   "teaser": "Die Polizei Duisburg führte unter Beteiligung von Netzwerkpartnern am Donnerstag (17. Dezember) in der Zeit zwischen 17:30 und 23:00 Uhr einen Schwerpunkteinsatz im Duisburger Norden mit dem Ziel durch, die Einhaltung geltenden …",
-   "source": "Polizei Duisburg",
-   "published": "2026-12-18T14:00:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/50510/6413340"
-  },
-  {
-   "title": "Falsche Polizeibeamte - Geldabholer vorläufig festgenommen und in U-Haft",
-   "prefix": "POL-GT",
-   "place": "Gütersloh",
-   "teaser": "Harsewinkel (MK) - Zivile Beamte der Polizei Gütersloh nahmen am Donnerstagmittag (17.12.) in Harsewinkel einen 35-jährigen Mann mit moldauischer Staatangehörigkeit vorläufig fest, nachdem dieser als Geldabholer bei einem …",
-   "source": "Polizei Gütersloh",
-   "published": "2026-12-18T13:55:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/23127/6413338"
-  },
-  {
-   "title": "261218-2-K/DU Gewässerverunreinigung im Hafen Köln-Deutz",
-   "prefix": "POL-K",
-   "place": "Köln",
-   "teaser": "Pressemeldung der Polizei Duisburg: Am Mittwochnachmittag (16. Dezember, 15:20 Uhr) lief Öl aus einem Tank eines Fahrgastkabinenschiffs über und gelangte im Hafen Köln-Deutz in den Rhein (Rheinkilometer 686,7). Als die …",
-   "source": "Polizei Köln",
-   "published": "2026-12-18T13:49:54Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413331"
-  },
-  {
-   "title": "Polizei sucht 16-jähriges Mädchen #polsiwi",
-   "prefix": "POL-SI",
-   "place": "Weidenau/Köln",
-   "teaser": "Die Polizei sucht erneut eine vermisste 16-Jährige. Nachdem das Mädchen am letzten Wochenende wohlbehalten aufgefunden werden konnte (wir berichteten …",
-   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
-   "published": "2026-12-18T13:37:39Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65854/6413320"
-  },
-  {
-   "title": "BPOL NRW: Dank erfolgreicher Ermittlungsarbeit der Bundespolizei erhält Geschädigter rund 32.000 Euro zurück",
-   "prefix": "",
-   "place": "Mönchengladbach",
-   "teaser": "Im Zuge umfangreicher Ermittlungen gelang es der Bundespolizei, entwendetes Eigentum einem Geschädigten zurückzugeben. Dabei handelte es sich unter anderem um Bargeld in Höhe von rund 32.000 Euro. Bereits am 19. Oktober …",
-   "source": "Bundespolizeidirektion Sankt Augustin",
-   "published": "2026-12-18T13:31:07Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70116/6413309"
-  },
-  {
-   "title": "Öffentlichkeitsfahndung nach Ladendiebstahl",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Mit Bildern aus einer Überwachungskamera sucht die Polizei Gelsenkirchen nach Tatverdächtigen, die am Donnerstag, 27. August 2026, einen Karton mit mehreren Stangen Zigaretten aus einem Getränkemarkt in Schalke entwendet …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-18T13:28:30Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413308"
   }
  ]
 }
