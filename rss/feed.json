@@ -1,8 +1,26 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-18T19:55:39Z",
+ "checked": "2026-12-18T23:13:13Z",
  "items": [
+  {
+   "title": "Verpuffung in einem Mehrfamilienhaus mit einer verletzten Person und Gebäudeschaden",
+   "prefix": "FW-W",
+   "place": "Wuppertal",
+   "teaser": "Am heutigen Abend (18.12.2026)gegen 19:15 Uhr, wurde die Feuerwehr Wuppertal zu einem Schadenereignis in der Friedrichstraße, in der Wuppertaler Nordstadt, alarmiert. Ersten Erkenntnissen zufolge kam es in der ersten Etage eines …",
+   "source": "Feuerwehr Wuppertal",
+   "published": "2026-12-18T20:13:21Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6413426"
+  },
+  {
+   "title": "FW Hünxe: Einsatzreicher Freitag - 3 Einsätze für die Feuerwehr Hünxe",
+   "prefix": "",
+   "place": "Hünxe",
+   "teaser": "Die Einheiten Hünxe, Bruckhausen und Bucholtwelmen wurden am 18. Dezember 2026 um 11:17 Uhr mit dem Einsatzstichwort \"Ausgelöste Brandmeldeanlage\" zur Werner-Heisenberg-Straße im Ortsteil Bucholtwelmen alarmiert. Durch Bauarbeiten …",
+   "source": "Freiwillige Feuerwehr Hünxe",
+   "published": "2026-12-18T19:39:39Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/133631/6413422"
+  },
   {
    "title": "Stufe für Stufe zum guten Zweck - Polizeinachwuchskräfte bezwingen beim \"LVMountain-Run 2026\" den Mount Everest",
    "prefix": "POL-MS",
@@ -119,24 +137,6 @@
    "source": "Kreispolizeibehörde Kleve",
    "published": "2026-12-18T14:42:53Z",
    "link": "https://www.presseportal.de/blaulicht/pm/65849/6413365"
-  },
-  {
-   "title": "Öffentlichkeitsfahndung nach vermisster 13jähriger aus Welver.",
-   "prefix": "POL-SO",
-   "place": "Welver",
-   "teaser": "Die Polizei bittet die Bevölkerung um Mithilfe bei der Suche nach der vermissten 13-jährigen Amy K. Amy K. verließ am 10.12.2026 ihre Wohnanschrift in Welver und ist seitdem unbekannten Aufenthaltes. Die Vermisste wird wie folgt …",
-   "source": "Kreispolizeibehörde Soest",
-   "published": "2026-12-18T14:23:54Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65855/6413355"
-  },
-  {
-   "title": "Bezirksdienstbeamter stellt mutmaßlichen Drogenhandel in Rheindahlen fest",
-   "prefix": "POL-MG",
-   "place": "Mönchengladbach",
-   "teaser": "Am Donnerstag, 17. Dezember, gegen 15:00 Uhr, beobachtete ein Bezirksdienstbeamter der Polizei Mönchengladbach im Rahmen seiner Streifentätigkeit in Rheindahlen einen 22-Jährigen, der augenscheinlich gerade …",
-   "source": "Polizei Mönchengladbach",
-   "published": "2026-12-18T14:16:21Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30127/6413351"
   }
  ]
 }
