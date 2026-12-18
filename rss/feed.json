@@ -1,8 +1,26 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-17T23:52:27Z",
+ "checked": "2026-12-18T02:51:40Z",
  "items": [
+  {
+   "title": "Verkehrsunfall mit drei Verletzten - Taxi prallt gegen Baum",
+   "prefix": "POL-MG",
+   "place": "Mönchengladbach",
+   "teaser": "Am Donnerstag, 17. Dezember 2026, gegen 18:46 Uhr, ereignete sich in Mönchengladbach-Eicken ein Verkehrsunfall, bei dem drei Personen verletzt wurden. Nach bisherigem Ermittlungsstand befuhr ein 24-jähriger mit seinem Pkw …",
+   "source": "Polizei Mönchengladbach",
+   "published": "2026-12-18T01:27:59Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30127/6412715"
+  },
+  {
+   "title": "FW Finnentrop: Scheunenbrand fordert rund 110 Einsatzkräfte",
+   "prefix": "",
+   "place": "Finnentrop",
+   "teaser": "Am Donnerstagabend, dem 17. Dezember 2026, wurde die Feuerwehr gegen 21:49 Uhr mit dem Stichwort \"Feuer 3 - Gebäudebrand\" nach Finnentrop-Hülschotten alarmiert. Vor Ort stellte sich heraus, dass eine Scheune, in der sich mehrere …",
+   "source": "Freiwillige Feuerwehr Finnentrop",
+   "published": "2026-12-18T00:40:09Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/165856/6412711"
+  },
   {
    "title": "Update zur Vermisstenfahndung: Jörg B. ist wieder da!",
    "prefix": "POL-BO",
@@ -119,24 +137,6 @@
    "source": "Polizei Wuppertal",
    "published": "2026-12-17T14:41:21Z",
    "link": "https://www.presseportal.de/blaulicht/pm/11811/6412624"
-  },
-  {
-   "title": "25-jährige E-Bike-Fahrerin verletzt - Unfallflucht",
-   "prefix": "POL-GT",
-   "place": "Gütersloh",
-   "teaser": "Steinhagen (FK) - Zwischen einer 25-jährigen E-Bike-Fahrerin und einem bislang unbekannten Fahrradfahrer kam es am Mittwochmorgen (16.12., 06.45 Uhr) zu einem Verkehrsunfall. Die Frau aus Steinhagen befuhr die Bielefelder Straße …",
-   "source": "Polizei Gütersloh",
-   "published": "2026-12-17T14:35:24Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/23127/6412617"
-  },
-  {
-   "title": "Hauptzollamt Krefeld unterstützt Gemeinsam e.V. mit diesjähriger Weihnachtsspendenaktion",
-   "prefix": "HZA-KR",
-   "place": "Krefeld",
-   "teaser": "Im Rahmen seiner diesjährigen Weihnachtsspendenaktion hat das Hauptzollamt Krefeld eine Spendensumme in Höhe von 780 Euro an den Verein Gemeinsam e.V. übergeben. Die Spendenübergabe fand am 17. Dezember 2026 in den …",
-   "source": "Hauptzollamt Krefeld",
-   "published": "2026-12-17T14:28:06Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/121252/6412612"
   }
  ]
 }
