@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-18T08:56:00Z",
+ "checked": "2026-12-18T15:28:40Z",
  "items": [
   {
-   "title": "Kleve - Tür aufgehebelt: Täter entwenden Leiter",
-   "prefix": "POL-KLE",
-   "place": "Kleve-Brienen",
-   "teaser": "Im Zeitraum von Sonntag (13. Dezember 2026), 08:00 Uhr und Mittwoch (16. Dezember) 19:00 Uhr wurde die Tür des Lagerraums eines Vereinsheims aufgehebelt. Der oder die Täter verschafften sich Zutritt zum Lagerraum an der …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-18T08:25:43Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6412862"
-  },
-  {
-   "title": "Mutmaßlich alkoholisierter Autofahrer überschlägt sich und flüchtet zu Fuß",
-   "prefix": "POL-MI",
-   "place": "Minden",
-   "teaser": "(FW) In der Nacht zu Freitag hat sich auf der Portastraße ein Verkehrsunfall ereignet, bei dem ein Mann leicht verletzt wurde. Er hatte sich nach dem Unfall zunächst zu Fuß von der Unfallstelle entfernt, wurde aber kurz darauf von …",
-   "source": "Polizei Minden-Lübbecke",
-   "published": "2026-12-18T08:13:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43553/6412852"
-  },
-  {
-   "title": "Schwerer Unfall in Witten: Kleinkraftradfahrer kommt ins Krankenhaus",
-   "prefix": "POL-BO",
-   "place": "Witten",
-   "teaser": "Ein Unfall in Witten-Annen forderte am Donnerstagnachmittag, 17. Dezember, einen schwerverletzten Kleinkraftradfahrer (61, aus Witten). Nach aktuellem Stand bog ein Autofahrer (86, aus Witten) gegen 17.15 Uhr von der Dortmunder …",
-   "source": "Polizei Bochum",
-   "published": "2026-12-18T08:10:32Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11530/6412848"
-  },
-  {
-   "title": "Moers - Einbruch in Restaurant - Bargeld entwendet / Polizei sucht Zeugen",
-   "prefix": "POL-WES",
-   "place": "Moers",
-   "teaser": "Unbekannte Täter sind in der Zeit zwischen dem 16.12.2026, 22:25 Uhr, und dem 17.12.2026, 02:00 Uhr, in ein Restaurant am Nordring eingebrochen. Die Täter hebelten die Eingangstür auf und verschafften sich so Zutritt zu den …",
-   "source": "Kreispolizeibehörde Wesel",
-   "published": "2026-12-18T07:58:21Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65858/6412819"
-  },
-  {
-   "title": "Rheinberg - Auto liegt nach Kollision auf dem Dach",
-   "prefix": "POL-WES",
-   "place": "Rheinberg",
-   "teaser": "Gestern kollidierte eine Autofahrerin gegen 16:25 Uhr auf der Alpener Straße in Millingen mit einem am Straßenrand geparkten Pkw. Eine Rheinbergerin befuhr die Alpener Straße in Fahrtrichtung Saalhoffer Straße. In Höhe der …",
-   "source": "Kreispolizeibehörde Wesel",
-   "published": "2026-12-18T07:56:55Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65858/6412817"
-  },
-  {
-   "title": "BPOL NRW: Kontrolle der Bundespolizei offenbart Untersuchungshaftbefehl",
-   "prefix": "",
-   "place": "Köln",
-   "teaser": "Gestern Nachmittag (17. Dezember) kontrollierten Bundespolizisten einen Mann in Köln. Ein Amtsgericht suchte bereits nach ihm. Gegen 17:45 Uhr bestreiften Beamte den Kölner Hauptbahnhof und hielten einen 35-jährigen russischen …",
-   "source": "Bundespolizeidirektion Sankt Augustin",
-   "published": "2026-12-18T07:54:02Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70116/6412812"
-  },
-  {
-   "title": "BPOL NRW: Kabel durchgeschnitten - Bundespolizei ermittelt gegen auf frischer Tat erwischtes Duo",
-   "prefix": "",
-   "place": "Essen",
-   "teaser": "Gestern Abend (17. Dezember) beobachte das Sicherheitspersonal der Deutschen Bahn AG in Essen, wie zwei Tatverdächtige Kupferkabel durchtrennten. Die Bundespolizei nahm diese vorläufig fest. Gegen 23:20 Uhr informierten …",
-   "source": "Bundespolizeidirektion Sankt Augustin",
-   "published": "2026-12-18T07:35:17Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70116/6412798"
-  },
-  {
-   "title": "Warendorf/Oelde. Falsche Monteure - Hinweise erbeten",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Zwei unbekannte Täter haben sich in Warendorf Zugang zur Wohnung einer 83-jährigen Frau an der Münsterstraße verschafft - die Männer hatten angegeben den Wasserzähler ablesen zu müssen. Zunächst betrat nur ein Mann die …",
-   "source": "Polizei Warendorf",
-   "published": "2026-12-18T07:27:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6412780"
-  },
-  {
-   "title": "Einbrüche im HSK",
-   "prefix": "POL-HSK",
-   "place": "Hochsauerlandkreis",
-   "teaser": "Marsberg Am 17.12.2026 zwischen 14:00 Uhr und 20:15 Uhr verschafften sich bislang unbekannte Täter gewaltsam Zugang in ein Einfamilienhaus in der Sauerlandstraße in Marsberg-Bredelar. An der Hauseingangstür konnten …",
-   "source": "Kreispolizeibehörde Hochsauerlandkreis",
-   "published": "2026-12-18T07:22:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65847/6412778"
-  },
-  {
-   "title": "Stadtgebiet: MSV Duisburg empfängt Alemannia Aachen - Polizei setzt auf die Stadionallianzen",
+   "title": "Hochfeld: Schusswaffen und Kokain sichergestellt - 21-Jähriger gefasst",
    "prefix": "POL-DU",
    "place": "Duisburg",
-   "teaser": "Am kommenden Samstag (19. Dezember 2026) empfängt der MSV Duisburg um 14 Uhr die Mannschaft von Alemannia Aachen in der Schauinsland-Reisen-Arena. Zum letzten Spiel vor der Winterpause werden zahlreiche Fußballfans aus beiden …",
+   "teaser": "Polizisten kontrollierten am Mittwochmittag (16. Dezember, 13:20 Uhr) auf der Tersteegenstraße einen 21-jährigen Duisburger und fanden bei ihm eine scharfe Schusswaffe samt Munition sowie eine geringe Menge Kokain. Die Beamten …",
    "source": "Polizei Duisburg",
-   "published": "2026-12-18T07:00:10Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/50510/6412764"
+   "published": "2026-12-18T14:50:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/50510/6413369"
   },
   {
-   "title": "Einsatz in Aachen: Polizei entdeckt Cannabisplantage und Waffen",
-   "prefix": "POL-AC",
-   "place": "Aachen",
-   "teaser": "Am Mittwochnachmittag (16.12.2026) ist es in der Hüttenstraße im Stadtteil Rothe Erde zu einem Streit zwischen zwei Männern gekommen. Im Rahmen der Auseinandersetzung wurden zwei Schüsse aus einer Schreckschusswaffe abgegeben. …",
-   "source": "Polizei Aachen",
-   "published": "2026-12-18T06:58:11Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11559/6412759"
+   "title": "Trickdiebstahl durch falsche Wasserwerker in Rheindahlen - Polizei sucht Zeugen",
+   "prefix": "POL-MG",
+   "place": "Mönchengladbach",
+   "teaser": "Am Freitag, 18. Dezember 2026, gegen 13:10 Uhr wurde die Polizei zu einem Trickdiebstahl auf der Adam-Romboy-Straße gerufen. Nach bisherigen Erkenntnissen hatten kurz zuvor zwei bislang unbekannte Männer an der Wohnung …",
+   "source": "Polizei Mönchengladbach",
+   "published": "2026-12-18T14:48:12Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30127/6413368"
   },
   {
-   "title": "Bergisch Gladbach - Motorradfahrer bei Einfahrt auf Fahrbahn übersehen - Eine Person schwer verletzt",
-   "prefix": "POL-RBK",
-   "place": "Bergisch Gladbach",
-   "teaser": "Am Donnerstagmorgen (17.12.) ereignete sich ein Verkehrsunfall auf der Straße Lustheide, bei dem ein Motorradfahrer verletzt worden ist. Um 07:30 Uhr beabsichtigte eine 44-jährige Bergisch Gladbacherin mit ihrem Pkw von …",
-   "source": "Polizei Rheinisch-Bergischer Kreis",
-   "published": "2026-12-18T06:42:08Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/62459/6412755"
+   "title": "Geldern - Grauer VW Golf beschädigt: Polizei ermittelt und sucht Zeugen",
+   "prefix": "POL-KLE",
+   "place": "Geldern",
+   "teaser": "Am Samstag (12. Dezember 2026) kam es zwischen 12:40 Uhr und 12:55 Uhr am Harttor in Geldern zu einer Verkehrsunfallflucht. Ein unbekannter Verkehrsteilnehmender beschädigte, auf dem Parkplatz eines Discounters, einen abgestellten …",
+   "source": "Kreispolizeibehörde Kleve",
+   "published": "2026-12-18T14:43:27Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65849/6413367"
   },
   {
-   "title": "Odenthal - Lenkrad aus Mercedes entwendet",
-   "prefix": "POL-RBK",
-   "place": "Odenthal",
-   "teaser": "Die Polizei sucht aktuell nach Zeugen, die möglicherweise Hinweise zu einem Pkw-Aufbruch in Odenthal-Voiswinkel machen können. Bislang unbekannte Täter schlugen in der Zeit zwischen Mittwoch (16.12.), 19:00 Uhr, und Donnerstag …",
-   "source": "Polizei Rheinisch-Bergischer Kreis",
-   "published": "2026-12-18T06:40:29Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/62459/6412753"
+   "title": "Geldern - Pkw auf Parkplatz beschädigt: Zeugen nach Verkehrsunfallflucht gesucht",
+   "prefix": "POL-KLE",
+   "place": "Geldern",
+   "teaser": "Am Donnerstag (17. Dezember 2026) kam es zwischen 10:00 Uhr und 14:45 Uhr an der Egmondstraße in Geldern zu einer Verkehrsunfallflucht. Durch einen bislang unbekannten Verkehrsteilnehmenden wurde ein grauer Dacia Logan, welcher auf …",
+   "source": "Kreispolizeibehörde Kleve",
+   "published": "2026-12-18T14:42:53Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65849/6413365"
   },
   {
-   "title": "Bergisch Gladbach - Zeugen nach Einbruch in Einfamilienhaus gesucht",
-   "prefix": "POL-RBK",
-   "place": "Bergisch Gladbach",
-   "teaser": "Am gestrigen Donnerstag (17.12.) brachen unbekannte Täter zwischen 06:30 Uhr und 22:15 Uhr in ein Einfamilienhaus in der Straße Vürfels in Lustheide ein. Der Bewohner hatte bei seiner Rückkehr die Tür zum Garten …",
-   "source": "Polizei Rheinisch-Bergischer Kreis",
-   "published": "2026-12-18T06:39:30Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/62459/6412752"
+   "title": "Öffentlichkeitsfahndung nach vermisster 13jähriger aus Welver.",
+   "prefix": "POL-SO",
+   "place": "Welver",
+   "teaser": "Die Polizei bittet die Bevölkerung um Mithilfe bei der Suche nach der vermissten 13-jährigen Amy K. Amy K. verließ am 10.12.2026 ihre Wohnanschrift in Welver und ist seitdem unbekannten Aufenthaltes. Die Vermisste wird wie folgt …",
+   "source": "Kreispolizeibehörde Soest",
+   "published": "2026-12-18T14:23:54Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65855/6413355"
   },
   {
-   "title": "Lüdinghausen, Drei-Felder-Weg/ Einbruch",
-   "prefix": "POL-COE",
-   "place": "Coesfeld",
-   "teaser": "Durch Aufhebeln einer Tür gelangten Unbekannte am Donnerstag (17.12.2026) am Drei-Felder-Weg in ein Haus. Geschehen ist das zwischen 17:00 Uhr und 22:45 Uhr. Die Täter entwendeten unter anderem Schmuck. Die Polizei in …",
-   "source": "Polizei Coesfeld",
-   "published": "2026-12-18T06:34:16Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/6006/6412750"
+   "title": "Bezirksdienstbeamter stellt mutmaßlichen Drogenhandel in Rheindahlen fest",
+   "prefix": "POL-MG",
+   "place": "Mönchengladbach",
+   "teaser": "Am Donnerstag, 17. Dezember, gegen 15:00 Uhr, beobachtete ein Bezirksdienstbeamter der Polizei Mönchengladbach im Rahmen seiner Streifentätigkeit in Rheindahlen einen 22-Jährigen, der augenscheinlich gerade …",
+   "source": "Polizei Mönchengladbach",
+   "published": "2026-12-18T14:16:21Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30127/6413351"
+  },
+  {
+   "title": "Viersen-Dülken: Polizei erwischt Einbrecher auf frischer Tat",
+   "prefix": "POL-VIE",
+   "place": "Viersen-Dülken",
+   "teaser": "Am Donnerstagabend hat die Polizei einen Einbrecher vorläufig festgenommen. Am 17. Dezember wurde der Polizei gegen 21:15 Uhr ein Einbruch in ein Vereinsheim eines Tennisclubs im Birkenweg in Dülken gemeldet. Als die …",
+   "source": "Kreispolizeibehörde Viersen",
+   "published": "2026-12-18T14:04:12Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65857/6413344"
+  },
+  {
+   "title": "261218-3-K Mutmaßliche Motorraddiebe in flagranti gestellt - Haftrichter",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Die Polizei Köln hat in der Nacht auf Freitag (18. Dezember) gegen 4.40 Uhr an der Longericher Straße in Nippes zwei 25- und 26-Jährige festgenommen, die kurz zuvor zwei Motorräder aus einer Garage an der Werkstattstraße gestohlen …",
+   "source": "Polizei Köln",
+   "published": "2026-12-18T14:00:14Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413342"
+  },
+  {
+   "title": "Angeblicher Messerschleifer bestiehlt 80-Jährige in ihrer Wohnung",
+   "prefix": "POL-OB",
+   "place": "Oberhausen",
+   "teaser": "Am Donnerstag (17.12.) wurde eine 80-jährige Oberhausenerin Opfer eines Trickdiebstahls in ihrer Wohnung. Gegen 12 Uhr klingelte ein bislang unbekannter Mann an ihrer Wohnungstür und gab sich als Messerschleifer aus. Er bot der …",
+   "source": "Polizeipräsidium Oberhausen",
+   "published": "2026-12-18T14:00:04Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/62138/6413341"
+  },
+  {
+   "title": "Duisburg-Nord: Gemeinsamer Schwerpunkteinsatz mit Netzwerkpartnern - Bilanz",
+   "prefix": "POL-DU",
+   "place": "Duisburg",
+   "teaser": "Die Polizei Duisburg führte unter Beteiligung von Netzwerkpartnern am Donnerstag (17. Dezember) in der Zeit zwischen 17:30 und 23:00 Uhr einen Schwerpunkteinsatz im Duisburger Norden mit dem Ziel durch, die Einhaltung geltenden …",
+   "source": "Polizei Duisburg",
+   "published": "2026-12-18T14:00:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/50510/6413340"
+  },
+  {
+   "title": "Falsche Polizeibeamte - Geldabholer vorläufig festgenommen und in U-Haft",
+   "prefix": "POL-GT",
+   "place": "Gütersloh",
+   "teaser": "Harsewinkel (MK) - Zivile Beamte der Polizei Gütersloh nahmen am Donnerstagmittag (17.12.) in Harsewinkel einen 35-jährigen Mann mit moldauischer Staatangehörigkeit vorläufig fest, nachdem dieser als Geldabholer bei einem …",
+   "source": "Polizei Gütersloh",
+   "published": "2026-12-18T13:55:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/23127/6413338"
+  },
+  {
+   "title": "261218-2-K/DU Gewässerverunreinigung im Hafen Köln-Deutz",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Pressemeldung der Polizei Duisburg: Am Mittwochnachmittag (16. Dezember, 15:20 Uhr) lief Öl aus einem Tank eines Fahrgastkabinenschiffs über und gelangte im Hafen Köln-Deutz in den Rhein (Rheinkilometer 686,7). Als die …",
+   "source": "Polizei Köln",
+   "published": "2026-12-18T13:49:54Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413331"
+  },
+  {
+   "title": "Polizei sucht 16-jähriges Mädchen #polsiwi",
+   "prefix": "POL-SI",
+   "place": "Weidenau/Köln",
+   "teaser": "Die Polizei sucht erneut eine vermisste 16-Jährige. Nachdem das Mädchen am letzten Wochenende wohlbehalten aufgefunden werden konnte (wir berichteten …",
+   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
+   "published": "2026-12-18T13:37:39Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65854/6413320"
+  },
+  {
+   "title": "BPOL NRW: Dank erfolgreicher Ermittlungsarbeit der Bundespolizei erhält Geschädigter rund 32.000 Euro zurück",
+   "prefix": "",
+   "place": "Mönchengladbach",
+   "teaser": "Im Zuge umfangreicher Ermittlungen gelang es der Bundespolizei, entwendetes Eigentum einem Geschädigten zurückzugeben. Dabei handelte es sich unter anderem um Bargeld in Höhe von rund 32.000 Euro. Bereits am 19. Oktober …",
+   "source": "Bundespolizeidirektion Sankt Augustin",
+   "published": "2026-12-18T13:31:07Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/70116/6413309"
+  },
+  {
+   "title": "Öffentlichkeitsfahndung nach Ladendiebstahl",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Mit Bildern aus einer Überwachungskamera sucht die Polizei Gelsenkirchen nach Tatverdächtigen, die am Donnerstag, 27. August 2026, einen Karton mit mehreren Stangen Zigaretten aus einem Getränkemarkt in Schalke entwendet …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-18T13:28:30Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413308"
   }
  ]
 }
