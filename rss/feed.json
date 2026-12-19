@@ -1,8 +1,44 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-19T20:38:09Z",
+ "checked": "2026-12-19T23:29:11Z",
  "items": [
+  {
+   "title": "Velen: Abschlussmeldung - Pkw Brand",
+   "prefix": "POL-BOR",
+   "place": "Velen",
+   "teaser": "Aus bislang ungeklärter Ursache geriet gegen 19:25 Uhr während der Fahrt auf der B525 im Einmündungsbereich der K6 (Schlatt) ein Pkw in Brand. Die Insassen konnten das Fahrzeug unverletzt verlassen. Der Brand wurde durch die …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-19T21:00:19Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413607"
+  },
+  {
+   "title": "FW Hünxe: Verkehrsunfall auf BAB 3 - Unterstützung für den Rettungsdienst",
+   "prefix": "",
+   "place": "Hünxe",
+   "teaser": "Die Einheit Drevenack wurde am 19. Dezember 2026 um 15:48 Uhr mit dem Einsatzstichwort \"Unterstützung Rettungsdienst\" auf die BAB 3 in Fahrtrichtung Niederlande alarmiert. Auf der Autobahn hatte sich ein Verkehrsunfall zwischen zwei …",
+   "source": "Freiwillige Feuerwehr Hünxe",
+   "published": "2026-12-19T20:58:32Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/133631/6413606"
+  },
+  {
+   "title": "Brennender Adventskranz - Passantin greift rechtzeitig ein",
+   "prefix": "FW-BOT",
+   "place": "Bottrop",
+   "teaser": "Am heutigen Abend gegen 19:05 Uhr wurde eine Passantin auf einen Rauchwarnmelder aufmerksam, der in einer Wohnung an der Münsterstraße in Kirchhellen Alarm schlug. Ursache war ein brennender Adventskranz. Die Passantin machte sich …",
+   "source": "Feuerwehr Bottrop",
+   "published": "2026-12-19T20:53:33Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115891/6413605"
+  },
+  {
+   "title": "500 Euro für den Feuerwehrnachwuchs - Anonyme Spenderin unterstützt Kinder- und Jugendfeuerwehr Werne",
+   "prefix": "FW-WRN",
+   "place": "Werne",
+   "teaser": "Über eine großzügige Spende in Höhe von insgesamt 500 Euro dürfen sich die Kinderfeuerwehr und die Jugendfeuerwehr der Freiwilligen Feuerwehr Werne freuen. Die Spenderin, die ausdrücklich anonym bleiben möchte, unterstützt …",
+   "source": "Freiwillige Feuerwehr Werne",
+   "published": "2026-12-19T20:24:17Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116730/6413601"
+  },
   {
    "title": "Wärmebildkamera des Polizeihubschraubers führt Einsatzkräfte zur Vermissten - Erfolgreiche Rettung aus unwegsamem Gelände",
    "prefix": "POL-EU",
@@ -101,42 +137,6 @@
    "source": "Kreispolizeibehörde Rhein-Kreis Neuss",
    "published": "2026-12-19T12:23:39Z",
    "link": "https://www.presseportal.de/blaulicht/pm/65851/6413543"
-  },
-  {
-   "title": "Betrunkener 26 Jähriger gerät in den Gegenverkehr - 3 Personen leicht verletzt #polsiwi",
-   "prefix": "POL-SI",
-   "place": "Kreuztal-Krombach",
-   "teaser": "Am Samstag (19.12.2026) kam es gegen 00:45 Uhr auf der Hagener Straße in Kreuztal-Krombach zu einem Verkehrsunfall, bei dem drei Personen leicht verletzt wurden. Ein 26-jähriger Renault-Fahrer befuhr die Hagener Straße …",
-   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
-   "published": "2026-12-19T11:05:29Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65854/6413531"
-  },
-  {
-   "title": "Fahrzeug überschlägt sich, Fahrer flüchtet",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Am Freitag morgen, kurz nach 6 Uhr, kam es zu einem Unfall auf dem Hördeweg in GE-Feldmark. Der 57-jährige Gelsenkirchener Fahrzeugführer eines Pkw beschädigte auf seiner Fahrt mehrere geparkte Pkw. Im Anschluss überschlug …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-19T10:07:02Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413522"
-  },
-  {
-   "title": "261219-1-K/BN 53-Jähriger bei Freigang aus Maßregelvollzug geflüchtet - Öffentlichkeitsfahndung",
-   "prefix": "POL-K",
-   "place": "Köln",
-   "teaser": "Nachtrag zur Pressemeldung Ziffer 6 vom 18. Dezember Auf Anordnung der Staatsanwaltschaft Bonn fahndet die Polizei Köln nun unter anderem mit einem Foto aus der polizeilichen Videobeobachtung nach einem 53-jährigen, etwa 1,73 Meter …",
-   "source": "Polizei Köln",
-   "published": "2026-12-19T09:51:44Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413516"
-  },
-  {
-   "title": "Taxi-Fahrer bei Unfall schwer verletzt",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Eine 44-jährige Gelsenkirchenerin befuhr mit ihrem PKW die Ringstraße. Im Kreuzungsbereich Ringstraße /Wildenbruchstraße kollidierte sie mit dem von rechts kommenden Taxi eines 62jährigen Gelsenkircheners. Bei der …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-19T09:26:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413510"
   }
  ]
 }
