@@ -1,8 +1,89 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-19T02:06:43Z",
+ "checked": "2026-12-19T07:47:58Z",
  "items": [
+  {
+   "title": "Tätlicher Angriff auf Polizeibeamte",
+   "prefix": "POL-HA",
+   "place": "Hagen",
+   "teaser": "Am 19.12.2026 gegen 01.50 Uhr kontrollierten Polizeibeamte der Polizeiwache Hoheleye eine 37jährige männliche Person auf einem Pedelac in der Straße Im Alten Holz. Als die Person die Polizei erblickte, versuchte er mit seinem …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-19T06:00:03Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6413462"
+  },
+  {
+   "title": "Trunkenheitsfahrt mit einem E-Scooter",
+   "prefix": "POL-HA",
+   "place": "Hagen",
+   "teaser": "In der Nacht vom 19.12.2026 kontrollierten Polizeibeamte der Polizeiwache Innenstadt einen 40jährigen Hagener, der mit seinem E-Scooter die Straße Wasserloses Tal bergauf fuhr. Bei der Kontrolle konnte in der Atemluft deutlicher …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-19T06:00:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6413461"
+  },
+  {
+   "title": "Einbrecher rammen mit Pkw Werkstattrolltor",
+   "prefix": "POL-EN",
+   "place": "Hattingen",
+   "teaser": "Am Freitag, den 18. Dezember, gegen 21.20 Uhr, kam es in der Hattinger Gottwaldstraße zu einem versuchten Einbruchdiebstahl in einer Werkstatt. Der Inhaber befand sich zum Tatzeitpunkt in seiner Werkstatt, als er hörte, wie …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-19T05:58:57Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6413460"
+  },
+  {
+   "title": "Verkehrsunfall auf der BAB 2",
+   "prefix": "FW-BOT",
+   "place": "Bottrop",
+   "teaser": "In der Nacht zum Samstag ist es gegen 00:45 Uhr auf dem Rastplatz der Autobahn A2 in Fahrtrichtung Hannover zu einem Verkehrsunfall mit einem PKW und einem LKW gekommen. Ein PKW ist aus bislang ungeklärter Ursache auf einen …",
+   "source": "Feuerwehr Bottrop",
+   "published": "2026-12-19T05:51:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115891/6413456"
+  },
+  {
+   "title": "FW Dinslaken: Mehrere Einsätze für die Feuerwehr",
+   "prefix": "",
+   "place": "Dinslaken",
+   "teaser": "Am Freitag, den 18.12.2026, ist die Feuerwehr Dinslaken bis zum Abend zu insgesamt sechs Einsätzen ausgerückt. Bereits um 7:38 Uhr wurden die Einsatzkräfte zu einem Verkehrsunfall mit vier beteiligten Fahrzeugen auf die Autobahn …",
+   "source": "Feuerwehr Dinslaken",
+   "published": "2026-12-19T05:42:47Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116534/6413454"
+  },
+  {
+   "title": "Schmuck und Bargeld bei Einbruch entwendet",
+   "prefix": "POL-EN",
+   "place": "Schwelm",
+   "teaser": "Am Freitagabend, 18. Dezember, in der Zeit zwischen 19.00 Uhr bis Mitternacht, kam es in der Winterberger Straße in Schwelm zu einem Einbruch in ein Mehrfamilienhaus. Im Tatzeitraum verschafften sich bislang noch unbekannte Täter …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-19T05:39:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6413451"
+  },
+  {
+   "title": "Hattingen - Einbruch in Einfamilienhaus",
+   "prefix": "POL-EN",
+   "place": "Hattingen",
+   "teaser": "Am Freitag, den 18.12.2026, zwischen 15.00 Uhr und 21.45 Uhr, hebelten unbekannte Täter die rückwärtig gelegene Terassentür eines Einfamilienhauses im Rüggenweg auf. Im Inneren durchsuchten sie diverse Räume und entfernten …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-19T05:39:08Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6413450"
+  },
+  {
+   "title": "Bergkamen - Versuchter Einbruch in Mehrfamilienhaus",
+   "prefix": "POL-UN",
+   "place": "Bergkamen",
+   "teaser": "Bislang unbekannte Täter haben im Zeitraum von Montag (14.12.2026), 12:00 Uhr, bis Freitag (18.12.2026), 12:30 Uhr, versucht, in eine Wohnung eines Mehrfamilienhauses in der Rotherbachstraße in Bergkamen einzubrechen. Die Täter …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-19T04:34:16Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6413448"
+  },
+  {
+   "title": "Holzwickede - Einbruch in Wohnung eines Mehrfamilienhauses",
+   "prefix": "POL-UN",
+   "place": "Holzwickede",
+   "teaser": "Zwischen 15:30 Uhr und 17:30 Uhr brachen bislang unbekannte Täter am Freitag (18.12.2026) in eine Wohnung an der Hamburger Allee in Holzwickede ein. Sie gelangten durch Ziehen des Schließzylinders in die Wohnung und entwendeten …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-19T04:25:47Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6413447"
+  },
   {
    "title": "Oelde. Unfall mit E-Scooter fordert einen Schwer- und einen Leichtverletzten",
    "prefix": "POL-WAF",
@@ -56,87 +137,6 @@
    "source": "Feuerwehr Mönchengladbach",
    "published": "2026-12-18T19:23:03Z",
    "link": "https://www.presseportal.de/blaulicht/pm/115879/6413419"
-  },
-  {
-   "title": "FW-Schermbeck: Mehrere Einsätze in den vergangenden 14 Tagen",
-   "prefix": "",
-   "place": "Schermbeck",
-   "teaser": "In den vergangenen Tagen wurde die Feuerwehr Schermbeck zu mehreren Einsätzen alarmiert. Am 04.12.2026 wurde der Löschzug Schermbeck um 10:22 Uhr mit dem Einsatzstichwort \"H 2 - Person in Wohnung\" zur Einsatzstelle \"Im …",
-   "source": "Feuerwehr Schermbeck",
-   "published": "2026-12-18T19:15:49Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/118232/6413417"
-  },
-  {
-   "title": "Verkehrsunfall auf der BAB A42 in Fahrtrichtung Oberhausen",
-   "prefix": "FW-BOT",
-   "place": "Bottrop",
-   "teaser": "Auf der Bundesautobahn 42 in Fahrtrichtung Oberhausen kam es kurz vor der Anschlussstelle Oberhausen-Neue Mitte zu einem Verkehrsunfall mit einem PKW. Aus bislang ungeklärter Ursache fuhr ein Pkw im Bereich der …",
-   "source": "Feuerwehr Bottrop",
-   "published": "2026-12-18T17:14:07Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115891/6413403"
-  },
-  {
-   "title": "261218-6-K 53-Jähriger bei Freigang aus Maßregelvollzug geflüchtet - Fahndung der Polizei läuft",
-   "prefix": "POL-K",
-   "place": "Köln",
-   "teaser": "Während eines begleiteten Freigangs in der Kölner Innenstadt ist am Freitagvormittag (18. Dezember) ein Mann geflüchtet, der im Maßregelvollzug einer Klinik in Porz untergebracht ist. Die Polizei Köln hat umgehend …",
-   "source": "Polizei Köln",
-   "published": "2026-12-18T16:12:17Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413400"
-  },
-  {
-   "title": "Verkehrsunfall mit tödlich verletzter Radfahrerin",
-   "prefix": "POL-MG",
-   "place": "Mönchengladbach",
-   "teaser": "Am Freitag, 18. Dezember 2026, kam es gegen 14 Uhr im Kreuzungsbereich Fliethstraße/Rheydter Straße zu einem Verkehrsunfall, bei dem eine 20-jährige Radfahrerin tödlich verletzt wurde. Nach bisherigem Ermittlungsstand …",
-   "source": "Polizei Mönchengladbach",
-   "published": "2026-12-18T15:56:12Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30127/6413392"
-  },
-  {
-   "title": "Goch - Damenfahrrad aufgefunden und sichergestellt: Kripo sucht Eigentümer",
-   "prefix": "POL-KLE",
-   "place": "Goch",
-   "teaser": "Durch einen aufmerksamen Bürger und seinen Sohn wurde am Donnerstag (10. Dezember 2026) ein Damenfahrrad, im Bereich der Schützenstraße in Goch, aufgefunden. Das Rad der Marke \"Anno 1900\", bei welchem die Bremsen defekt sind, wurde …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-18T15:13:05Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6413380"
-  },
-  {
-   "title": "261218-5-K Mutmaßliches Tötungsdelikt in Neuehrenfeld - Mordkommission sucht Zeugen",
-   "prefix": "POL-K",
-   "place": "Köln",
-   "teaser": "Staatsanwaltschaft und Polizei Köln geben bekannt: Am Freitagmittag (18. Dezember) haben Rettungskräfte eine schwer verletzte Frau in einer Wohnung in der Merkensstraße im Kölner Stadtteil Neuehrenfeld gefunden. Trotz sofort …",
-   "source": "Polizei Köln",
-   "published": "2026-12-18T15:05:59Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413377"
-  },
-  {
-   "title": "261218-4-K/SI Vermisstenfahndung - Bezüge nach Köln",
-   "prefix": "POL-K",
-   "place": "Köln",
-   "teaser": "Pressemeldung der Polizei Siegen-Wittgenstein Die Polizei sucht erneut eine vermisste 16-Jährige. Nachdem das Mädchen am letzten Wochenende wohlbehalten aufgefunden werden konnte (wir berichteten …",
-   "source": "Polizei Köln",
-   "published": "2026-12-18T15:00:28Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413375"
-  },
-  {
-   "title": "Hochfeld: Schusswaffen und Kokain sichergestellt - 21-Jähriger gefasst",
-   "prefix": "POL-DU",
-   "place": "Duisburg",
-   "teaser": "Polizisten kontrollierten am Mittwochmittag (16. Dezember, 13:20 Uhr) auf der Tersteegenstraße einen 21-jährigen Duisburger und fanden bei ihm eine scharfe Schusswaffe samt Munition sowie eine geringe Menge Kokain. Die Beamten …",
-   "source": "Polizei Duisburg",
-   "published": "2026-12-18T14:50:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/50510/6413369"
-  },
-  {
-   "title": "Trickdiebstahl durch falsche Wasserwerker in Rheindahlen - Polizei sucht Zeugen",
-   "prefix": "POL-MG",
-   "place": "Mönchengladbach",
-   "teaser": "Am Freitag, 18. Dezember 2026, gegen 13:10 Uhr wurde die Polizei zu einem Trickdiebstahl auf der Adam-Romboy-Straße gerufen. Nach bisherigen Erkenntnissen hatten kurz zuvor zwei bislang unbekannte Männer an der Wohnung …",
-   "source": "Polizei Mönchengladbach",
-   "published": "2026-12-18T14:48:12Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30127/6413368"
   }
  ]
 }
