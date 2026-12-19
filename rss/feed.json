@@ -1,8 +1,98 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-19T07:47:58Z",
+ "checked": "2026-12-19T13:39:42Z",
  "items": [
+  {
+   "title": "Öffentlichkeitsfahndung - Polizei bittet um Mithilfe bei der Suche nach einer 14 Jahre alten Jugendlichen aus Neuss",
+   "prefix": "POL-NE",
+   "place": "Neuss",
+   "teaser": "Seit Freitagvormittag (18.12.), gegen 11:30 Uhr, wird die 14 Jahre alte Chelsea V. aus Neuss vermisst. Über ihre möglichen Ziele und ihren derzeitigen Aufenthaltsort ist nichts bekannt. Der letzte bekannte Aufenthaltsort ist die …",
+   "source": "Kreispolizeibehörde Rhein-Kreis Neuss",
+   "published": "2026-12-19T12:23:39Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65851/6413543"
+  },
+  {
+   "title": "Betrunkener 26 Jähriger gerät in den Gegenverkehr - 3 Personen leicht verletzt #polsiwi",
+   "prefix": "POL-SI",
+   "place": "Kreuztal-Krombach",
+   "teaser": "Am Samstag (19.12.2026) kam es gegen 00:45 Uhr auf der Hagener Straße in Kreuztal-Krombach zu einem Verkehrsunfall, bei dem drei Personen leicht verletzt wurden. Ein 26-jähriger Renault-Fahrer befuhr die Hagener Straße …",
+   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
+   "published": "2026-12-19T11:05:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65854/6413531"
+  },
+  {
+   "title": "Fahrzeug überschlägt sich, Fahrer flüchtet",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Am Freitag morgen, kurz nach 6 Uhr, kam es zu einem Unfall auf dem Hördeweg in GE-Feldmark. Der 57-jährige Gelsenkirchener Fahrzeugführer eines Pkw beschädigte auf seiner Fahrt mehrere geparkte Pkw. Im Anschluss überschlug …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-19T10:07:02Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413522"
+  },
+  {
+   "title": "261219-1-K/BN 53-Jähriger bei Freigang aus Maßregelvollzug geflüchtet - Öffentlichkeitsfahndung",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Nachtrag zur Pressemeldung Ziffer 6 vom 18. Dezember Auf Anordnung der Staatsanwaltschaft Bonn fahndet die Polizei Köln nun unter anderem mit einem Foto aus der polizeilichen Videobeobachtung nach einem 53-jährigen, etwa 1,73 Meter …",
+   "source": "Polizei Köln",
+   "published": "2026-12-19T09:51:44Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413516"
+  },
+  {
+   "title": "Taxi-Fahrer bei Unfall schwer verletzt",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Eine 44-jährige Gelsenkirchenerin befuhr mit ihrem PKW die Ringstraße. Im Kreuzungsbereich Ringstraße /Wildenbruchstraße kollidierte sie mit dem von rechts kommenden Taxi eines 62jährigen Gelsenkircheners. Bei der …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-19T09:26:09Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413510"
+  },
+  {
+   "title": "Ladendiebin schlägt Polizisten",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Am frühen Freitagabend gegen 18:00 Uhr fiel eine 67-jährige Gelsenkirchenerin den Mitarbeitern eines Geschäftes in der Hauptstraße in Gelsenkirchen-Altstadt bei einem Ladendiebstahl auf. Aufmerksamen Mitbürgern gelang es …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-19T09:10:48Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413504"
+  },
+  {
+   "title": "Unfall auf der A2 Rastplatz Bottrop Süd - 44-Jähriger verstorben",
+   "prefix": "POL-MS",
+   "place": "Münster",
+   "teaser": "Am Freitag, 18.12.2026 gegen 23:50 Uhr ereignete sich auf der A2 bei Bottrop ein tödlicher Unfall. Ein 44-jähriger Mann aus Bottrop befuhr die A2 in Richtung Hannover. Er fuhr dann von der Autobahn auf den Rastplatz Bottrop-Süd …",
+   "source": "Polizei Münster",
+   "published": "2026-12-19T08:59:43Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11187/6413498"
+  },
+  {
+   "title": "Kellerbrand in Essen Steele - Eine Person verstorben",
+   "prefix": "FW-E",
+   "place": "Essen, 19.12.2026",
+   "teaser": "Am heutigen Samstagmorgen wurde die Feuerwehr Essen gegen 07:20 Uhr zu einem ausgelösten Rauchwarnmelder in einem Einfamilienhaus am Äbtissinsteig im Stadtteil Steele alarmiert. Beim Eintreffen der ersten Einsatzkräfte …",
+   "source": "Feuerwehr Essen",
+   "published": "2026-12-19T08:28:06Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6413488"
+  },
+  {
+   "title": "Verkehrsunfall endet in körperlicher Auseinandersetzung - Pfefferspray gegen Autofahrer eingesetzt",
+   "prefix": "POL-DN",
+   "place": "Düren",
+   "teaser": "Nach einem Verkehrsunfall auf der Neuen Jülicher Straße kam es zu einer körperlichen Auseinandersetzung zwischen einem Autofahrer und einem Fahrradfahrer aus Düren. Nach bisherigen Erkenntnissen befuhr ein 30-jähriger Pkw-Fahrer …",
+   "source": "Polizei Düren",
+   "published": "2026-12-19T08:27:03Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/8/6413487"
+  },
+  {
+   "title": "Notstrom und Funktechnik im Praxistest: Notfalltreffpunkt an der Agnes-Wenke-Schule erprobt",
+   "prefix": "FW-AR",
+   "place": "Arnsberg",
+   "teaser": "Am Samstagmorgen, 12. Dezember, hat die Feuerwehr Arnsberg gemeinsam mit weiteren Beteiligten den Notfalltreffpunkt an der Agnes-Wenke-Schule in Neheim unter realitätsnahen Bedingungen getestet. Neben einer kleinen Gruppe von …",
+   "source": "Feuerwehr der Stadt Arnsberg",
+   "published": "2026-12-19T07:30:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116297/6413478"
+  },
   {
    "title": "Tätlicher Angriff auf Polizeibeamte",
    "prefix": "POL-HA",
@@ -47,96 +137,6 @@
    "source": "Feuerwehr Dinslaken",
    "published": "2026-12-19T05:42:47Z",
    "link": "https://www.presseportal.de/blaulicht/pm/116534/6413454"
-  },
-  {
-   "title": "Schmuck und Bargeld bei Einbruch entwendet",
-   "prefix": "POL-EN",
-   "place": "Schwelm",
-   "teaser": "Am Freitagabend, 18. Dezember, in der Zeit zwischen 19.00 Uhr bis Mitternacht, kam es in der Winterberger Straße in Schwelm zu einem Einbruch in ein Mehrfamilienhaus. Im Tatzeitraum verschafften sich bislang noch unbekannte Täter …",
-   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
-   "published": "2026-12-19T05:39:25Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12726/6413451"
-  },
-  {
-   "title": "Hattingen - Einbruch in Einfamilienhaus",
-   "prefix": "POL-EN",
-   "place": "Hattingen",
-   "teaser": "Am Freitag, den 18.12.2026, zwischen 15.00 Uhr und 21.45 Uhr, hebelten unbekannte Täter die rückwärtig gelegene Terassentür eines Einfamilienhauses im Rüggenweg auf. Im Inneren durchsuchten sie diverse Räume und entfernten …",
-   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
-   "published": "2026-12-19T05:39:08Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12726/6413450"
-  },
-  {
-   "title": "Bergkamen - Versuchter Einbruch in Mehrfamilienhaus",
-   "prefix": "POL-UN",
-   "place": "Bergkamen",
-   "teaser": "Bislang unbekannte Täter haben im Zeitraum von Montag (14.12.2026), 12:00 Uhr, bis Freitag (18.12.2026), 12:30 Uhr, versucht, in eine Wohnung eines Mehrfamilienhauses in der Rotherbachstraße in Bergkamen einzubrechen. Die Täter …",
-   "source": "Kreispolizeibehörde Unna",
-   "published": "2026-12-19T04:34:16Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65856/6413448"
-  },
-  {
-   "title": "Holzwickede - Einbruch in Wohnung eines Mehrfamilienhauses",
-   "prefix": "POL-UN",
-   "place": "Holzwickede",
-   "teaser": "Zwischen 15:30 Uhr und 17:30 Uhr brachen bislang unbekannte Täter am Freitag (18.12.2026) in eine Wohnung an der Hamburger Allee in Holzwickede ein. Sie gelangten durch Ziehen des Schließzylinders in die Wohnung und entwendeten …",
-   "source": "Kreispolizeibehörde Unna",
-   "published": "2026-12-19T04:25:47Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65856/6413447"
-  },
-  {
-   "title": "Oelde. Unfall mit E-Scooter fordert einen Schwer- und einen Leichtverletzten",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Am Freitag, 18.12.2026, gegen 19:45 Uhr befuhr ein 30-jähriger Oelder mit einem E-Scooter in Oelde die Straße Zum Geisterholz. Mit auf dem Fahrzeug befand sich ein 29-jähriger Mann aus Rheda-Wiedenbrück. Aus noch ungeklärter …",
-   "source": "Polizei Warendorf",
-   "published": "2026-12-18T23:54:53Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6413433"
-  },
-  {
-   "title": "Oelde. Alkoholisiert und ohne Fahrerlaubnis mit dem Auto gefahren",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Am Freitag, 18.12.2026, gegen 21.35 Uhr wurde der Polizei ein auffällig fahrender PKW in Oelde gemeldet. Polizeibeamte konnten den Ford auf der Ambrosiusstraße antreffen. Bei der Überprüfung des 18-jährigen Fahrers aus Oelde …",
-   "source": "Polizei Warendorf",
-   "published": "2026-12-18T23:25:25Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6413432"
-  },
-  {
-   "title": "Verpuffung in einem Mehrfamilienhaus mit einer verletzten Person und Gebäudeschaden",
-   "prefix": "FW-W",
-   "place": "Wuppertal",
-   "teaser": "Am heutigen Abend (18.12.2026)gegen 19:15 Uhr, wurde die Feuerwehr Wuppertal zu einem Schadenereignis in der Friedrichstraße, in der Wuppertaler Nordstadt, alarmiert. Ersten Erkenntnissen zufolge kam es in der ersten Etage eines …",
-   "source": "Feuerwehr Wuppertal",
-   "published": "2026-12-18T20:13:21Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115885/6413426"
-  },
-  {
-   "title": "FW Hünxe: Einsatzreicher Freitag - 3 Einsätze für die Feuerwehr Hünxe",
-   "prefix": "",
-   "place": "Hünxe",
-   "teaser": "Die Einheiten Hünxe, Bruckhausen und Bucholtwelmen wurden am 18. Dezember 2026 um 11:17 Uhr mit dem Einsatzstichwort \"Ausgelöste Brandmeldeanlage\" zur Werner-Heisenberg-Straße im Ortsteil Bucholtwelmen alarmiert. Durch Bauarbeiten …",
-   "source": "Freiwillige Feuerwehr Hünxe",
-   "published": "2026-12-18T19:39:39Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/133631/6413422"
-  },
-  {
-   "title": "Stufe für Stufe zum guten Zweck - Polizeinachwuchskräfte bezwingen beim \"LVMountain-Run 2026\" den Mount Everest",
-   "prefix": "POL-MS",
-   "place": "Münster",
-   "teaser": "Gemeinsame Pressemitteilung der Polizei Münster und der LVM Versicherung Nachtrag zur Pressemitteilung \"Vom Brocken bis zum Mount Everest - im Münsteraner Treppenhaus: LVMountain-Run 2026 am 18. Dezember\" (ots vom 14.12., 10:54 …",
-   "source": "Polizei Münster",
-   "published": "2026-12-18T19:23:19Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11187/6413420"
-  },
-  {
-   "title": "Verkehrsunfall mit tödlich verletzter Radfahrerin",
-   "prefix": "FW-MG",
-   "place": "Mönchengladbach, 18.12.2027, 14:17 Uhr, Fliehstraße Kreuzung Flieschermühle",
-   "teaser": "Am Freitag, 18. Dezember 2026, kam es gegen 14 Uhr im Kreuzungsbereich Fliethstraße/Rheydter Straße zu einem Verkehrsunfall, bei dem eine 20-jährige …",
-   "source": "Feuerwehr Mönchengladbach",
-   "published": "2026-12-18T19:23:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115879/6413419"
   }
  ]
 }
