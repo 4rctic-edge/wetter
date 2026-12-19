@@ -1,8 +1,44 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-19T13:39:42Z",
+ "checked": "2026-12-19T17:53:05Z",
  "items": [
+  {
+   "title": "Gemeinsame Pressemitteilung der Staatsanwaltschaft Paderborn und der Polizei Bielefeld: Versuchtes Tötungsdelikt in Lichtenau",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "HC/ Bielefeld- Paderborn- Lichtenau- In der Nacht von Freitag, 18.12.2026, auf Samstag verletzte ein Mann in einer Unterkunft für Kurz- und Langzeitaufenthalte einen Mitbewohner lebensgefährlich. Eine Mordkommission übernahm die …",
+   "source": "Polizei Bielefeld",
+   "published": "2026-12-19T15:58:26Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6413576"
+  },
+  {
+   "title": "Rücknahme der Öffentlichkeitsfahndung der vermissten Jugendlichen",
+   "prefix": "POL-NE",
+   "place": "Neuss",
+   "teaser": "Mit Pressemeldung von heute (19.12.), 13:23 Uhr, (https://www.presseportal.de/blaulicht/pm/65851/6413543), berichteten wir von einer vermissten 14-jährigen Jugendlichen aus Neuss. Das Mädchen wurde wohlbehalten in Düsseldorf …",
+   "source": "Kreispolizeibehörde Rhein-Kreis Neuss",
+   "published": "2026-12-19T14:42:06Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65851/6413568"
+  },
+  {
+   "title": "261219-2-K Mutmaßliches Tötungsdelikt in Neuehrenfeld - Tatverdächtiger kehrt zum Tatort zurück und wird festgenommen",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Nachtrag zur Pressemitteilung Ziffer 5 vom 18. Dezember https://www.presseportal.de/blaulicht/pm/12415/6413377 Polizei und Staatsanwaltschaft Köln geben bekannt: Polizisten haben am Freitag (18. Dezember) gegen 18 Uhr an der …",
+   "source": "Polizei Köln",
+   "published": "2026-12-19T13:42:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413562"
+  },
+  {
+   "title": "BPOL NRW: Trainsurfer gestellt - Bundespolizei warnt vor den Gefahren und leitet Ermittlungsverfahren ein",
+   "prefix": "",
+   "place": "Dortmund",
+   "teaser": "Am 18. Dezember meldete eine Zeugin Personen, die sich außen an einem Zug festgehalten hatten. Bundespolizisten stellten die beiden Minderjährigen anschließend fest und übergaben sie ihren Erziehungsberechtigten. Gegen 13:55 Uhr …",
+   "source": "Bundespolizeidirektion Sankt Augustin",
+   "published": "2026-12-19T13:20:03Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/70116/6413560"
+  },
   {
    "title": "Öffentlichkeitsfahndung - Polizei bittet um Mithilfe bei der Suche nach einer 14 Jahre alten Jugendlichen aus Neuss",
    "prefix": "POL-NE",
@@ -101,42 +137,6 @@
    "source": "Polizei Hagen",
    "published": "2026-12-19T06:00:03Z",
    "link": "https://www.presseportal.de/blaulicht/pm/30835/6413462"
-  },
-  {
-   "title": "Trunkenheitsfahrt mit einem E-Scooter",
-   "prefix": "POL-HA",
-   "place": "Hagen",
-   "teaser": "In der Nacht vom 19.12.2026 kontrollierten Polizeibeamte der Polizeiwache Innenstadt einen 40jährigen Hagener, der mit seinem E-Scooter die Straße Wasserloses Tal bergauf fuhr. Bei der Kontrolle konnte in der Atemluft deutlicher …",
-   "source": "Polizei Hagen",
-   "published": "2026-12-19T06:00:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6413461"
-  },
-  {
-   "title": "Einbrecher rammen mit Pkw Werkstattrolltor",
-   "prefix": "POL-EN",
-   "place": "Hattingen",
-   "teaser": "Am Freitag, den 18. Dezember, gegen 21.20 Uhr, kam es in der Hattinger Gottwaldstraße zu einem versuchten Einbruchdiebstahl in einer Werkstatt. Der Inhaber befand sich zum Tatzeitpunkt in seiner Werkstatt, als er hörte, wie …",
-   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
-   "published": "2026-12-19T05:58:57Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12726/6413460"
-  },
-  {
-   "title": "Verkehrsunfall auf der BAB 2",
-   "prefix": "FW-BOT",
-   "place": "Bottrop",
-   "teaser": "In der Nacht zum Samstag ist es gegen 00:45 Uhr auf dem Rastplatz der Autobahn A2 in Fahrtrichtung Hannover zu einem Verkehrsunfall mit einem PKW und einem LKW gekommen. Ein PKW ist aus bislang ungeklärter Ursache auf einen …",
-   "source": "Feuerwehr Bottrop",
-   "published": "2026-12-19T05:51:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115891/6413456"
-  },
-  {
-   "title": "FW Dinslaken: Mehrere Einsätze für die Feuerwehr",
-   "prefix": "",
-   "place": "Dinslaken",
-   "teaser": "Am Freitag, den 18.12.2026, ist die Feuerwehr Dinslaken bis zum Abend zu insgesamt sechs Einsätzen ausgerückt. Bereits um 7:38 Uhr wurden die Einsatzkräfte zu einem Verkehrsunfall mit vier beteiligten Fahrzeugen auf die Autobahn …",
-   "source": "Feuerwehr Dinslaken",
-   "published": "2026-12-19T05:42:47Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116534/6413454"
   }
  ]
 }
