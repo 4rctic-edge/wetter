@@ -1,8 +1,26 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-18T23:13:13Z",
+ "checked": "2026-12-19T02:06:43Z",
  "items": [
+  {
+   "title": "Oelde. Unfall mit E-Scooter fordert einen Schwer- und einen Leichtverletzten",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Freitag, 18.12.2026, gegen 19:45 Uhr befuhr ein 30-jähriger Oelder mit einem E-Scooter in Oelde die Straße Zum Geisterholz. Mit auf dem Fahrzeug befand sich ein 29-jähriger Mann aus Rheda-Wiedenbrück. Aus noch ungeklärter …",
+   "source": "Polizei Warendorf",
+   "published": "2026-12-18T23:54:53Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6413433"
+  },
+  {
+   "title": "Oelde. Alkoholisiert und ohne Fahrerlaubnis mit dem Auto gefahren",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Freitag, 18.12.2026, gegen 21.35 Uhr wurde der Polizei ein auffällig fahrender PKW in Oelde gemeldet. Polizeibeamte konnten den Ford auf der Ambrosiusstraße antreffen. Bei der Überprüfung des 18-jährigen Fahrers aus Oelde …",
+   "source": "Polizei Warendorf",
+   "published": "2026-12-18T23:25:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6413432"
+  },
   {
    "title": "Verpuffung in einem Mehrfamilienhaus mit einer verletzten Person und Gebäudeschaden",
    "prefix": "FW-W",
@@ -119,24 +137,6 @@
    "source": "Polizei Mönchengladbach",
    "published": "2026-12-18T14:48:12Z",
    "link": "https://www.presseportal.de/blaulicht/pm/30127/6413368"
-  },
-  {
-   "title": "Geldern - Grauer VW Golf beschädigt: Polizei ermittelt und sucht Zeugen",
-   "prefix": "POL-KLE",
-   "place": "Geldern",
-   "teaser": "Am Samstag (12. Dezember 2026) kam es zwischen 12:40 Uhr und 12:55 Uhr am Harttor in Geldern zu einer Verkehrsunfallflucht. Ein unbekannter Verkehrsteilnehmender beschädigte, auf dem Parkplatz eines Discounters, einen abgestellten …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-18T14:43:27Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6413367"
-  },
-  {
-   "title": "Geldern - Pkw auf Parkplatz beschädigt: Zeugen nach Verkehrsunfallflucht gesucht",
-   "prefix": "POL-KLE",
-   "place": "Geldern",
-   "teaser": "Am Donnerstag (17. Dezember 2026) kam es zwischen 10:00 Uhr und 14:45 Uhr an der Egmondstraße in Geldern zu einer Verkehrsunfallflucht. Durch einen bislang unbekannten Verkehrsteilnehmenden wurde ein grauer Dacia Logan, welcher auf …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-18T14:42:53Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6413365"
   }
  ]
 }
