@@ -1,8 +1,62 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-19T17:53:05Z",
+ "checked": "2026-12-19T20:38:09Z",
  "items": [
+  {
+   "title": "Wärmebildkamera des Polizeihubschraubers führt Einsatzkräfte zur Vermissten - Erfolgreiche Rettung aus unwegsamem Gelände",
+   "prefix": "POL-EU",
+   "place": "Bad Münstereifel",
+   "teaser": "Am heutigen Samstag (19. Dezember 2026) erhielt die Kreispolizeibehörde Euskirchen gegen 14 Uhr Kenntnis davon, dass eine 70-jährige, an Demenz erkrankte Bewohnerin eines Seniorenzentrums in Bad Münstereifel das Gelände …",
+   "source": "Kreispolizeibehörde Euskirchen",
+   "published": "2026-12-19T19:24:43Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65841/6413595"
+  },
+  {
+   "title": "Pkw-Brand",
+   "prefix": "POL-BOR",
+   "place": "Velen",
+   "teaser": "Polizei und Feuerwehr sind zur Zeit im Einsatz bei einem Pkw-Brand in Velen, K6/B525 (Schlatt). Der Einmündungsbereich ist zur Zeit voll gesperrt. Es wird gebeten, den Bereich weiträumig zu Umfahren. Wir berichten nach. Kontakt für …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-19T19:11:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413593"
+  },
+  {
+   "title": "FW Menden: Zwei parallele Einsätze für die Feuerwehr Menden - Personensuche am Hexenteich und eingeschlossenes Kind",
+   "prefix": "",
+   "place": "Menden",
+   "teaser": "Gleich zwei parallel laufende Einsätze hatte die Feuerwehr Menden am heutigen Samstag gegen 17 Uhr zu bewältigen. Zunächst wurde durch einen Kameraden der Feuerwehr und anschließend über die Polizei eine möglicherweise im …",
+   "source": "Freiwillige Feuerwehr Menden",
+   "published": "2026-12-19T18:58:28Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/119161/6413590"
+  },
+  {
+   "title": "261219-3-K/BN Bei Freigang Geflüchteter in Bonn festgenommen - Fahndungsrücknahme",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Nachtrag zu den Pressemitteilungen Ziffer 6 vom 18. Dezember https://www.presseportal.de/blaulicht/pm/12415/6413400 sowie Ziffer 1 vom 19. Dezember https://www.presseportal.de/blaulicht/pm/12415/6413516 Polizisten haben am Samstag (19. …",
+   "source": "Polizei Köln",
+   "published": "2026-12-19T18:21:13Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413588"
+  },
+  {
+   "title": "Den Vorrang missachtet - Zwei Personen schwer verletzt",
+   "prefix": "POL-HX",
+   "place": "Steinheim",
+   "teaser": "Am späten Samstagnachmittag, 19.12.2026, kam es gegen 16:30 Uhr auf der L 823 bei Steinheim zu einem schweren Verkehrsunfall im Einmündungsbereich der Billerbecker Straße. Eine 50-jährige Frau aus Blomberg befuhr mit ihrem Pkw …",
+   "source": "Kreispolizeibehörde Höxter",
+   "published": "2026-12-19T18:21:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65848/6413587"
+  },
+  {
+   "title": "Rücknahme der Öffentlichkeitsfahndung nach vermisster 13-Jähriger",
+   "prefix": "POL-SO",
+   "place": "Welver",
+   "teaser": "Die Öffentlichkeitsfahndung (https://www.presseportal.de/blaulicht/pm/65855/6413355) nach der vermissten Amy K. wird hiermit zurückgenommen. Die 13-Jährige wurde am heutigen Samstag wohlbehalten angetroffen. Die Polizei bedankt …",
+   "source": "Kreispolizeibehörde Soest",
+   "published": "2026-12-19T17:36:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65855/6413583"
+  },
   {
    "title": "Gemeinsame Pressemitteilung der Staatsanwaltschaft Paderborn und der Polizei Bielefeld: Versuchtes Tötungsdelikt in Lichtenau",
    "prefix": "POL-BI",
@@ -83,60 +137,6 @@
    "source": "Polizei Gelsenkirchen",
    "published": "2026-12-19T09:26:09Z",
    "link": "https://www.presseportal.de/blaulicht/pm/51056/6413510"
-  },
-  {
-   "title": "Ladendiebin schlägt Polizisten",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Am frühen Freitagabend gegen 18:00 Uhr fiel eine 67-jährige Gelsenkirchenerin den Mitarbeitern eines Geschäftes in der Hauptstraße in Gelsenkirchen-Altstadt bei einem Ladendiebstahl auf. Aufmerksamen Mitbürgern gelang es …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-19T09:10:48Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413504"
-  },
-  {
-   "title": "Unfall auf der A2 Rastplatz Bottrop Süd - 44-Jähriger verstorben",
-   "prefix": "POL-MS",
-   "place": "Münster",
-   "teaser": "Am Freitag, 18.12.2026 gegen 23:50 Uhr ereignete sich auf der A2 bei Bottrop ein tödlicher Unfall. Ein 44-jähriger Mann aus Bottrop befuhr die A2 in Richtung Hannover. Er fuhr dann von der Autobahn auf den Rastplatz Bottrop-Süd …",
-   "source": "Polizei Münster",
-   "published": "2026-12-19T08:59:43Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11187/6413498"
-  },
-  {
-   "title": "Kellerbrand in Essen Steele - Eine Person verstorben",
-   "prefix": "FW-E",
-   "place": "Essen, 19.12.2026",
-   "teaser": "Am heutigen Samstagmorgen wurde die Feuerwehr Essen gegen 07:20 Uhr zu einem ausgelösten Rauchwarnmelder in einem Einfamilienhaus am Äbtissinsteig im Stadtteil Steele alarmiert. Beim Eintreffen der ersten Einsatzkräfte …",
-   "source": "Feuerwehr Essen",
-   "published": "2026-12-19T08:28:06Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/56893/6413488"
-  },
-  {
-   "title": "Verkehrsunfall endet in körperlicher Auseinandersetzung - Pfefferspray gegen Autofahrer eingesetzt",
-   "prefix": "POL-DN",
-   "place": "Düren",
-   "teaser": "Nach einem Verkehrsunfall auf der Neuen Jülicher Straße kam es zu einer körperlichen Auseinandersetzung zwischen einem Autofahrer und einem Fahrradfahrer aus Düren. Nach bisherigen Erkenntnissen befuhr ein 30-jähriger Pkw-Fahrer …",
-   "source": "Polizei Düren",
-   "published": "2026-12-19T08:27:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/8/6413487"
-  },
-  {
-   "title": "Notstrom und Funktechnik im Praxistest: Notfalltreffpunkt an der Agnes-Wenke-Schule erprobt",
-   "prefix": "FW-AR",
-   "place": "Arnsberg",
-   "teaser": "Am Samstagmorgen, 12. Dezember, hat die Feuerwehr Arnsberg gemeinsam mit weiteren Beteiligten den Notfalltreffpunkt an der Agnes-Wenke-Schule in Neheim unter realitätsnahen Bedingungen getestet. Neben einer kleinen Gruppe von …",
-   "source": "Feuerwehr der Stadt Arnsberg",
-   "published": "2026-12-19T07:30:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116297/6413478"
-  },
-  {
-   "title": "Tätlicher Angriff auf Polizeibeamte",
-   "prefix": "POL-HA",
-   "place": "Hagen",
-   "teaser": "Am 19.12.2026 gegen 01.50 Uhr kontrollierten Polizeibeamte der Polizeiwache Hoheleye eine 37jährige männliche Person auf einem Pedelac in der Straße Im Alten Holz. Als die Person die Polizei erblickte, versuchte er mit seinem …",
-   "source": "Polizei Hagen",
-   "published": "2026-12-19T06:00:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6413462"
   }
  ]
 }
