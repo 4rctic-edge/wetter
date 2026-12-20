@@ -1,8 +1,125 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-20T02:07:25Z",
+ "checked": "2026-12-20T07:58:31Z",
  "items": [
+  {
+   "title": "Häusliche Gewalt - Mann würgt Ex-Partnerin und muss Wohnung verlassen",
+   "prefix": "POL-HA",
+   "place": "Hagen",
+   "teaser": "Am Samstagabend (19.12.2026) wurde die Polizei um 20:55 Uhr wegen eines Streits in den Hagener Stadtteil Mittelstadt gerufen. Zeugen berichteten, dass ein Mann eine Frau geschlagen hatte. Vor Ort trafen die Einsatzkräfte auf eine …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-20T07:12:28Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6413686"
+  },
+  {
+   "title": "Fußgänger bei Verkehrsunfall schwer verletzt",
+   "prefix": "POL-REK",
+   "place": "Rhein-Erft-Kreis",
+   "teaser": "Bei einem Zusammenstoß zwischen einem Pkw und einem Fußgänger in Brühl wurde ein 29-jähriger Kölner am Samstag (19.12.) schwer verletzt. Gegen 04:00 Uhr befuhr ein 25-jähriger Bornheimer die Renault-Nissan-Straße in …",
+   "source": "Polizei Rhein-Erft-Kreis",
+   "published": "2026-12-20T07:05:05Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/10374/6413683"
+  },
+  {
+   "title": "Kreis Warendorf. Schülerinnen und Schüler können bei der Polizei schnuppern",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Donnerstag, 22.4.2027 findet ein Schnuppertag in der Kreispolizeibehörde Warendorf statt. Schülerinnen und Schüler erhalten die Möglichkeit die Arbeit der Polizei kennenzulernen und bekommen einen kleinen Einblick. Es gibt …",
+   "source": "Polizei Warendorf",
+   "published": "2026-12-20T07:00:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6413676"
+  },
+  {
+   "title": "Pressebericht zu Verkehrssachen im Kreisgebiet",
+   "prefix": "POL-MK",
+   "place": "Märkischer Kreis",
+   "teaser": "Seit Freitagmittag kam es im Kreisgebiet zu folgenden herausragenden Verkehrsunfällen: Samstag, 19.12.2026, 08:18 Uhr Iserlohn-Letmathe, An Pater und Nonne Parkplatz des dort ansässigen Aldi-Marktes Eine 75-jährige …",
+   "source": "Kreispolizeibehörde Märkischer Kreis",
+   "published": "2026-12-20T06:38:15Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65850/6413669"
+  },
+  {
+   "title": "Tageswohnungseinbruch in Unna- Königsborn",
+   "prefix": "POL-UN",
+   "place": "Unna",
+   "teaser": "Am Samstagnachmittag in dem Zeitraum von 15:30-18:35 Uhr drangen unbekannte Täter in eine Wohnung eines Mehrfamilienhauses in der Kieler Str. in Unna- Königsborn ein. Sie entwendeten Gegenstände aus der Wohnung. Wer Hinweise auf den …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-20T06:14:41Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6413656"
+  },
+  {
+   "title": "Tageswohnungseinbruch in ein Einfamilienhaus",
+   "prefix": "POL-UN",
+   "place": "Werne",
+   "teaser": "Unbekannte Täter drangen in der Zeit von 11:00- 19:45 Uhr in ein Einfamilienhaus an der Straße Ostenmauer in Werne ein. Sie entfernten Gegenstände aus dem Haus. Hiernach entfernten sie sich in unbekannte Richtung. Hinweis zu den …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-20T06:05:23Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6413654"
+  },
+  {
+   "title": "Polizist mit Fahrrad beworfen",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Am Samstagnachmittag, 19.12.2026, fiel einer Streifenwagenbesatzung in der Altstadt ein Fahrradfahrer auf, welcher mit einem Handy am Ohr telefonierender Weise eine Fußgängerampel überquerte. Der 46-jährige Radfahrer wurde …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-20T05:57:33Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413651"
+  },
+  {
+   "title": "Sachbeschädigung durch Graffiti",
+   "prefix": "POL-UN",
+   "place": "Schwerte",
+   "teaser": "Am frühen Sonntagmorgen um 04:00 Uhr wurde ein aufmerksamer Zeuge auf einen 30 jährigen Schwerter aufmerksam, der in der Innenstadt von Schwerte Pyrotechnik gezündet hat. Der Zeuge rief die Polizei und bemerkte gleichzeitig, dass …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-20T05:51:22Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6413650"
+  },
+  {
+   "title": "Fußgängerin läuft auf die Fahrbahn und wird schwer verletzt",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Am Samstag, 19.12.26 gegen 16:50 Uhr kam es zu einem Unfall mit einer Fußgängerin auf der Cranger Straße in Gelsenkirchen-Erle. Eine 79-jährige Gelsenkirchenerin hatte nach Ermittlungen der Polizei zuvor in einer …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-20T05:51:19Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413649"
+  },
+  {
+   "title": "Herdecke: Versuchter Einbruch in Doppelhaushälfte",
+   "prefix": "POL-EN",
+   "place": "Herdecke",
+   "teaser": "Zwischen dem 19.12.2026, 17:00 Uhr und 20:30 Uhr, hebelten unbekannte Täter die Haustür einer Doppelhaushälfte an der Straße \"Am Ossenbrink\" auf. Vermutlich wurden die Täter vor der weiteren Tatausführung gestört, so dass die …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-20T05:33:50Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6413645"
+  },
+  {
+   "title": "Trunkenheitsfahrt endet beinahe im Berger See",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Am Sonntag morgen gegen 02:10 Uhr kam es zu einem Unfall auf der Emil-Zimmermann-Allee in Gelsenkirchen-Buer. Ein 23-jähriger Weseler verlor in Höhe des Kreisverkehrs der A2 die Kontrolle über seinen Pkw, fuhr daraufhin quer …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-20T05:28:28Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413643"
+  },
+  {
+   "title": "Herdecke - Verkehrsunfall mit leichtverletztem Kradfahrer",
+   "prefix": "POL-EN",
+   "place": "Herdecke",
+   "teaser": "Am Freitag, den 18.12.2026, gegen 16.55 Uhr, befuhr ein 51-jähriger Herdecker in seinem Pkw Volkswagen die Hengsteyseestraße, als er beabsichtigte nach links über den Fahrstreifen des Gegenverkehrs fahrend in eine Parkbox …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-20T05:10:46Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6413639"
+  },
+  {
+   "title": "Versuchter Einbruch in Bochum - Polizei sucht Zeugen",
+   "prefix": "POL-BO",
+   "place": "Bochum",
+   "teaser": "Ein unbekannter Täter hat am Samstagabend, 19. Dezember, versucht, sich Zutritt zu einer Wohnung in einem Mehrfamilienhaus am Meinholtweg in Bochum zu verschaffen. Hierbei wurde er durch einen Bewohner ertappt. Die Polizei sucht …",
+   "source": "Polizei Bochum",
+   "published": "2026-12-20T03:27:21Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11530/6413633"
+  },
   {
    "title": "Pkw auf der A1 in Vollbrand - Autobahn zeitweise gesperrt",
    "prefix": "FW-W",
@@ -20,123 +137,6 @@
    "source": "Feuerwehr Wuppertal",
    "published": "2026-12-19T23:43:35Z",
    "link": "https://www.presseportal.de/blaulicht/pm/115885/6413618"
-  },
-  {
-   "title": "Heiden - Verkehrsunfall auf der B67",
-   "prefix": "POL-BOR",
-   "place": "Heiden",
-   "teaser": "Am 19.12.2026, gegen 21:20 Uhr ereignete sich auf der B67 in Höhe der Anschlussstelle Heiden / Velen ein Verkehrsunfall mit Personenschaden. Ein 21-jähriger Pkw-Fahrer aus Reken verlor beim Auffahren auf die B67 auf dem …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-19T23:38:29Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413617"
-  },
-  {
-   "title": "Velen: Abschlussmeldung - Pkw Brand",
-   "prefix": "POL-BOR",
-   "place": "Velen",
-   "teaser": "Aus bislang ungeklärter Ursache geriet gegen 19:25 Uhr während der Fahrt auf der B525 im Einmündungsbereich der K6 (Schlatt) ein Pkw in Brand. Die Insassen konnten das Fahrzeug unverletzt verlassen. Der Brand wurde durch die …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-19T21:00:19Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413607"
-  },
-  {
-   "title": "FW Hünxe: Verkehrsunfall auf BAB 3 - Unterstützung für den Rettungsdienst",
-   "prefix": "",
-   "place": "Hünxe",
-   "teaser": "Die Einheit Drevenack wurde am 19. Dezember 2026 um 15:48 Uhr mit dem Einsatzstichwort \"Unterstützung Rettungsdienst\" auf die BAB 3 in Fahrtrichtung Niederlande alarmiert. Auf der Autobahn hatte sich ein Verkehrsunfall zwischen zwei …",
-   "source": "Freiwillige Feuerwehr Hünxe",
-   "published": "2026-12-19T20:58:32Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/133631/6413606"
-  },
-  {
-   "title": "Brennender Adventskranz - Passantin greift rechtzeitig ein",
-   "prefix": "FW-BOT",
-   "place": "Bottrop",
-   "teaser": "Am heutigen Abend gegen 19:05 Uhr wurde eine Passantin auf einen Rauchwarnmelder aufmerksam, der in einer Wohnung an der Münsterstraße in Kirchhellen Alarm schlug. Ursache war ein brennender Adventskranz. Die Passantin machte sich …",
-   "source": "Feuerwehr Bottrop",
-   "published": "2026-12-19T20:53:33Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115891/6413605"
-  },
-  {
-   "title": "500 Euro für den Feuerwehrnachwuchs - Anonyme Spenderin unterstützt Kinder- und Jugendfeuerwehr Werne",
-   "prefix": "FW-WRN",
-   "place": "Werne",
-   "teaser": "Über eine großzügige Spende in Höhe von insgesamt 500 Euro dürfen sich die Kinderfeuerwehr und die Jugendfeuerwehr der Freiwilligen Feuerwehr Werne freuen. Die Spenderin, die ausdrücklich anonym bleiben möchte, unterstützt …",
-   "source": "Freiwillige Feuerwehr Werne",
-   "published": "2026-12-19T20:24:17Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116730/6413601"
-  },
-  {
-   "title": "Wärmebildkamera des Polizeihubschraubers führt Einsatzkräfte zur Vermissten - Erfolgreiche Rettung aus unwegsamem Gelände",
-   "prefix": "POL-EU",
-   "place": "Bad Münstereifel",
-   "teaser": "Am heutigen Samstag (19. Dezember 2026) erhielt die Kreispolizeibehörde Euskirchen gegen 14 Uhr Kenntnis davon, dass eine 70-jährige, an Demenz erkrankte Bewohnerin eines Seniorenzentrums in Bad Münstereifel das Gelände …",
-   "source": "Kreispolizeibehörde Euskirchen",
-   "published": "2026-12-19T19:24:43Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65841/6413595"
-  },
-  {
-   "title": "Pkw-Brand",
-   "prefix": "POL-BOR",
-   "place": "Velen",
-   "teaser": "Polizei und Feuerwehr sind zur Zeit im Einsatz bei einem Pkw-Brand in Velen, K6/B525 (Schlatt). Der Einmündungsbereich ist zur Zeit voll gesperrt. Es wird gebeten, den Bereich weiträumig zu Umfahren. Wir berichten nach. Kontakt für …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-19T19:11:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413593"
-  },
-  {
-   "title": "FW Menden: Zwei parallele Einsätze für die Feuerwehr Menden - Personensuche am Hexenteich und eingeschlossenes Kind",
-   "prefix": "",
-   "place": "Menden",
-   "teaser": "Gleich zwei parallel laufende Einsätze hatte die Feuerwehr Menden am heutigen Samstag gegen 17 Uhr zu bewältigen. Zunächst wurde durch einen Kameraden der Feuerwehr und anschließend über die Polizei eine möglicherweise im …",
-   "source": "Freiwillige Feuerwehr Menden",
-   "published": "2026-12-19T18:58:28Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/119161/6413590"
-  },
-  {
-   "title": "261219-3-K/BN Bei Freigang Geflüchteter in Bonn festgenommen - Fahndungsrücknahme",
-   "prefix": "POL-K",
-   "place": "Köln",
-   "teaser": "Nachtrag zu den Pressemitteilungen Ziffer 6 vom 18. Dezember https://www.presseportal.de/blaulicht/pm/12415/6413400 sowie Ziffer 1 vom 19. Dezember https://www.presseportal.de/blaulicht/pm/12415/6413516 Polizisten haben am Samstag (19. …",
-   "source": "Polizei Köln",
-   "published": "2026-12-19T18:21:13Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413588"
-  },
-  {
-   "title": "Den Vorrang missachtet - Zwei Personen schwer verletzt",
-   "prefix": "POL-HX",
-   "place": "Steinheim",
-   "teaser": "Am späten Samstagnachmittag, 19.12.2026, kam es gegen 16:30 Uhr auf der L 823 bei Steinheim zu einem schweren Verkehrsunfall im Einmündungsbereich der Billerbecker Straße. Eine 50-jährige Frau aus Blomberg befuhr mit ihrem Pkw …",
-   "source": "Kreispolizeibehörde Höxter",
-   "published": "2026-12-19T18:21:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65848/6413587"
-  },
-  {
-   "title": "Rücknahme der Öffentlichkeitsfahndung nach vermisster 13-Jähriger",
-   "prefix": "POL-SO",
-   "place": "Welver",
-   "teaser": "Die Öffentlichkeitsfahndung (https://www.presseportal.de/blaulicht/pm/65855/6413355) nach der vermissten Amy K. wird hiermit zurückgenommen. Die 13-Jährige wurde am heutigen Samstag wohlbehalten angetroffen. Die Polizei bedankt …",
-   "source": "Kreispolizeibehörde Soest",
-   "published": "2026-12-19T17:36:29Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65855/6413583"
-  },
-  {
-   "title": "Gemeinsame Pressemitteilung der Staatsanwaltschaft Paderborn und der Polizei Bielefeld: Versuchtes Tötungsdelikt in Lichtenau",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "HC/ Bielefeld- Paderborn- Lichtenau- In der Nacht von Freitag, 18.12.2026, auf Samstag verletzte ein Mann in einer Unterkunft für Kurz- und Langzeitaufenthalte einen Mitbewohner lebensgefährlich. Eine Mordkommission übernahm die …",
-   "source": "Polizei Bielefeld",
-   "published": "2026-12-19T15:58:26Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6413576"
-  },
-  {
-   "title": "Rücknahme der Öffentlichkeitsfahndung der vermissten Jugendlichen",
-   "prefix": "POL-NE",
-   "place": "Neuss",
-   "teaser": "Mit Pressemeldung von heute (19.12.), 13:23 Uhr, (https://www.presseportal.de/blaulicht/pm/65851/6413543), berichteten wir von einer vermissten 14-jährigen Jugendlichen aus Neuss. Das Mädchen wurde wohlbehalten in Düsseldorf …",
-   "source": "Kreispolizeibehörde Rhein-Kreis Neuss",
-   "published": "2026-12-19T14:42:06Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65851/6413568"
   }
  ]
 }
