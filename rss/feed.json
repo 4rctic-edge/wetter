@@ -1,8 +1,53 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-20T14:01:15Z",
+ "checked": "2026-12-20T18:17:27Z",
  "items": [
+  {
+   "title": "Oelde. Geld und Schmuck bei Tageswohnungseinbruch gestohlen",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Samstag (19.12.2026) brachen Unbekannte zwischen 17.30 Uhr und 18.30 Uhr in ein Einfamilienhaus in der Marienstraße in Oelde ein. Die Täter verschafften sich über ein rückwärtiges Fenster Zugang zum Haus. Sie durchsuchten …",
+   "source": "Polizei Warendorf",
+   "published": "2026-12-20T16:50:03Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6413877"
+  },
+  {
+   "title": "FW Paderborn: Verkehrsunfall mit eingeklemmter Person",
+   "prefix": "",
+   "place": "Paderborn",
+   "teaser": "(sg) Gegen 13:43 Uhr wurde die Feuerwehr Paderborn am 20.12.2026 zu einem schweren Verkehrsunfall auf der Straße Weltsöden (L 752) alarmiert. Aus bislang ungeklärter Ursache war ein Pkw (Ford Focus) von der Fahrbahn abgekommen …",
+   "source": "Feuerwehr Paderborn",
+   "published": "2026-12-20T16:41:54Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/173646/6413876"
+  },
+  {
+   "title": "Herten: Raub auf Kiosk - Zeugen gesucht",
+   "prefix": "POL-RE",
+   "place": "Recklinghausen",
+   "teaser": "Die Polizei sucht Zeugen, die Angaben zu zwei bislang unbekannten Männern machen können, die am Samstagabend (19.12.2026) einen Kiosk an der Scherlebecker Straße überfallen haben. Gegen 19.45 Uhr betraten die maskierten …",
+   "source": "Polizeipräsidium Recklinghausen",
+   "published": "2026-12-20T16:24:10Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/42900/6413873"
+  },
+  {
+   "title": "Öffentlichkeitsfahndung nach vermisster 32-jähriger Frau aus Warstein",
+   "prefix": "POL-SO",
+   "place": "Warstein",
+   "teaser": "Die Polizei sucht momentan nach der 32-jährigen Jennifer K. aus Warstein. Sie ist derzeit unbekannten Aufenthalts. Eine Eigengefährdung der Person kann aufgrund ihrer körperlichen Konstitution nicht ausgeschlossen werden. …",
+   "source": "Kreispolizeibehörde Soest",
+   "published": "2026-12-20T15:19:10Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65855/6413867"
+  },
+  {
+   "title": "Wadersloh-Liesborn. Bewohnerin verhindert Einbruch in ihr Haus",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Samstag (19.12.2026) gegen 15.00 Uhr klingelten unbekannte Personen an einem Einfamilienhaus in der Königstraße in Wadersloh-Liesborn. Nachdem niemand die Tür öffnete, versuchten die Täter, diese gewaltsam aufzubrechen. Die …",
+   "source": "Polizei Warendorf",
+   "published": "2026-12-20T14:52:19Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6413864"
+  },
   {
    "title": "261220-2-K Fahrradkurier kollidiert mit Kölner Stadtbahn - 23-Jähriger verbleibt stationär in der Klinik",
    "prefix": "POL-K",
@@ -92,51 +137,6 @@
    "source": "Feuerwehr Schermbeck",
    "published": "2026-12-20T10:16:24Z",
    "link": "https://www.presseportal.de/blaulicht/pm/118232/6413787"
-  },
-  {
-   "title": "Raesfeld-Erle - Wohnhaus wird zum Zielobjekt",
-   "prefix": "POL-BOR",
-   "place": "Raesfeld",
-   "teaser": "Tatort: Raesfeld-Erle, Hilgenstuhl; Tatzeit: 18.12.2026, zwischen 08.45 Uhr und 18.30 Uhr; In ein Einfamilienhaus eingebrochen sind bislang unbekannte Täter in Raesfeld-Erle. Die Einbrecher verschafften sich am Freitag zwischen …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-20T10:10:50Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413785"
-  },
-  {
-   "title": "Bocholt - Mehrere Einbrüche in Einfamilienhäuser",
-   "prefix": "POL-BOR",
-   "place": "Bocholt",
-   "teaser": "Am Freitag kam es in Bocholt zu mehreren Einbrüchen in Einfamilienhäuser. Bislang unbekannte Täter verschafften sich in vier Fällen gewaltsam Zutritt zu den Wohnhäusern. Bei einem Weiteren blieb es beim Versuch. Die Tatorte …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-20T10:09:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413784"
-  },
-  {
-   "title": "Gronau - Unbekannte versuchen Automaten aufzubrechen",
-   "prefix": "POL-BOR",
-   "place": "Gronau",
-   "teaser": "Tatort: Gronau, Steinstraße; Tatzeit: 20.12.2026, 01.45 Uhr; Auf einen Snackautomaten abgesehen hatten es bislang unbekannte Täter in der Nacht zum Sonntag in Gronau. Nach Angaben von Zeugen machten sich zwei Männer an dem …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-20T10:08:00Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413782"
-  },
-  {
-   "title": "Borken-Marbeck - Unfallflucht auf Parkplatz am Weihnachtsmarkt",
-   "prefix": "POL-BOR",
-   "place": "Borken",
-   "teaser": "Unfallort: Borken-Marbeck, Rhader Straße; Unfallzeit: 19.12.2026, zwischen 15.50 Uhr rund 17.00 Uhr; Auf einem Parkplatz am Marbecker Weihnachtsmarkt kam es am Samstagnachmittag zu einer Unfallfucht. Die Polizei sucht Zeugen. Der …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-20T10:07:14Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413781"
-  },
-  {
-   "title": "Borken-Burlo - Unbekannte brechen in Wohnhaus ein",
-   "prefix": "POL-BOR",
-   "place": "Borken",
-   "teaser": "Tatort: Borken, Schückerskamp; Tatzeit: 18.12.2026, zwischen 16.30 Uhr und 19.00 Uhr; Die Abwesenheit der Hausbewohner ausgenutzt haben am Freitag unbekannte Täter in Borken-Burlo. Die Unbekannten brachen zwischen 16.30 Uhr und …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-20T10:05:25Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413779"
   }
  ]
 }
