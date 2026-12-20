@@ -1,8 +1,35 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-19T23:29:11Z",
+ "checked": "2026-12-20T02:07:25Z",
  "items": [
+  {
+   "title": "Pkw auf der A1 in Vollbrand - Autobahn zeitweise gesperrt",
+   "prefix": "FW-W",
+   "place": "Wuppertal",
+   "teaser": "Am Samstagabend gegen 21:45 Uhr geriet ein Pkw auf der Bundesautobahn A1 in Fahrtrichtung Dortmund in Brand. Der Fahrer konnte den PKW noch rechtzeitig auf dem Standstreifen abstellen und sich in Sicherheit bringen. Der Fahrer …",
+   "source": "Feuerwehr Wuppertal",
+   "published": "2026-12-20T00:24:47Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6413623"
+  },
+  {
+   "title": "Verkehrsunfall mit mehreren Verletzten",
+   "prefix": "FW-W",
+   "place": "Wuppertal",
+   "teaser": "Am Abend des 20.12. wurde die Feuerwehr Wuppertal zu einem Verkehrsunfall auf die Höhne in Wuppertal Barmen alarmiert. Es sollten mehrere Fahrzeuge beteiligt sein in denen mitunter auch noch Personen eingeklemmt sind. Die zuerst …",
+   "source": "Feuerwehr Wuppertal",
+   "published": "2026-12-19T23:43:35Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6413618"
+  },
+  {
+   "title": "Heiden - Verkehrsunfall auf der B67",
+   "prefix": "POL-BOR",
+   "place": "Heiden",
+   "teaser": "Am 19.12.2026, gegen 21:20 Uhr ereignete sich auf der B67 in Höhe der Anschlussstelle Heiden / Velen ein Verkehrsunfall mit Personenschaden. Ein 21-jähriger Pkw-Fahrer aus Reken verlor beim Auffahren auf die B67 auf dem …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-19T23:38:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413617"
+  },
   {
    "title": "Velen: Abschlussmeldung - Pkw Brand",
    "prefix": "POL-BOR",
@@ -110,33 +137,6 @@
    "source": "Kreispolizeibehörde Rhein-Kreis Neuss",
    "published": "2026-12-19T14:42:06Z",
    "link": "https://www.presseportal.de/blaulicht/pm/65851/6413568"
-  },
-  {
-   "title": "261219-2-K Mutmaßliches Tötungsdelikt in Neuehrenfeld - Tatverdächtiger kehrt zum Tatort zurück und wird festgenommen",
-   "prefix": "POL-K",
-   "place": "Köln",
-   "teaser": "Nachtrag zur Pressemitteilung Ziffer 5 vom 18. Dezember https://www.presseportal.de/blaulicht/pm/12415/6413377 Polizei und Staatsanwaltschaft Köln geben bekannt: Polizisten haben am Freitag (18. Dezember) gegen 18 Uhr an der …",
-   "source": "Polizei Köln",
-   "published": "2026-12-19T13:42:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413562"
-  },
-  {
-   "title": "BPOL NRW: Trainsurfer gestellt - Bundespolizei warnt vor den Gefahren und leitet Ermittlungsverfahren ein",
-   "prefix": "",
-   "place": "Dortmund",
-   "teaser": "Am 18. Dezember meldete eine Zeugin Personen, die sich außen an einem Zug festgehalten hatten. Bundespolizisten stellten die beiden Minderjährigen anschließend fest und übergaben sie ihren Erziehungsberechtigten. Gegen 13:55 Uhr …",
-   "source": "Bundespolizeidirektion Sankt Augustin",
-   "published": "2026-12-19T13:20:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70116/6413560"
-  },
-  {
-   "title": "Öffentlichkeitsfahndung - Polizei bittet um Mithilfe bei der Suche nach einer 14 Jahre alten Jugendlichen aus Neuss",
-   "prefix": "POL-NE",
-   "place": "Neuss",
-   "teaser": "Seit Freitagvormittag (18.12.), gegen 11:30 Uhr, wird die 14 Jahre alte Chelsea V. aus Neuss vermisst. Über ihre möglichen Ziele und ihren derzeitigen Aufenthaltsort ist nichts bekannt. Der letzte bekannte Aufenthaltsort ist die …",
-   "source": "Kreispolizeibehörde Rhein-Kreis Neuss",
-   "published": "2026-12-19T12:23:39Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65851/6413543"
   }
  ]
 }
