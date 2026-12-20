@@ -1,8 +1,53 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-20T18:17:27Z",
+ "checked": "2026-12-20T21:48:06Z",
  "items": [
+  {
+   "title": "Breckerfeld: Schwerer Verkehrsfall auf Deller Str.- eine Person schwer verletzt",
+   "prefix": "POL-EN",
+   "place": "Breckerfeld",
+   "teaser": "Zu einem schweren Verkehrsunfall auf der Deller Str. kam es am 20. Dezember gegen 18:35 Uhr. Nach ersten Erkenntnissen war ein Pkw der Marke Audi (SUV Sportwagen) auf der Deller Str. in Fahrtrichtung Ennepetal unterwegs. In Höhe …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-20T21:09:31Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6413901"
+  },
+  {
+   "title": "Unfall beim Abbiegen - 2 Personen leicht verletzt #polsiwi",
+   "prefix": "POL-SI",
+   "place": "Erndtebrück (OT Leimstruth)",
+   "teaser": "Am Sonntag (20.12.2026) kam es gegen 18.50 Uhr zu einem Verkehrsunfall an der Einmündung B62/B480. Ein 55-jähriger Skoda-Fahrer befuhr die B 62 aus Erndtebrück kommend in Richtung Holzhausen und wollte in …",
+   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
+   "published": "2026-12-20T19:18:08Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65854/6413895"
+  },
+  {
+   "title": "FW Hünxe: Verkehrsunfall an der Anschlussstelle Wesel der BAB 3",
+   "prefix": "",
+   "place": "Hünxe",
+   "teaser": "Die Einheit Drevenack wurde am 20. Dezember 2026 um 18:21 Uhr mit dem Einsatzstichwort \"eCall\" zur Schermbecker Landstraße alarmiert. Im Bereich der Anschlussstelle Wesel der BAB 3 hatte sich ein Verkehrsunfall zwischen zwei Pkw …",
+   "source": "Freiwillige Feuerwehr Hünxe",
+   "published": "2026-12-20T19:14:57Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/133631/6413894"
+  },
+  {
+   "title": "Ludenberg - Verdacht des Wohnungseinbruchdiebstahls - Drei Männer auf frischer Tat festgenommen - Ermittlungen dauern an",
+   "prefix": "POL-D",
+   "place": "Düsseldorf",
+   "teaser": "Tatzeit: 19. Dezember 2026, 20:00 Uhr Auf frischer Tat gelang gestern Zivilfahndern der Polizeiinspektion Nord die Festnahme von drei Tatverdächtigen. Sie stehen in Verdacht in mindestens eine Wohnung in Ludenberg eingebrochen …",
+   "source": "Polizei Düsseldorf",
+   "published": "2026-12-20T18:16:17Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/13248/6413891"
+  },
+  {
+   "title": "Rücknahme der Öffentlichkeitsfahndung nach 32-jähriger Frau aus Warstein",
+   "prefix": "POL-SO",
+   "place": "Warstein",
+   "teaser": "Die Öffentlichkeitsfahndung nach der vermissten Jennifer K. aus Warstein wird hiermit zurückgenommen. Die 32-Jährige wurde wohlbehalten aufgefunden. Die Printmedien werden gebeten, das veröffentlichte Foto zu löschen und nicht …",
+   "source": "Kreispolizeibehörde Soest",
+   "published": "2026-12-20T17:57:13Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65855/6413886"
+  },
   {
    "title": "Oelde. Geld und Schmuck bei Tageswohnungseinbruch gestohlen",
    "prefix": "POL-WAF",
@@ -92,51 +137,6 @@
    "source": "Bundespolizeidirektion Sankt Augustin",
    "published": "2026-12-20T12:55:28Z",
    "link": "https://www.presseportal.de/blaulicht/pm/70116/6413834"
-  },
-  {
-   "title": "Garath - Auseinandersetzung auf offener Straße eskaliert - Vier Personen teils schwer verletzt - Mordkommission eingerichtet - Zeugen gesucht",
-   "prefix": "POL-D",
-   "place": "Düsseldorf",
-   "teaser": "Gemeinsame Pressemeldung der Polizei und Staatsanwaltschaft Düsseldorf Tatzeit: Samstag, 19. Dezember 2026, 21:37 Uhr Die zunächst wegen des Verdachts eines versuchten Tötungsdelikts aufgenommenen Ermittlungen einer …",
-   "source": "Polizei Düsseldorf",
-   "published": "2026-12-20T11:38:26Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/13248/6413817"
-  },
-  {
-   "title": "Wetter (Ruhr) - Fünf Einsätze für die Löscheinheit Alt-Wetter an drei Tagen",
-   "prefix": "FW-EN",
-   "place": "Wetter (Ruhr)",
-   "teaser": "Die Löscheinheit Alt-Wetter und der Tagesdienst wurden am Freitagmorgen um 09:16 Uhr zu einer Rauchentwicklung aus einer Tiefgarage in der Kaiserstraße alarmiert. Nach einer umgehenden Erkundung stellte sich heraus, dass …",
-   "source": "Feuerwehr Wetter (Ruhr)",
-   "published": "2026-12-20T11:17:47Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/69783/6413812"
-  },
-  {
-   "title": "Versuchter Handtaschenraub: Polizei bittet um Hinweise",
-   "prefix": "POL-ME",
-   "place": "Langenfeld",
-   "teaser": "Am Samstagnachmittag, 19. Dezember 2026, versuchte ein Mann einer 38-Jährigen auf einem Waldweg in Langenfeld-Reusrath die Handtasche zu entreißen. Der Täter floh ohne Tatbeute und entkam unerkannt. Die Polizei ermittelt und …",
-   "source": "Polizei Mettmann",
-   "published": "2026-12-20T11:08:33Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6413809"
-  },
-  {
-   "title": "Versuchter Einbruch in Juwelier: Polizei bittet um Hinweise",
-   "prefix": "POL-ME",
-   "place": "Mettmann",
-   "teaser": "In der Nacht auf Samstag, 19. Dezember 2026, versuchten drei Männer die Scheibe eines Juweliergeschäftes in Mettmann einzuschlagen. Ein Zeuge machte auf sich aufmerksam und die Täter flohen unerkannt. Die Polizei ermittelt und …",
-   "source": "Polizei Mettmann",
-   "published": "2026-12-20T10:46:53Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6413803"
-  },
-  {
-   "title": "FW-Schermbeck: Brand auf der Alten Raesfelder Straße",
-   "prefix": "",
-   "place": "Schermbeck",
-   "teaser": "Am gestrigen Abend wurden die Löschzüge Schermbeck, Altschermbeck und Gahlen sowie die Löscheinheit Brünen um 21:14 Uhr mit dem Einsatzstichwort \"Bauernhofbrand\" zur Alten Raesfelder Straße alarmiert. Bereits auf der Anfahrt …",
-   "source": "Feuerwehr Schermbeck",
-   "published": "2026-12-20T10:16:24Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/118232/6413787"
   }
  ]
 }
