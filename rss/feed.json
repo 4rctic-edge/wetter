@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-20T07:58:31Z",
+ "checked": "2026-12-20T14:01:15Z",
  "items": [
   {
-   "title": "Häusliche Gewalt - Mann würgt Ex-Partnerin und muss Wohnung verlassen",
-   "prefix": "POL-HA",
-   "place": "Hagen",
-   "teaser": "Am Samstagabend (19.12.2026) wurde die Polizei um 20:55 Uhr wegen eines Streits in den Hagener Stadtteil Mittelstadt gerufen. Zeugen berichteten, dass ein Mann eine Frau geschlagen hatte. Vor Ort trafen die Einsatzkräfte auf eine …",
-   "source": "Polizei Hagen",
-   "published": "2026-12-20T07:12:28Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6413686"
+   "title": "261220-2-K Fahrradkurier kollidiert mit Kölner Stadtbahn - 23-Jähriger verbleibt stationär in der Klinik",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Schwere Becken- und Gesichtsverletzungen hat am Samstag (19. Dezember) gegen 18.30 Uhr ein 23 Jahre alter Pedelec-Fahrer beim Zusammenstoß mit einer Stadtbahn der Kölner Verkehrsbetriebe auf der Aachener Straße erlitten. Die Polizei …",
+   "source": "Polizei Köln",
+   "published": "2026-12-20T13:30:55Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413850"
   },
   {
-   "title": "Fußgänger bei Verkehrsunfall schwer verletzt",
-   "prefix": "POL-REK",
-   "place": "Rhein-Erft-Kreis",
-   "teaser": "Bei einem Zusammenstoß zwischen einem Pkw und einem Fußgänger in Brühl wurde ein 29-jähriger Kölner am Samstag (19.12.) schwer verletzt. Gegen 04:00 Uhr befuhr ein 25-jähriger Bornheimer die Renault-Nissan-Straße in …",
-   "source": "Polizei Rhein-Erft-Kreis",
-   "published": "2026-12-20T07:05:05Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/10374/6413683"
+   "title": "261220-1-K 70-jähriger Rollatorfahrer in Kölner Südstadt beraubt - Zeugensuche",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Die Polizei Köln fahndet nach zwei Verdächtigen, die am Samstag (19. Dezember) an der Achterstraße im Severinsviertel einen Senioren (70) von hinten attackiert und seinen Rollator mit persönlichen Gegenständen geraubt haben. Gegen …",
+   "source": "Polizei Köln",
+   "published": "2026-12-20T13:26:45Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6413847"
   },
   {
-   "title": "Kreis Warendorf. Schülerinnen und Schüler können bei der Polizei schnuppern",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Am Donnerstag, 22.4.2027 findet ein Schnuppertag in der Kreispolizeibehörde Warendorf statt. Schülerinnen und Schüler erhalten die Möglichkeit die Arbeit der Polizei kennenzulernen und bekommen einen kleinen Einblick. Es gibt …",
-   "source": "Polizei Warendorf",
-   "published": "2026-12-20T07:00:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6413676"
+   "title": "\"Klemmbrettmasche\": Polizei warnt vor Trickbetrug",
+   "prefix": "POL-ME",
+   "place": "Wülfrath",
+   "teaser": "Am Freitagvormittag, 18. Dezember 2026, erbeuteten zwei Männer auf dem Parkplatz eines Supermarktes in Wülfrath mit Hilfe der sogenannten \"Klemmbrettmasche\" Bargeld von einem 83-Jährigen. Die Polizei möchte den aktuellen …",
+   "source": "Polizei Mettmann",
+   "published": "2026-12-20T13:20:15Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43777/6413844"
   },
   {
-   "title": "Pressebericht zu Verkehrssachen im Kreisgebiet",
-   "prefix": "POL-MK",
-   "place": "Märkischer Kreis",
-   "teaser": "Seit Freitagmittag kam es im Kreisgebiet zu folgenden herausragenden Verkehrsunfällen: Samstag, 19.12.2026, 08:18 Uhr Iserlohn-Letmathe, An Pater und Nonne Parkplatz des dort ansässigen Aldi-Marktes Eine 75-jährige …",
-   "source": "Kreispolizeibehörde Märkischer Kreis",
-   "published": "2026-12-20T06:38:15Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65850/6413669"
-  },
-  {
-   "title": "Tageswohnungseinbruch in Unna- Königsborn",
-   "prefix": "POL-UN",
-   "place": "Unna",
-   "teaser": "Am Samstagnachmittag in dem Zeitraum von 15:30-18:35 Uhr drangen unbekannte Täter in eine Wohnung eines Mehrfamilienhauses in der Kieler Str. in Unna- Königsborn ein. Sie entwendeten Gegenstände aus der Wohnung. Wer Hinweise auf den …",
-   "source": "Kreispolizeibehörde Unna",
-   "published": "2026-12-20T06:14:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65856/6413656"
-  },
-  {
-   "title": "Tageswohnungseinbruch in ein Einfamilienhaus",
-   "prefix": "POL-UN",
-   "place": "Werne",
-   "teaser": "Unbekannte Täter drangen in der Zeit von 11:00- 19:45 Uhr in ein Einfamilienhaus an der Straße Ostenmauer in Werne ein. Sie entfernten Gegenstände aus dem Haus. Hiernach entfernten sie sich in unbekannte Richtung. Hinweis zu den …",
-   "source": "Kreispolizeibehörde Unna",
-   "published": "2026-12-20T06:05:23Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65856/6413654"
-  },
-  {
-   "title": "Polizist mit Fahrrad beworfen",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Am Samstagnachmittag, 19.12.2026, fiel einer Streifenwagenbesatzung in der Altstadt ein Fahrradfahrer auf, welcher mit einem Handy am Ohr telefonierender Weise eine Fußgängerampel überquerte. Der 46-jährige Radfahrer wurde …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-20T05:57:33Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413651"
-  },
-  {
-   "title": "Sachbeschädigung durch Graffiti",
-   "prefix": "POL-UN",
-   "place": "Schwerte",
-   "teaser": "Am frühen Sonntagmorgen um 04:00 Uhr wurde ein aufmerksamer Zeuge auf einen 30 jährigen Schwerter aufmerksam, der in der Innenstadt von Schwerte Pyrotechnik gezündet hat. Der Zeuge rief die Polizei und bemerkte gleichzeitig, dass …",
-   "source": "Kreispolizeibehörde Unna",
-   "published": "2026-12-20T05:51:22Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65856/6413650"
-  },
-  {
-   "title": "Fußgängerin läuft auf die Fahrbahn und wird schwer verletzt",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Am Samstag, 19.12.26 gegen 16:50 Uhr kam es zu einem Unfall mit einer Fußgängerin auf der Cranger Straße in Gelsenkirchen-Erle. Eine 79-jährige Gelsenkirchenerin hatte nach Ermittlungen der Polizei zuvor in einer …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-20T05:51:19Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413649"
-  },
-  {
-   "title": "Herdecke: Versuchter Einbruch in Doppelhaushälfte",
-   "prefix": "POL-EN",
-   "place": "Herdecke",
-   "teaser": "Zwischen dem 19.12.2026, 17:00 Uhr und 20:30 Uhr, hebelten unbekannte Täter die Haustür einer Doppelhaushälfte an der Straße \"Am Ossenbrink\" auf. Vermutlich wurden die Täter vor der weiteren Tatausführung gestört, so dass die …",
-   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
-   "published": "2026-12-20T05:33:50Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12726/6413645"
-  },
-  {
-   "title": "Trunkenheitsfahrt endet beinahe im Berger See",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Am Sonntag morgen gegen 02:10 Uhr kam es zu einem Unfall auf der Emil-Zimmermann-Allee in Gelsenkirchen-Buer. Ein 23-jähriger Weseler verlor in Höhe des Kreisverkehrs der A2 die Kontrolle über seinen Pkw, fuhr daraufhin quer …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-20T05:28:28Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6413643"
-  },
-  {
-   "title": "Herdecke - Verkehrsunfall mit leichtverletztem Kradfahrer",
-   "prefix": "POL-EN",
-   "place": "Herdecke",
-   "teaser": "Am Freitag, den 18.12.2026, gegen 16.55 Uhr, befuhr ein 51-jähriger Herdecker in seinem Pkw Volkswagen die Hengsteyseestraße, als er beabsichtigte nach links über den Fahrstreifen des Gegenverkehrs fahrend in eine Parkbox …",
-   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
-   "published": "2026-12-20T05:10:46Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12726/6413639"
-  },
-  {
-   "title": "Versuchter Einbruch in Bochum - Polizei sucht Zeugen",
-   "prefix": "POL-BO",
-   "place": "Bochum",
-   "teaser": "Ein unbekannter Täter hat am Samstagabend, 19. Dezember, versucht, sich Zutritt zu einer Wohnung in einem Mehrfamilienhaus am Meinholtweg in Bochum zu verschaffen. Hierbei wurde er durch einen Bewohner ertappt. Die Polizei sucht …",
-   "source": "Polizei Bochum",
-   "published": "2026-12-20T03:27:21Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11530/6413633"
-  },
-  {
-   "title": "Pkw auf der A1 in Vollbrand - Autobahn zeitweise gesperrt",
+   "title": "Brand in Mehrfamilienhaus - Zwei Personen durch Nachbarn gerettet",
    "prefix": "FW-W",
    "place": "Wuppertal",
-   "teaser": "Am Samstagabend gegen 21:45 Uhr geriet ein Pkw auf der Bundesautobahn A1 in Fahrtrichtung Dortmund in Brand. Der Fahrer konnte den PKW noch rechtzeitig auf dem Standstreifen abstellen und sich in Sicherheit bringen. Der Fahrer …",
+   "teaser": "Am späten Sonntagvormittag wurde die Feuerwehr Wuppertal zu einem Mehrfamilienhaus in der Leipziger Straße gerufen. In einer Wohnung waren Einrichtungsgegenstände in Brand geraten. Zum Zeitpunkt des Brandausbruchs befanden sich …",
    "source": "Feuerwehr Wuppertal",
-   "published": "2026-12-20T00:24:47Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115885/6413623"
+   "published": "2026-12-20T13:17:46Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6413843"
   },
   {
-   "title": "Verkehrsunfall mit mehreren Verletzten",
-   "prefix": "FW-W",
-   "place": "Wuppertal",
-   "teaser": "Am Abend des 20.12. wurde die Feuerwehr Wuppertal zu einem Verkehrsunfall auf die Höhne in Wuppertal Barmen alarmiert. Es sollten mehrere Fahrzeuge beteiligt sein in denen mitunter auch noch Personen eingeklemmt sind. Die zuerst …",
-   "source": "Feuerwehr Wuppertal",
-   "published": "2026-12-19T23:43:35Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115885/6413618"
+   "title": "BPOL NRW: Begegnung der 2. Fußball-Bundesliga in Bochum: Bundespolizei identifiziert Tatverdächtige",
+   "prefix": "",
+   "place": "Bochum, Magdeburg",
+   "teaser": "Am gestrigen Samstagabend (19. Dezember) fand in Bochum das Spiel VfL Bochum gegen den 1. FC Magdeburg statt. Die Bundespolizei war mit starken Kräften vor Ort. Eingesetzte Super-Recognizer konnten zudem mehrere …",
+   "source": "Bundespolizeidirektion Sankt Augustin",
+   "published": "2026-12-20T12:55:28Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/70116/6413834"
+  },
+  {
+   "title": "Garath - Auseinandersetzung auf offener Straße eskaliert - Vier Personen teils schwer verletzt - Mordkommission eingerichtet - Zeugen gesucht",
+   "prefix": "POL-D",
+   "place": "Düsseldorf",
+   "teaser": "Gemeinsame Pressemeldung der Polizei und Staatsanwaltschaft Düsseldorf Tatzeit: Samstag, 19. Dezember 2026, 21:37 Uhr Die zunächst wegen des Verdachts eines versuchten Tötungsdelikts aufgenommenen Ermittlungen einer …",
+   "source": "Polizei Düsseldorf",
+   "published": "2026-12-20T11:38:26Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/13248/6413817"
+  },
+  {
+   "title": "Wetter (Ruhr) - Fünf Einsätze für die Löscheinheit Alt-Wetter an drei Tagen",
+   "prefix": "FW-EN",
+   "place": "Wetter (Ruhr)",
+   "teaser": "Die Löscheinheit Alt-Wetter und der Tagesdienst wurden am Freitagmorgen um 09:16 Uhr zu einer Rauchentwicklung aus einer Tiefgarage in der Kaiserstraße alarmiert. Nach einer umgehenden Erkundung stellte sich heraus, dass …",
+   "source": "Feuerwehr Wetter (Ruhr)",
+   "published": "2026-12-20T11:17:47Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69783/6413812"
+  },
+  {
+   "title": "Versuchter Handtaschenraub: Polizei bittet um Hinweise",
+   "prefix": "POL-ME",
+   "place": "Langenfeld",
+   "teaser": "Am Samstagnachmittag, 19. Dezember 2026, versuchte ein Mann einer 38-Jährigen auf einem Waldweg in Langenfeld-Reusrath die Handtasche zu entreißen. Der Täter floh ohne Tatbeute und entkam unerkannt. Die Polizei ermittelt und …",
+   "source": "Polizei Mettmann",
+   "published": "2026-12-20T11:08:33Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43777/6413809"
+  },
+  {
+   "title": "Versuchter Einbruch in Juwelier: Polizei bittet um Hinweise",
+   "prefix": "POL-ME",
+   "place": "Mettmann",
+   "teaser": "In der Nacht auf Samstag, 19. Dezember 2026, versuchten drei Männer die Scheibe eines Juweliergeschäftes in Mettmann einzuschlagen. Ein Zeuge machte auf sich aufmerksam und die Täter flohen unerkannt. Die Polizei ermittelt und …",
+   "source": "Polizei Mettmann",
+   "published": "2026-12-20T10:46:53Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43777/6413803"
+  },
+  {
+   "title": "FW-Schermbeck: Brand auf der Alten Raesfelder Straße",
+   "prefix": "",
+   "place": "Schermbeck",
+   "teaser": "Am gestrigen Abend wurden die Löschzüge Schermbeck, Altschermbeck und Gahlen sowie die Löscheinheit Brünen um 21:14 Uhr mit dem Einsatzstichwort \"Bauernhofbrand\" zur Alten Raesfelder Straße alarmiert. Bereits auf der Anfahrt …",
+   "source": "Feuerwehr Schermbeck",
+   "published": "2026-12-20T10:16:24Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/118232/6413787"
+  },
+  {
+   "title": "Raesfeld-Erle - Wohnhaus wird zum Zielobjekt",
+   "prefix": "POL-BOR",
+   "place": "Raesfeld",
+   "teaser": "Tatort: Raesfeld-Erle, Hilgenstuhl; Tatzeit: 18.12.2026, zwischen 08.45 Uhr und 18.30 Uhr; In ein Einfamilienhaus eingebrochen sind bislang unbekannte Täter in Raesfeld-Erle. Die Einbrecher verschafften sich am Freitag zwischen …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-20T10:10:50Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413785"
+  },
+  {
+   "title": "Bocholt - Mehrere Einbrüche in Einfamilienhäuser",
+   "prefix": "POL-BOR",
+   "place": "Bocholt",
+   "teaser": "Am Freitag kam es in Bocholt zu mehreren Einbrüchen in Einfamilienhäuser. Bislang unbekannte Täter verschafften sich in vier Fällen gewaltsam Zutritt zu den Wohnhäusern. Bei einem Weiteren blieb es beim Versuch. Die Tatorte …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-20T10:09:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413784"
+  },
+  {
+   "title": "Gronau - Unbekannte versuchen Automaten aufzubrechen",
+   "prefix": "POL-BOR",
+   "place": "Gronau",
+   "teaser": "Tatort: Gronau, Steinstraße; Tatzeit: 20.12.2026, 01.45 Uhr; Auf einen Snackautomaten abgesehen hatten es bislang unbekannte Täter in der Nacht zum Sonntag in Gronau. Nach Angaben von Zeugen machten sich zwei Männer an dem …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-20T10:08:00Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413782"
+  },
+  {
+   "title": "Borken-Marbeck - Unfallflucht auf Parkplatz am Weihnachtsmarkt",
+   "prefix": "POL-BOR",
+   "place": "Borken",
+   "teaser": "Unfallort: Borken-Marbeck, Rhader Straße; Unfallzeit: 19.12.2026, zwischen 15.50 Uhr rund 17.00 Uhr; Auf einem Parkplatz am Marbecker Weihnachtsmarkt kam es am Samstagnachmittag zu einer Unfallfucht. Die Polizei sucht Zeugen. Der …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-20T10:07:14Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413781"
+  },
+  {
+   "title": "Borken-Burlo - Unbekannte brechen in Wohnhaus ein",
+   "prefix": "POL-BOR",
+   "place": "Borken",
+   "teaser": "Tatort: Borken, Schückerskamp; Tatzeit: 18.12.2026, zwischen 16.30 Uhr und 19.00 Uhr; Die Abwesenheit der Hausbewohner ausgenutzt haben am Freitag unbekannte Täter in Borken-Burlo. Die Unbekannten brachen zwischen 16.30 Uhr und …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-20T10:05:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413779"
   }
  ]
 }
