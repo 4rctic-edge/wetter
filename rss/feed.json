@@ -1,8 +1,53 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-21T16:10:04Z",
+ "checked": "2026-12-21T22:58:50Z",
  "items": [
+  {
+   "title": "Schwerer Verkehrsunfall mit PKW",
+   "prefix": "FW-BOT",
+   "place": "Bottrop",
+   "teaser": "Die Feuerwehr Bottrop wurde heute, gegen 15:00 Uhr, zur Oberhausener Straße, Höhe Bischofssondern, gerufen. Von dort wurde über den Notruf 112 ein verunfallter PKW gemeldet. Die meldende Person hatte den Unfall beobachtet und …",
+   "source": "Feuerwehr Bottrop",
+   "published": "2026-12-21T20:30:13Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115891/6414779"
+  },
+  {
+   "title": "261221 -lst- W: Rücknahme der Vermisstenfahndung - 31-jähriger Sebastian P. angetroffen",
+   "prefix": "POL-W",
+   "place": "Wuppertal",
+   "teaser": "Heute, 21.12.2026, bat die Polizei die Öffentlichkeit um Mitfahndung nach einem 31-jährigen Remscheider (siehe Pressemitteilung vom 21.12.2026, 16:04 Uhr: POL-W: RS Mann in Remscheid vermisst - Polizei bittet die Öffentlichkeit …",
+   "source": "Polizei Wuppertal",
+   "published": "2026-12-21T19:03:14Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11811/6414771"
+  },
+  {
+   "title": "Gemeinsam stark: Die Quattro-Streifen zeigen Wirkung!",
+   "prefix": "POL-EU",
+   "place": "Euskirchen",
+   "teaser": "Vor fast einem Jahr wurde die gemeinsame Zusammenarbeit der Sicherheitspartner mit den Quattro-Streifen am Bahnhof Euskirchen gestartet. Heute zeigt sich, wie wichtig diese enge Zusammenarbeit ist. Die Kreispolizeibehörde …",
+   "source": "Kreispolizeibehörde Euskirchen",
+   "published": "2026-12-21T16:30:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65841/6414751"
+  },
+  {
+   "title": "Breckerfeld: Fahrer des Audis steht fest- Zeugenhinweise und Videoaufzeichnung liegt vor",
+   "prefix": "POL-EN",
+   "place": "Breckerfeld",
+   "teaser": "Durch Zeugenhinweise und eine Auswertung von Videomaterial konnte der Fahrer des Audis im Zusammenhang mit dem schweren Unfall auf der Deller Straße (https://www.presseportal.de/blaulicht/pm/12726/6413901) eindeutig …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-21T16:06:57Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6414750"
+  },
+  {
+   "title": "LöschKids Oberhundem: Kleine Feuerwehrleute starten durch!",
+   "prefix": "FW-OE",
+   "place": "Kirchhundem/Oberhundem",
+   "teaser": "\"Ich will Feuerwehrmann werden ...\" hatte der kleine Drache \"Grisu\" einst seinem Vater immer wieder gesagt. Ein Wunsch, den sicherlich auch viele Kinder teilen. In Oberhundem können sie diesem Traum nun ein Stück …",
+   "source": "Feuerwehr Kirchhundem",
+   "published": "2026-12-21T15:41:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116945/6414742"
+  },
   {
    "title": "Brennender Adventskranz: Feuerwehr mit mehreren Einsätzen am Wochenende",
    "prefix": "FW-EN",
@@ -92,51 +137,6 @@
    "source": "Bundespolizeidirektion Sankt Augustin",
    "published": "2026-12-21T14:34:38Z",
    "link": "https://www.presseportal.de/blaulicht/pm/70116/6414687"
-  },
-  {
-   "title": "Oer-Erkenschwick: 39-Jähriger nach Explosion verstorben",
-   "prefix": "POL-RE",
-   "place": "Recklinghausen",
-   "teaser": "Nach der Explosion in einem Mehrfamilienhaus \"An der Aue\" erlag der 39-jährige Bewohner am Wochenende seinen Verletzungen. Der Mann wurde nach dem Vorfall mit schwersten Verletzungen in ein Krankenhaus gebracht. Die …",
-   "source": "Polizeipräsidium Recklinghausen",
-   "published": "2026-12-21T14:30:58Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/42900/6414685"
-  },
-  {
-   "title": "Straelen - Geschwindigkeitsmessung der Polizei / 30-jährige Pkw-Fahrerin dreimal schneller als zulässig",
-   "prefix": "POL-KLE",
-   "place": "Straelen",
-   "teaser": "zulässig Straelen - Beamte des Verkehrsdienstes der Kreis Klever Polizei führten am Montag (21. Dezember 2026) zwischen 11:30 Uhr und 12:00 Uhr Geschwindigkeitsmessungen auf der Maasstraße in Auwel-Holt durch. Nachdem zunächst …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-21T14:29:17Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6414682"
-  },
-  {
-   "title": "Emmerich, Rees - Schwerpunkteinsatz der Polizei gegen jugendliches Fehlverhalten / Bürgerbeschwerden wegen \"Böllerei\" und verkehrswidrige Nutzung von E-Scootern / diverse Anzeigen",
-   "prefix": "POL-KLE",
-   "place": "Emmerich, Rees",
-   "teaser": "Am 18.12.2026 wurde anlässlich mehrerer Bürgerbeschwerden (Böllern / Jugendliche mit E-Scootern) in der Zeit von 16:00 - 22:00 Uhr ein Schwerpunkteinsatz \"Jugend\" in den Kommunen Emmerich und Rees durchgeführt. Neben …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-21T14:23:26Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6414679"
-  },
-  {
-   "title": "Zeugen gesucht: Auto kollidiert mit E-Scooter-Fahrerin",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Die Polizei sucht nach einem Verkehrsunfall vom Samstag, 19. Dezember 2026, bei dem eine Jugendliche auf einem E-Scooter verletzt wurde, eine beteiligte Autofahrerin. Das 14 Jahre alte Mädchen war gegen 16.20 Uhr mit einem …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-21T14:20:13Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6414678"
-  },
-  {
-   "title": "Isselburg - Zusammenstoß auf dem Uhlenberger Weg",
-   "prefix": "POL-BOR",
-   "place": "Isselburg",
-   "teaser": "Unfallort: Isselburg, Uhlenberger Weg; Unfallzeit: 21.12.2026, 08.15 Uhr; Schwere Verletzungen erlitten hat eine 72-jährige Fußgängerin bei einem Verkehrsunfall am Montagmorgen in Isselburg. Ein Abfallentsorgungsfahrzeug war …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-21T14:15:44Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6414663"
   }
  ]
 }
