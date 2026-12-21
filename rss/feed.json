@@ -1,8 +1,35 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-21T00:47:54Z",
+ "checked": "2026-12-21T06:31:51Z",
  "items": [
+  {
+   "title": "BPOL NRW: Bundespolizei vollstreckt Haftbefehle am Wochenende",
+   "prefix": "",
+   "place": "Kleve - Weeze - Goch",
+   "teaser": "Am Freitagabend, 18. Dezember 2026, kontrollierte die Bundespolizei am Flughafen Niederrhein in Weeze einen 55-jährigen Marokkaner bei der grenzpolizeilichen Einreisekontrolle eines Fluges aus Tanger. Bei der …",
+   "source": "Bundespolizeidirektion Sankt Augustin",
+   "published": "2026-12-21T05:58:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/70116/6413928"
+  },
+  {
+   "title": "Landung Rettungshubschrauber",
+   "prefix": "FW-EN",
+   "place": "Ennepetal",
+   "teaser": "Am 20.12.2026 um 19:03 Uhr wurde die Feuerwehr Ennepetal zur überörtlichen Hilfe in die Stadt Breckerfeld gerufen. Die Einheit Oberbauer beleuchtete dort dem angeforderten Rettungshubschrauber die Landefläche. Rückfragen bitte …",
+   "source": "Feuerwehr Ennepetal",
+   "published": "2026-12-21T04:48:43Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69780/6413923"
+  },
+  {
+   "title": "Borken-49 jähriger Mann wird vermisst",
+   "prefix": "POL-BOR",
+   "place": "Borken",
+   "teaser": "Am Sonntag, den 20.12.2026 um 14:30 Uhr verließ der Vermisste die Anschrift in Borken Die vermisste Person ist Autist und meide die Dunkelheit, da er dann Angst bekommt. Der Vermisste ist nicht auf lebensnotwendigen Medikamente …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-21T02:00:11Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6413919"
+  },
   {
    "title": "Breckerfeld: Schwerer Verkehrsfall auf Deller Str.- eine Person schwer verletzt",
    "prefix": "POL-EN",
@@ -110,33 +137,6 @@
    "source": "Polizei Köln",
    "published": "2026-12-20T13:26:45Z",
    "link": "https://www.presseportal.de/blaulicht/pm/12415/6413847"
-  },
-  {
-   "title": "\"Klemmbrettmasche\": Polizei warnt vor Trickbetrug",
-   "prefix": "POL-ME",
-   "place": "Wülfrath",
-   "teaser": "Am Freitagvormittag, 18. Dezember 2026, erbeuteten zwei Männer auf dem Parkplatz eines Supermarktes in Wülfrath mit Hilfe der sogenannten \"Klemmbrettmasche\" Bargeld von einem 83-Jährigen. Die Polizei möchte den aktuellen …",
-   "source": "Polizei Mettmann",
-   "published": "2026-12-20T13:20:15Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6413844"
-  },
-  {
-   "title": "Brand in Mehrfamilienhaus - Zwei Personen durch Nachbarn gerettet",
-   "prefix": "FW-W",
-   "place": "Wuppertal",
-   "teaser": "Am späten Sonntagvormittag wurde die Feuerwehr Wuppertal zu einem Mehrfamilienhaus in der Leipziger Straße gerufen. In einer Wohnung waren Einrichtungsgegenstände in Brand geraten. Zum Zeitpunkt des Brandausbruchs befanden sich …",
-   "source": "Feuerwehr Wuppertal",
-   "published": "2026-12-20T13:17:46Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115885/6413843"
-  },
-  {
-   "title": "BPOL NRW: Begegnung der 2. Fußball-Bundesliga in Bochum: Bundespolizei identifiziert Tatverdächtige",
-   "prefix": "",
-   "place": "Bochum, Magdeburg",
-   "teaser": "Am gestrigen Samstagabend (19. Dezember) fand in Bochum das Spiel VfL Bochum gegen den 1. FC Magdeburg statt. Die Bundespolizei war mit starken Kräften vor Ort. Eingesetzte Super-Recognizer konnten zudem mehrere …",
-   "source": "Bundespolizeidirektion Sankt Augustin",
-   "published": "2026-12-20T12:55:28Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70116/6413834"
   }
  ]
 }
