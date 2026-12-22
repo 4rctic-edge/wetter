@@ -1,8 +1,17 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-21T22:58:50Z",
+ "checked": "2026-12-22T03:40:03Z",
  "items": [
+  {
+   "title": "Marl: Zeugen nach versuchtem Raub gesucht",
+   "prefix": "POL-RE",
+   "place": "Recklinghausen",
+   "teaser": "Drei bislang unbekannte Männer versuchten am heutigen Abend (21.25 Uhr) einen Kiosk an der Holunderstraße zu überfallen. Als sie das Geschäft betraten, zeigte einer eine Schusswaffe vor und forderte den anwesenden …",
+   "source": "Polizeipräsidium Recklinghausen",
+   "published": "2026-12-21T22:55:52Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/42900/6414787"
+  },
   {
    "title": "Schwerer Verkehrsunfall mit PKW",
    "prefix": "FW-BOT",
@@ -128,15 +137,6 @@
    "source": "Kreispolizeibehörde Rhein-Kreis Neuss",
    "published": "2026-12-21T14:35:07Z",
    "link": "https://www.presseportal.de/blaulicht/pm/65851/6414688"
-  },
-  {
-   "title": "BPOL NRW: Bundespolizei stellt \"Trainsurfer\" und warnt eindringlich vor Lebensgefahr",
-   "prefix": "",
-   "place": "Düsseldorf",
-   "teaser": "Samstagnachmittag (19. Dezember 2026) hatte sich ein Jugendlicher (15) am Haltepunkt Düsseldorf-Eller Süd auf die Kupplung einer ausfahrenden S-Bahn gestellt. Der 15-Jährige konnte aufgrund von detaillierten Zeugenhinweisen …",
-   "source": "Bundespolizeidirektion Sankt Augustin",
-   "published": "2026-12-21T14:34:38Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70116/6414687"
   }
  ]
 }
