@@ -1,8 +1,44 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-22T17:41:51Z",
+ "checked": "2026-12-22T22:26:18Z",
  "items": [
+  {
+   "title": "Abschlussmeldung - Verkehrsunfall auf dem Theodor-Heuss-Ring",
+   "prefix": "POL-BOR",
+   "place": "Bocholt",
+   "teaser": "Der 59-jährige Bocholter stürzte aus bislang ungeklärten Gründen mit dem Fahrrad und verstarb. Die Verkehrsunfallaufnahme ist abgeschlossen und die Sperrung der Fahrbahn ist aufgehoben. Die Ermittlungen zum Unfallhergang dauern …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-22T21:27:04Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6415453"
+  },
+  {
+   "title": "Feuerwehr zu hilfloser Person alarmiert",
+   "prefix": "FW-EN",
+   "place": "Ennepetal",
+   "teaser": "Am Dienstagabend wurde die Feuerwehr Ennepetal zu einer hilflosen Person in einer Wohnung in der Gustav-Bohm-Straße alarmiert. Ein Tätigwerden der Einsatzkräfte war nicht erforderlich, da Angehörige mit einem Schlüssel vor Ort …",
+   "source": "Feuerwehr Ennepetal",
+   "published": "2026-12-22T20:05:06Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69780/6415450"
+  },
+  {
+   "title": "FW Paderborn: Schwelbrand an Wechselrichter einer Pv-Anlage - Bewohner bleiben unverletzt",
+   "prefix": "",
+   "place": "Paderborn",
+   "teaser": "(sg) Paderborn, 22. Dezember 2026 - Gegen 14:00 Uhr wurde die Feuerwehr Paderborn zu einem gemeldeten Kellerbrand in die Südstadt alarmiert. Beim Eintreffen der ersten Einsatzkräfte stellte sich heraus, dass es im Keller an einem …",
+   "source": "Feuerwehr Paderborn",
+   "published": "2026-12-22T17:19:34Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/173646/6415439"
+  },
+  {
+   "title": "Bocholt - Verkehrsunfall auf dem Theodor-Heuss-Ring",
+   "prefix": "POL-BOR",
+   "place": "Bocholt",
+   "teaser": "Derzeit befinden sich Rettungsdienst und Polizei in Bocholt auf dem Theodor-Heuss-Ring in Höhe der Industriestraße im Rahmen eines Verkehrsunfalls im Einsatz. Die Unfallörtlichkeit ist teilweise gesperrt. Sobald neue Erkenntnisse …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-22T17:17:22Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6415438"
+  },
   {
    "title": "Friedenslicht von Bethlehem scheint in Neusser Polizeiwachen",
    "prefix": "POL-NE",
@@ -101,42 +137,6 @@
    "source": "Polizei Mettmann",
    "published": "2026-12-22T14:00:51Z",
    "link": "https://www.presseportal.de/blaulicht/pm/43777/6415370"
-  },
-  {
-   "title": "Einbrüche aus dem Kreisgebiet",
-   "prefix": "POL-ME",
-   "place": "Kreis Mettmann",
-   "teaser": "In den vergangenen Tagen registrierte die Polizei folgende Einbrüche im Kreis Mettmann: In der Zeit vom 14. Dezember 2026 bis zum 21. Dezember 2026 kam es zu einem Einbruch in ein Einfamilienhaus an der Keplerstraße in …",
-   "source": "Polizei Mettmann",
-   "published": "2026-12-22T13:57:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6415366"
-  },
-  {
-   "title": "Bereichsbetretungsverbote ausgesprochen",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "MK / Bielefeld - Beamte der Kriminalinspektion des Staatsschutzes prüfen derzeit die Informationen und Erkenntnisse zu zwei Bielefeldern, die in Kontakt mit Personen der gewaltbereiten islamistischen Szene gestanden haben sollen. …",
-   "source": "Polizei Bielefeld",
-   "published": "2026-12-22T13:53:51Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6415364"
-  },
-  {
-   "title": "Zoll stellt rund 153 Kilogramm Marihuana in 13 Paketsendungen sicher",
-   "prefix": "HZA-KR",
-   "place": "Krefeld",
-   "teaser": "Ein bedeutender Aufgriff ist Einsatzkräften der Kontrolleinheit Verkehrswege Kaldenkirchen des Hauptzollamts Krefeld in den frühen Morgenstunden des 22. Dezember 2026 gelungen. Bei Kontrollen im UPS-Verteilzentrum in Willich …",
-   "source": "Hauptzollamt Krefeld",
-   "published": "2026-12-22T13:53:45Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/121252/6415363"
-  },
-  {
-   "title": "Verabschiedung des Bonner Polizeipräsidenten Frank Hoever in den Ruhestand",
-   "prefix": "POL-BN",
-   "place": "Bonn",
-   "teaser": "Am Dienstagvormittag (22.12.2026) verabschiedete der nordrhein-westfälische Innenminister Herbert Reul im Festsaal der Rheinischen Friedrich-Wilhelms-Universität Bonn den Bonner Polizeipräsidenten Frank Hoever zum 31.12.2026 in den …",
-   "source": "Polizei Bonn",
-   "published": "2026-12-22T13:53:25Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/7304/6415362"
   }
  ]
 }
