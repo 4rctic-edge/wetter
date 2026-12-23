@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-23T09:04:33Z",
+ "checked": "2026-12-23T16:31:33Z",
  "items": [
   {
-   "title": "Ein Leichtverletzter nach Dachstuhlbrand",
+   "title": "36-Jähriger mit Drogen und Schlagring angetroffen- Untersuchungshaft angeordnet",
+   "prefix": "POL-MG",
+   "place": "Mönchengladbach",
+   "teaser": "Ein 36-Jähriger ist am Dienstagabend, 22. Dezember, mit rund 70 Gramm Haschisch und einem Schlagring angetroffen worden. Gegen 22.30 Uhr ist Einsatzkräften der Polizei ein Mann auf der Stephanstraße aufgefallen, den sie …",
+   "source": "Polizei Mönchengladbach",
+   "published": "2026-12-23T15:26:46Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30127/6415985"
+  },
+  {
+   "title": "LKW-Fahrer blockieren Pkw und Fahrstreifen der A2",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "MK / Bielefeld - BAB 2 - Minden - Veltheim - Auf der Autobahn 2 haben zwei aggressive Lkw-Fahrer am Montagabend, 21.12.2026, einen Tesla mit Eiern beworfen, den Fahrer an der Weiterfahrt gehindert und seinen Pkw zerkratzt. Ein …",
+   "source": "Polizei Bielefeld",
+   "published": "2026-12-23T14:35:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6415966"
+  },
+  {
+   "title": "Zusammenstoß zweier Radfahrer im Einmündungsbereich Königstraße / Schillerstraße - Polizei sucht jugendlichen Radfahrer",
+   "prefix": "POL-MI",
+   "place": "Minden",
+   "teaser": "Im Einmündungsbereich Königstraße / Schillerstraße (Höhe \"Café 107\") kam es am Dienstagmorgen (15.12.2026) gegen 07:35 Uhr zu einem Verkehrsunfall zwischen zwei Radfahrern, zu dem die Polizei nun Zeugen und den beteiligten …",
+   "source": "Polizei Minden-Lübbecke",
+   "published": "2026-12-23T14:30:00Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43553/6415963"
+  },
+  {
+   "title": "W Wuppertal - E-Scooter-Fahrer fährt Fußgänger an und flüchtet - Polizei sucht Zeugen",
+   "prefix": "POL-W",
+   "place": "Wuppertal",
+   "teaser": "Am Dienstag, 22. Dezember 2026, kam es gegen 13:05 Uhr auf dem Gehweg der Straße Kleeblatt in Wuppertal zu einem Verkehrsunfall mit anschließender Unfallflucht. Nach bisherigen Erkenntnissen war ein Junge auf dem Gehweg in …",
+   "source": "Polizei Wuppertal",
+   "published": "2026-12-23T14:26:08Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11811/6415960"
+  },
+  {
+   "title": "Haftantritt nach versuchtem Einbruch in Apotheke",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "MK / Bielefeld - Mitte - Nach der Alarmauslösung in einer Apotheke sind Streifenbeamte in der Nacht zu Mittwoch, 23.12.2026 in der Nähe eines Tatorts auf einen polizeibekannten Einbrecher und seine Komplizin gestoßen. Informiert …",
+   "source": "Polizei Bielefeld",
+   "published": "2026-12-23T14:23:58Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6415959"
+  },
+  {
+   "title": "Fußgängerin bei Verkehrsunfall schwer verletzt",
    "prefix": "POL-GM",
-   "place": "Nümbrecht",
-   "teaser": "Am Dienstagvormittag (22. Dezember) gegen 11:35 Uhr kam es in einem Zweifamilienhaus in der Straße \"Spreitgen\" zu einem Dachstuhlbrand. Zwei im Haus anwesende Personen, ein 68-Jähriger und eine 67-Jährige, konnten sich …",
+   "place": "Engelskirchen",
+   "teaser": "Bei einem Verkehrsunfall im Engelskirchener Ortsteil Ründeroth ist am Mittwochmittag (23. Dezember) eine 22-jährige Fußgängerin schwer verletzt worden. Die 22-Jährige aus Neunkirchen-Seelscheid überquerte gegen 12:40 Uhr …",
    "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-23T08:33:59Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6415589"
+   "published": "2026-12-23T14:20:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65843/6415958"
   },
   {
-   "title": "BPOL NRW: Rassistische Beleidigungen und Widerstand am Flughafen Köln/Bonn - Bundespolizistin verletzt, mehrere Strafverfahren eingeleitet",
-   "prefix": "",
-   "place": "Flughafen Köln/Bonn",
-   "teaser": "Am frühen Dienstagmorgen (22. Dezember) ist eine Bundespolizistin am Flughafen Köln/Bonn bei einem Einsatz im Rahmen der grenzpolizeilichen Einreisekontrolle verletzt worden. Eine 22-jährige Reisende hatte zuvor …",
-   "source": "Bundespolizeidirektion Sankt Augustin",
-   "published": "2026-12-23T08:30:45Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70116/6415586"
-  },
-  {
-   "title": "BPOL NRW: Auf frischer Tat ertappt - Bundespolizei stellt mutmaßliches Diebesduo",
-   "prefix": "",
-   "place": "Dortmund",
-   "teaser": "Am 22. Dezember versuchten zwei Männer, Metallschrott von einem Gelände der Deutschen Bahn im Bereich Dortmund-Dorstfeld zu entwenden. Alarmierte Bundespolizisten trafen beide auf frischer Tat an. Gegen 16:30 Uhr alarmierte ein …",
-   "source": "Bundespolizeidirektion Sankt Augustin",
-   "published": "2026-12-23T08:25:53Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70116/6415575"
-  },
-  {
-   "title": "Einbruch in Kirchenräume an der Dieselstraße",
-   "prefix": "POL-GT",
-   "place": "Gütersloh",
-   "teaser": "Herzebrock-Clarholz (MK) - Unbekannte Täter haben sich von Sonntag bis Dienstag (20.12. - 22.12.) gewaltsam Zutritt in die Räume eines kirchlichen Vereins an der Dieselstraße verschafft. Nachdem ein Fenster eingeschlagen wurde, …",
-   "source": "Polizei Gütersloh",
-   "published": "2026-12-23T08:25:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/23127/6415573"
-  },
-  {
-   "title": "Essen: Leblose Person nach Brand in Doppelhaushälfte aufgefunden - Polizei ermittelt",
-   "prefix": "POL-E",
-   "place": "Essen",
-   "teaser": "45307 E.-Kray: Am Samstagmorgen (19. Dezember) kam es zu einem Brand in einer Doppelhaushälfte am Äbtissinsteig, bei dem ein mutmaßlich 60-jähriger Mann ums Leben kam. Die Polizei hat ein Todesermittlungsverfahren eingeleitet. …",
-   "source": "Polizei Essen",
-   "published": "2026-12-23T08:15:27Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11562/6415566"
-  },
-  {
-   "title": "Lüdinghausen, Konrad-Adenauer-Straße/ Geld gestohlen",
+   "title": "Nottuln, Appelhülsener Straße/ Münzautomat aufgebrochen",
    "prefix": "POL-COE",
    "place": "Coesfeld",
-   "teaser": "Zwei Männer haben am Dienstagabend (22.12.2026) gegen 20:45 Uhr Bargeld aus einem Büro des Edeka-Marktes an der Konrad-Adenauer-Straße gestohlen. Im Anschluss flüchteten sie. Die Männer werden wie folgt beschrieben: 1. …",
+   "teaser": "Eine unbekannte Person hat an der Appelhülsener Straße den Münzautomaten einer Waschanlage aufgebrochen. Das geschah gegen 03:45 Uhr in der Nacht auf Mittwoch (23.12.2026) auf dem Gelände eines Autohauses. Der Tatverdächtige …",
    "source": "Polizei Coesfeld",
-   "published": "2026-12-23T08:10:57Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/6006/6415563"
+   "published": "2026-12-23T13:45:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6415939"
   },
   {
-   "title": "12-Jährige durch Sprengkörper schwer verletzt/Appell der Polizei",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Durch den offensichtlich unsachgemäßen Umgang mit Silvester-Knallern ist am Dienstag, 22. Dezember 2026, eine 12 Jahre alte Gelsenkirchenerin schwer verletzt worden. Das Mädchen war gegen 12.30 Uhr auf dem Schulweg in Erle, …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-23T08:10:04Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6415562"
+   "title": "Haltern am See: \"Falsche Bankmitarbeiter\" erfolgreich",
+   "prefix": "POL-RE",
+   "place": "Recklinghausen",
+   "teaser": "Auf dem Bahnweg waren heute Vormittag mutmaßliche Betrüger unterwegs. Sie brachten eine Seniorin dazu, ihre Bankkarte auszuhändigen. Die Seniorin erhielt gegen 11:00 Uhr einen Anruf von einem angeblichen Bankmitarbeiter. Er …",
+   "source": "Polizeipräsidium Recklinghausen",
+   "published": "2026-12-23T13:44:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/42900/6415938"
   },
   {
-   "title": "Auto mit Farbe besprüht - Zeugen gesucht",
-   "prefix": "POL-GM",
-   "place": "Radevormwald",
-   "teaser": "Zwischen 07:30 Uhr und 16:20 Uhr am Dienstag (22. Dezember) besprühten Unbekannte einen geparkten silbernen Ford Mondeo mit schwarzer Farbe. Das Auto stand zum Tatzeitpunkt auf einem Parkplatz in der Kaiserstraße in der Nähe …",
-   "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-23T08:06:45Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6415561"
+   "title": "Verkehrsunfallfluchten aus dem Kreisgebiet",
+   "prefix": "POL-ME",
+   "place": "Erkrath / Hilden",
+   "teaser": "In den vergangenen Tagen registrierte die Polizei im Kreis Mettmann folgende Verkehrsunfallfluchten: - Eine Verkehrsunfallflucht ist kein Kavaliersdelikt, sondern eine Straftat! - Melden Sie Verkehrsunfallfluchten …",
+   "source": "Polizei Mettmann",
+   "published": "2026-12-23T13:40:39Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43777/6415934"
   },
   {
-   "title": "Einbrecher plündern mehrere Kellerabteile in Mehrfamilienhaus",
-   "prefix": "POL-GM",
-   "place": "Wiehl",
-   "teaser": "Zwischen 17 Uhr am Montag (21. Dezember) und 09:50 Uhr am Dienstag verschafften sich Unbekannte über ein Fenster Zugang zum Keller eines Mehrfamilienhauses in der Oberwiehler Straße. Sie brachen mehrere Kellerabteile auf und …",
-   "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-23T08:05:42Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6415560"
+   "title": "Gronau - Zeugen gesucht nach Sachbeschädigung",
+   "prefix": "POL-BOR",
+   "place": "Gronau",
+   "teaser": "Tatort: Gronau, Neustraße; Tatzeit: zwischen 19.12.2026, 23.00 Uhr, und 23.12.2026, 07.50 Uhr; Unbekannte haben in Gronau die Schaufensterscheibe eines Geschäfts eingeschlagen. Das Geschehen spielte sich zwischen Samstagabend und …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-23T13:32:07Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6415928"
   },
   {
-   "title": "Rosendahl, Holtwick, Ringstraße/ Festnahme nach Dieseldiebstahl",
+   "title": "Ahaus-Wessum - Nach Aufprall weggefahren",
+   "prefix": "POL-BOR",
+   "place": "Ahaus",
+   "teaser": "Unfallort: Ahaus-Wessum, Jakobistraße; Unfallzeit: zwischen 21.12.2026, 07.45 Uhr, und 22.12.2026, 15.00 Uhr; Angefahren hat ein Unbekannter ein geparktes Auto in Ahaus-Wessum. Der dabei beschädigte blau lackierte Renault hatte auf …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-23T13:31:21Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6415927"
+  },
+  {
+   "title": "Polizei sucht Zeugen nach Brand in Ladengeschäft - #polsiwi",
+   "prefix": "POL-SI",
+   "place": "Siegen",
+   "teaser": "Bereits am Donnerstag (10.12.2026) ist es zu einem Brand in einem Ladengeschäft in der Straße \"Hauptmarkt\" in Weidenau gekommen. Ersten Erkenntnissen zufolge gerieten dort gegen 18 Uhr in einem Regal Kissen in Brand. Der entstandene …",
+   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
+   "published": "2026-12-23T13:29:26Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65854/6415926"
+  },
+  {
+   "title": "Nottuln/ Münzautomaten aufgebrochen",
    "prefix": "POL-COE",
    "place": "Coesfeld",
-   "teaser": "Die Polizei hat in der Nacht auf Mittwoch (23.12.2026) einen Diesel-Dieb in Holtwick festgenommen. Gegen 00:10 Uhr fiel der 29-jährige, polizeibekannte Mann aus Albanien an einer Tankstelle an der Ringstraße auf. Er war dabei, …",
+   "teaser": "An der Westfalentankstelle und an der Tankstelle Kellermann haben Unbekannte Münzautomaten aufgebrochen. Beides geschah in der Nacht auf Mittwoch (23.12.2026) zwischen 02:40 Uhr und 03:35 Uhr. In beiden Fällen gibt es eine …",
    "source": "Polizei Coesfeld",
-   "published": "2026-12-23T08:01:15Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/6006/6415558"
+   "published": "2026-12-23T13:26:48Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6415925"
   },
   {
-   "title": "Mit über zwei Promille auf dem E-Scooter unterwegs - Streifenwagen knapp verfehlt",
-   "prefix": "POL-OB",
-   "place": "Oberhausen",
-   "teaser": "Gegen 20:45 Uhr wartete ein Streifenwagen am Dienstagabend (22.12.) an der roten Ampel an der Kreuzung Bergstraße/Teutoburger Straße. Plötzlich bog ein E-Scooter-Fahrer von der Teutoburger Straße aus Richtung Bottrop kommend …",
-   "source": "Polizeipräsidium Oberhausen",
-   "published": "2026-12-23T07:45:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/62138/6415534"
+   "title": "Dorsten/ Recklinghausen: Polizei bittet nach Einbrüchen um Hinweise",
+   "prefix": "POL-RE",
+   "place": "Recklinghausen",
+   "teaser": "Dorsten: Nach einem Einbruch in eine Doppelhaushälfte an der Straße \"Am Pastorat\" bittet die Polizei um Hinweise. Am Dienstag zwischen 08:00 Uhr und 12:15 Uhr hebelten Unbekannte die Haustür auf und verschafften sich so …",
+   "source": "Polizeipräsidium Recklinghausen",
+   "published": "2026-12-23T13:24:11Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/42900/6415922"
   },
   {
-   "title": "Sassenberg. Zeugen melden betrunkenen Autofahrer",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Am Dienstag (22.12.2026) gegen 16.45 Uhr riefen Zeugen die Polizei an, weil ein augenscheinlich betrunkener Mann mit seinem Auto auf den Parkplatz eines Discounters am Lappenbrink in Sassenberg gefahren sei. Bei Eintreffen der …",
-   "source": "Polizei Warendorf",
-   "published": "2026-12-23T07:39:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6415531"
-  },
-  {
-   "title": "Ahlen. Autofahrer nicht im Besitz eines Führerscheins",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Am Mittwoch (23.12.2026) gegen 02.15 Uhr fiel Polizisten in Ahlen im Bereich der Kreuzung Kapellenstraße / Robert-Koch-Straße der Fahrer eines Autos auf. Dieser war den Einsatzkräften bekannt, und auch dass er nicht im Besitz …",
-   "source": "Polizei Warendorf",
-   "published": "2026-12-23T07:37:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6415530"
-  },
-  {
-   "title": "Telgte. Bei Alleinunfall drei geparkte Fahrzeuge beschädigt",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Am Dienstag (22.12.2026) gegen 14.25 Uhr kam es auf der Schillerstraße in Telgte zu einem Verkehrsunfall. Eine 72-jährige Telgterin befuhr mit ihrem Pkw die Schillerstraße in Richtung Hermann-Löns-Weg. Aus noch unklarer Ursache …",
-   "source": "Polizei Warendorf",
-   "published": "2026-12-23T07:36:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6415529"
-  },
-  {
-   "title": "Oelde. Auto prallt bei Fahrübungen gegen Hauswand. Zwei Leichtverletzte",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "In der Nacht zum Mittwoch (23.12.2026) gegen 00.05 Uhr kam es auf dem Parkplatz eines Supermarktes an der Warendorfer Straße in Oelde zu einem Verkehrsunfall. Ein 18-Jähriger aus Oelde hatte mit einem Pkw auf dem Parkplatz …",
-   "source": "Polizei Warendorf",
-   "published": "2026-12-23T07:35:02Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6415528"
+   "title": "Gladbeck: Auseinandersetzung in Innenstadt - Tatverdächtige festgenommen",
+   "prefix": "POL-RE",
+   "place": "Recklinghausen",
+   "teaser": "Die Polizei wurde heute gegen 12:50 Uhr zu einem Einsatz in ein Einkaufszentrum an der Hochstraße gerufen. Dort kam es nach ersten Erkenntnissen zu einer Auseinandersetzung zwischen sich untereinander bekannten Personen. Bei …",
+   "source": "Polizeipräsidium Recklinghausen",
+   "published": "2026-12-23T13:16:35Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/42900/6415917"
   }
  ]
 }
