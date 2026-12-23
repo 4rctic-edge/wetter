@@ -1,8 +1,44 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-23T16:31:33Z",
+ "checked": "2026-12-23T21:33:00Z",
  "items": [
+  {
+   "title": "Verkehrsunfall mit lebensgefährlich verletztem Motorradfahrer",
+   "prefix": "POL-NE",
+   "place": "Neuss-Dormagen",
+   "teaser": "Am 23.12., 10:58 Uhr, kam es in Dormagen zu einem Verkehrsunfall mit einem lebensgefährlich verletztem Motorradfahrer. Zur Unfallzeit befuhr ein 17-jähriger Kölner mit seinem Leichtkraftrad die K18 in Fahrtrichtung Köln. …",
+   "source": "Kreispolizeibehörde Rhein-Kreis Neuss",
+   "published": "2026-12-23T17:49:28Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65851/6416002"
+  },
+  {
+   "title": "FW Beverungen: Tannenbaumsammlung der Jugendfeuerwehr Beverungen",
+   "prefix": "",
+   "place": "Beverungen",
+   "teaser": "Nach den Feiertagen kümmern sich die Jugendfeuerwehren aus Beverungen wieder um die ausgedienten Weihnachtsbäume. Mit ihrer traditionellen Tannenbaumsammlung unterstützen die Jugendlichen sowohl ihre eigene Jugendarbeit als …",
+   "source": "Feuerwehr Beverungen",
+   "published": "2026-12-23T17:30:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/169083/6415999"
+  },
+  {
+   "title": "Schneller Fahndungserfolg - gestohlene Mercedes G-Klasse aufgefunden",
+   "prefix": "POL-MI",
+   "place": "Minden",
+   "teaser": "(BT) Die in der Nacht zu Dienstag in Minden entwendete Mercedes G-Klasse ist wieder aufgetaucht. Ein aufmerksamer Bürger entdeckte den olivgrünen Geländewagen am Mittwochnachmittag abgestellt im Stadtteil Todtenhausen und teilte …",
+   "source": "Polizei Minden-Lübbecke",
+   "published": "2026-12-23T17:12:20Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43553/6415997"
+  },
+  {
+   "title": "Große Freude zur Weihnachtszeit bei den LöschKids der Gemeinde Kirchhundem",
+   "prefix": "FW-OE",
+   "place": "Kirchhundem/Würdinghausen",
+   "teaser": "Eine besondere Überraschung durch die Firma Dehonit (Deutsche Holzveredelung )gab es für die Kinderfeuerwehr der Gemeinde Kirchhundem: Insgesamt 3.000 Euro durfte die Feuerwehr Kirchhundem als Spende …",
+   "source": "Feuerwehr Kirchhundem",
+   "published": "2026-12-23T17:11:05Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116945/6415996"
+  },
   {
    "title": "36-Jähriger mit Drogen und Schlagring angetroffen- Untersuchungshaft angeordnet",
    "prefix": "POL-MG",
@@ -101,42 +137,6 @@
    "source": "Kreispolizeibehörde Borken",
    "published": "2026-12-23T13:31:21Z",
    "link": "https://www.presseportal.de/blaulicht/pm/24843/6415927"
-  },
-  {
-   "title": "Polizei sucht Zeugen nach Brand in Ladengeschäft - #polsiwi",
-   "prefix": "POL-SI",
-   "place": "Siegen",
-   "teaser": "Bereits am Donnerstag (10.12.2026) ist es zu einem Brand in einem Ladengeschäft in der Straße \"Hauptmarkt\" in Weidenau gekommen. Ersten Erkenntnissen zufolge gerieten dort gegen 18 Uhr in einem Regal Kissen in Brand. Der entstandene …",
-   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
-   "published": "2026-12-23T13:29:26Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65854/6415926"
-  },
-  {
-   "title": "Nottuln/ Münzautomaten aufgebrochen",
-   "prefix": "POL-COE",
-   "place": "Coesfeld",
-   "teaser": "An der Westfalentankstelle und an der Tankstelle Kellermann haben Unbekannte Münzautomaten aufgebrochen. Beides geschah in der Nacht auf Mittwoch (23.12.2026) zwischen 02:40 Uhr und 03:35 Uhr. In beiden Fällen gibt es eine …",
-   "source": "Polizei Coesfeld",
-   "published": "2026-12-23T13:26:48Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/6006/6415925"
-  },
-  {
-   "title": "Dorsten/ Recklinghausen: Polizei bittet nach Einbrüchen um Hinweise",
-   "prefix": "POL-RE",
-   "place": "Recklinghausen",
-   "teaser": "Dorsten: Nach einem Einbruch in eine Doppelhaushälfte an der Straße \"Am Pastorat\" bittet die Polizei um Hinweise. Am Dienstag zwischen 08:00 Uhr und 12:15 Uhr hebelten Unbekannte die Haustür auf und verschafften sich so …",
-   "source": "Polizeipräsidium Recklinghausen",
-   "published": "2026-12-23T13:24:11Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/42900/6415922"
-  },
-  {
-   "title": "Gladbeck: Auseinandersetzung in Innenstadt - Tatverdächtige festgenommen",
-   "prefix": "POL-RE",
-   "place": "Recklinghausen",
-   "teaser": "Die Polizei wurde heute gegen 12:50 Uhr zu einem Einsatz in ein Einkaufszentrum an der Hochstraße gerufen. Dort kam es nach ersten Erkenntnissen zu einer Auseinandersetzung zwischen sich untereinander bekannten Personen. Bei …",
-   "source": "Polizeipräsidium Recklinghausen",
-   "published": "2026-12-23T13:16:35Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/42900/6415917"
   }
  ]
 }
