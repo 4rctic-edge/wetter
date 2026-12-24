@@ -1,8 +1,26 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-23T21:33:00Z",
+ "checked": "2026-12-24T01:52:21Z",
  "items": [
+  {
+   "title": "Brand im Treppenhaus",
+   "prefix": "FW-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Am Mittwochabend wurde die Feuerwehr Gelsenkirchen zu einem Brand in einem Mehrfamilienhaus an der Horster Straße im Stadtteil Beckhausen alarmiert. Gegen 22.55 Uhr hatten mehrere Anrufer eine Rauchentwicklung im Treppenhaus …",
+   "source": "Feuerwehr Gelsenkirchen",
+   "published": "2026-12-24T00:11:22Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116260/6416022"
+  },
+  {
+   "title": "Verkehrsunfall mit fünf beteiligten Fahrzeugen am Bochumer Hauptbahnhof: Acht Personen verletzt",
+   "prefix": "FW-BO",
+   "place": "Bochum",
+   "teaser": "Am Mittwochabend wurde die Feuerwehr Bochum um 20:55 Uhr zu einem Verkehrsunfall im Bereich vor dem Bochumer Hauptbahnhof alarmiert. An der Kreuzung Universitätsstraße / Kurt-Schumacher-Platz war es zu einem Verkehrsunfall mit …",
+   "source": "Feuerwehr Bochum",
+   "published": "2026-12-23T22:03:57Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6416018"
+  },
   {
    "title": "Verkehrsunfall mit lebensgefährlich verletztem Motorradfahrer",
    "prefix": "POL-NE",
@@ -119,24 +137,6 @@
    "source": "Polizei Mettmann",
    "published": "2026-12-23T13:40:39Z",
    "link": "https://www.presseportal.de/blaulicht/pm/43777/6415934"
-  },
-  {
-   "title": "Gronau - Zeugen gesucht nach Sachbeschädigung",
-   "prefix": "POL-BOR",
-   "place": "Gronau",
-   "teaser": "Tatort: Gronau, Neustraße; Tatzeit: zwischen 19.12.2026, 23.00 Uhr, und 23.12.2026, 07.50 Uhr; Unbekannte haben in Gronau die Schaufensterscheibe eines Geschäfts eingeschlagen. Das Geschehen spielte sich zwischen Samstagabend und …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-23T13:32:07Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6415928"
-  },
-  {
-   "title": "Ahaus-Wessum - Nach Aufprall weggefahren",
-   "prefix": "POL-BOR",
-   "place": "Ahaus",
-   "teaser": "Unfallort: Ahaus-Wessum, Jakobistraße; Unfallzeit: zwischen 21.12.2026, 07.45 Uhr, und 22.12.2026, 15.00 Uhr; Angefahren hat ein Unbekannter ein geparktes Auto in Ahaus-Wessum. Der dabei beschädigte blau lackierte Renault hatte auf …",
-   "source": "Kreispolizeibehörde Borken",
-   "published": "2026-12-23T13:31:21Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/24843/6415927"
   }
  ]
 }
