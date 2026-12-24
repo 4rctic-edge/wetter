@@ -1,8 +1,44 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-24T15:18:37Z",
+ "checked": "2026-12-24T20:44:19Z",
  "items": [
+  {
+   "title": "Brand im Bürotrakt einer Werkstatt - Aufwendige Entrauchungsmaßnahmen an Heiligabend",
+   "prefix": "FW-E",
+   "place": "Essen, 24.12.2026",
+   "teaser": "Am heutigen Heiligabend wurde die Feuerwehr Essen gegen 14:20 Uhr zu einer gemeldeten Rauchentwicklung aus einer Werkstatt an der Stauderstraße alarmiert. Beim Eintreffen der ersten Einsatzkräfte bestätigte sich die …",
+   "source": "Feuerwehr Essen",
+   "published": "2026-12-24T15:41:44Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6416155"
+  },
+  {
+   "title": "Das Weihnachtsfrühstück musste warten - Dank und Anerkennung für die Einsatzkräfte an Heiligabend",
+   "prefix": "FW-GL",
+   "place": "Bergisch Gladbach",
+   "teaser": "Gerade noch saßen die Einsatzkräfte beim gemeinsamen Weihnachtsfrühstück, als der Alarmgong auf der Feuer- und Rettungswache 2 ertönte. Eine automatische Brandmeldeanlage in einem Bergisch Gladbacher Krankenhaus hatte …",
+   "source": "Feuerwehr Bergisch Gladbach",
+   "published": "2026-12-24T15:35:46Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116240/6416154"
+  },
+  {
+   "title": "Vermisster 87-jähriger Bielefelder gefunden",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "MR / Bielefeld / Mitte - Der vermisste 87-Jährige wurde wohlbehalten im Ortsteil Heepen angetroffen. Vielen Dank für Ihre Mithilfe. Die Polizei Bielefeld bittet darum, das veröffentlichte Foto und die Angaben über die vermisste …",
+   "source": "Polizei Bielefeld",
+   "published": "2026-12-24T15:27:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6416153"
+  },
+  {
+   "title": "Selm - Rücknahme der Öffentlichkeitsfahndung nach vermisster 13-Jähriger",
+   "prefix": "POL-UN",
+   "place": "Selm",
+   "teaser": "Die seit Donnerstag (17.12.2026) vermisste 13-Jährige aus Selm konnte wohlbehalten angetroffen werden. Die Öffentlichkeitsfahndung wird hiermit zurückgenommen. Medien werden gebeten, das Lichtbild nicht mehr zu verwenden und aus den …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-24T15:00:30Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6416150"
+  },
   {
    "title": "FW Tönisvorst: Musikzug der Freiwilligen Feuerwehr Tönisvorst bringt Weihnachtsfreude ins Altenheim St. Tönis",
    "prefix": "",
@@ -29,15 +65,6 @@
    "source": "Kreispolizeibehörde Kleve",
    "published": "2026-12-24T13:28:14Z",
    "link": "https://www.presseportal.de/blaulicht/pm/65849/6416133"
-  },
-  {
-   "title": "87-jähriger Bielefelder wird vermisst",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "MR - Bielefeld - Mitte: Seit dem 24.12.2026 wird in Bielefeld der 87-jährige Manfred L. vermisst. Der Vermisste ist stark dement und örtlich nicht orientiert. Die Polizei bittet um Mithilfe bei der Suche. Personenbeschreibung: - …",
-   "source": "Polizei Bielefeld",
-   "published": "2026-12-24T13:16:51Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6416132"
   },
   {
    "title": "FW Moers: Dachstuhlbrand an Heiligabend",
@@ -110,33 +137,6 @@
    "source": "Polizei Lippe",
    "published": "2026-12-24T06:08:52Z",
    "link": "https://www.presseportal.de/blaulicht/pm/12727/6416048"
-  },
-  {
-   "title": "Verkehrsunfall zwischen einem PKW und einem Linienbus",
-   "prefix": "FW-MG",
-   "place": "",
-   "teaser": "Mönchengladbach Hardterbroich-Pesch, 23.12.2026, 20:30 Uhr, Grevenbroicher Straße (ots) - Am Mittwochabend wurde die Feuerwehr Mönchengladbach zu einem Verkehrsunfall auf der Grevenbroicher Straße gerufen. Aus bisher ungeklärten Grund …",
-   "source": "Feuerwehr Mönchengladbach",
-   "published": "2026-12-24T06:00:10Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115879/6416045"
-  },
-  {
-   "title": "Metelen, Brand einer Sporthalle Keine Verletzten",
-   "prefix": "POL-ST",
-   "place": "Steinfurt",
-   "teaser": "In der Donnerstagnacht (24.12.) gegen 00:10 Uhr ist die Polizei zu einem Brand an der Ochtruper Straße gerufen worden. Als die Beamten eintrafen, war die Feuerwehr bereits mit den Löscharbeiten an der Sporthalle beschäftigt. Aus …",
-   "source": "Polizei Steinfurt",
-   "published": "2026-12-24T02:44:19Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43526/6416032"
-  },
-  {
-   "title": "Acht Verletzte nach Verkehrsunfall in der Bochumer Innenstadt",
-   "prefix": "POL-BO",
-   "place": "Bochum",
-   "teaser": "Am Mittwochabend, 23. Dezember, ist es in der Bochumer Innenstadt zu einem Verkehrsunfall gekommen. Insgesamt wurden acht Personen verletzt, eine davon schwer. Nach bisherigen Erkenntnissen befuhr ein 35-jähriger Bochumer gegen 20.50 …",
-   "source": "Polizei Bochum",
-   "published": "2026-12-24T01:36:17Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11530/6416028"
   }
  ]
 }
