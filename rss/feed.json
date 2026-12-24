@@ -1,8 +1,107 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-24T07:57:28Z",
+ "checked": "2026-12-24T15:18:37Z",
  "items": [
+  {
+   "title": "FW Tönisvorst: Musikzug der Freiwilligen Feuerwehr Tönisvorst bringt Weihnachtsfreude ins Altenheim St. Tönis",
+   "prefix": "",
+   "place": "Tönisvorst",
+   "teaser": "24. Dezember 2026 - Am Morgen des Heiligen Abends war es wieder soweit: Der Musikzug der Freiwilligen Feuerwehr Tönisvorst hat mit ihren festlichen Klängen die Bewohner des Altenheims in St. Tönis verzaubert. Die langjährige …",
+   "source": "Freiwillige Feuerwehr Tönisvorst",
+   "published": "2026-12-24T14:48:32Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/128354/6416148"
+  },
+  {
+   "title": "FW Meerbusch: Zimmerbrand am Heiligabend in Osterath: Vier Personen zur Kontrolle im Krankenhaus",
+   "prefix": "",
+   "place": "Meerbusch Osterath",
+   "teaser": "Meerbusch-Osterath, 24. Dezember 2026. Am Morgen des Heiligen Abends wurde die Feuerwehr Meerbusch zu einem Zimmerbrand am Schweinheimer Weg im Stadtteil Osterath alarmiert. In einem Wohnhaus war es im Bereich der Küche …",
+   "source": "Feuerwehr Meerbusch",
+   "published": "2026-12-24T14:38:07Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116674/6416144"
+  },
+  {
+   "title": "Kreis Kleve - Landrat dankt an Heiligabend Beamtinnen und Beamten der Polizei-Leitstelle in Kleve",
+   "prefix": "POL-KLE",
+   "place": "Kreis Kleve",
+   "teaser": "Der Besuch des Behördenleiters bei einer Polizeidienststelle an Heiligabend fand in diesem Jahr bei der Leitstelle statt. Landrat Christoph Gerwers setzte damit die Tradition fort, den an diesem besonderen Tag …",
+   "source": "Kreispolizeibehörde Kleve",
+   "published": "2026-12-24T13:28:14Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65849/6416133"
+  },
+  {
+   "title": "87-jähriger Bielefelder wird vermisst",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "MR - Bielefeld - Mitte: Seit dem 24.12.2026 wird in Bielefeld der 87-jährige Manfred L. vermisst. Der Vermisste ist stark dement und örtlich nicht orientiert. Die Polizei bittet um Mithilfe bei der Suche. Personenbeschreibung: - …",
+   "source": "Polizei Bielefeld",
+   "published": "2026-12-24T13:16:51Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6416132"
+  },
+  {
+   "title": "FW Moers: Dachstuhlbrand an Heiligabend",
+   "prefix": "",
+   "place": "Moers",
+   "teaser": "Am Donnerstag (24.12.26) wurde die Feuerwehr Moers gegen 09:10 Uhr zu einem Dachstuhlbrand auf der Römerstraße in Moers-Meerbeck alarmiert. Beim Eintreffen der ersten Einsatzkräfte brannte das Dachgeschoss des Reihenmittelhauses …",
+   "source": "Feuerwehr Moers",
+   "published": "2026-12-24T13:06:19Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/156944/6416131"
+  },
+  {
+   "title": "Erneut mehrere Brände in der Innenstadt - Kriminalpolizei ermittelt",
+   "prefix": "POL-AC",
+   "place": "Aachen",
+   "teaser": "In der Nacht auf Donnerstag (23./24.12.2026) hat es erneut mehrere Feuerwehr- und Polizeieinsätze aufgrund von Bränden gegeben. In der Zeit zwischen 23:30 Uhr am Mittwochabend und 08:00 Uhr am Donnerstagmorgen hat es nach aktuellem …",
+   "source": "Polizei Aachen",
+   "published": "2026-12-24T11:00:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11559/6416116"
+  },
+  {
+   "title": "Unna - Zwei Tatverdächtige nach Ladendiebstahl vorläufig festgenommen",
+   "prefix": "POL-UN",
+   "place": "Unna",
+   "teaser": "Am Mittwoch (23.12.2026) flüchteten zunächst zwei Tatverdächtige nach einem Ladendiebstahl in der Unnaer Innenstadt. Gegen 14:20 Uhr hielten sich die zwei Männer in einer Drogerie an der Bahnhofstraße auf und entwendeten dort Waren …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-24T10:38:43Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6416113"
+  },
+  {
+   "title": "Berichtigung zur Meldung: Einbruch in Jugendzentrum",
+   "prefix": "POL-MG",
+   "place": "Mönchengladbach",
+   "teaser": "In unserer ursprünglichen Pressemitteilung zum Einbruch in ein Jugendzentrum an der Welfenstraße sind Fehler aufgetreten. Der Einbruch ereignete sich nicht, wie zunächst mitgeteilt, von Sonntag auf Montag, sondern von …",
+   "source": "Polizei Mönchengladbach",
+   "published": "2026-12-24T10:31:13Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30127/6416112"
+  },
+  {
+   "title": "Ladendieb mit zwei Haftbefehlen festgenommen",
+   "prefix": "POL-HAM",
+   "place": "Hamm-Heessen",
+   "teaser": "Ein 38jähjriger Inder wurde am Mittwoch, 23. Dezember um 12:55 Uhr bei einem Ladendiebstahl auf frischer Tat betroffen. Der Langfinger hatte zuvor einen Lebensmitteldiscounter in Hamm-Heessen aufgesucht. Hier verstaute er …",
+   "source": "Polizeipräsidium Hamm",
+   "published": "2026-12-24T10:18:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65844/6416109"
+  },
+  {
+   "title": "19jähriger verursacht am heiligen Abend unter Einfluss von Alkohol und Drogen Verkehrsunfall",
+   "prefix": "POL-HAM",
+   "place": "Hamm-Uentrop",
+   "teaser": "Sachschaden in Höhe von 11.500 Euro entstand bei einem Verkehrsunfall am Donnerstag, 24. Dezember um 5:15 Uhr auf der Ostwennemarstraße in Hamm-Werries. Zur Unfallzeit befuhr ein 19jähriger die Ostwennemarstraße in …",
+   "source": "Polizeipräsidium Hamm",
+   "published": "2026-12-24T09:50:39Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65844/6416097"
+  },
+  {
+   "title": "Umfangreiches Auswahlverfahren: 500 Paar neue Feuerwehrstiefel für die Einsatzkräfte beschafft",
+   "prefix": "FW-AR",
+   "place": "Arnsberg",
+   "teaser": "Gute und zuverlässige Schutzausrüstung ist eine wesentliche Voraussetzung für die Sicherheit der Feuerwehrangehörigen im Einsatz. Gerade Feuerwehrstiefel müssen dabei höchsten Anforderungen gerecht werden. Sie sollen nicht nur …",
+   "source": "Feuerwehr der Stadt Arnsberg",
+   "published": "2026-12-24T08:38:31Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116297/6416068"
+  },
   {
    "title": "Kalletal - Verkehrsunfall mit Personenschaden",
    "prefix": "POL-LIP",
@@ -38,105 +137,6 @@
    "source": "Polizei Bochum",
    "published": "2026-12-24T01:36:17Z",
    "link": "https://www.presseportal.de/blaulicht/pm/11530/6416028"
-  },
-  {
-   "title": "Brand im Treppenhaus",
-   "prefix": "FW-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Am Mittwochabend wurde die Feuerwehr Gelsenkirchen zu einem Brand in einem Mehrfamilienhaus an der Horster Straße im Stadtteil Beckhausen alarmiert. Gegen 22.55 Uhr hatten mehrere Anrufer eine Rauchentwicklung im Treppenhaus …",
-   "source": "Feuerwehr Gelsenkirchen",
-   "published": "2026-12-24T00:11:22Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116260/6416022"
-  },
-  {
-   "title": "Verkehrsunfall mit fünf beteiligten Fahrzeugen am Bochumer Hauptbahnhof: Acht Personen verletzt",
-   "prefix": "FW-BO",
-   "place": "Bochum",
-   "teaser": "Am Mittwochabend wurde die Feuerwehr Bochum um 20:55 Uhr zu einem Verkehrsunfall im Bereich vor dem Bochumer Hauptbahnhof alarmiert. An der Kreuzung Universitätsstraße / Kurt-Schumacher-Platz war es zu einem Verkehrsunfall mit …",
-   "source": "Feuerwehr Bochum",
-   "published": "2026-12-23T22:03:57Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115868/6416018"
-  },
-  {
-   "title": "Verkehrsunfall mit lebensgefährlich verletztem Motorradfahrer",
-   "prefix": "POL-NE",
-   "place": "Neuss-Dormagen",
-   "teaser": "Am 23.12., 10:58 Uhr, kam es in Dormagen zu einem Verkehrsunfall mit einem lebensgefährlich verletztem Motorradfahrer. Zur Unfallzeit befuhr ein 17-jähriger Kölner mit seinem Leichtkraftrad die K18 in Fahrtrichtung Köln. …",
-   "source": "Kreispolizeibehörde Rhein-Kreis Neuss",
-   "published": "2026-12-23T17:49:28Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65851/6416002"
-  },
-  {
-   "title": "FW Beverungen: Tannenbaumsammlung der Jugendfeuerwehr Beverungen",
-   "prefix": "",
-   "place": "Beverungen",
-   "teaser": "Nach den Feiertagen kümmern sich die Jugendfeuerwehren aus Beverungen wieder um die ausgedienten Weihnachtsbäume. Mit ihrer traditionellen Tannenbaumsammlung unterstützen die Jugendlichen sowohl ihre eigene Jugendarbeit als …",
-   "source": "Feuerwehr Beverungen",
-   "published": "2026-12-23T17:30:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/169083/6415999"
-  },
-  {
-   "title": "Schneller Fahndungserfolg - gestohlene Mercedes G-Klasse aufgefunden",
-   "prefix": "POL-MI",
-   "place": "Minden",
-   "teaser": "(BT) Die in der Nacht zu Dienstag in Minden entwendete Mercedes G-Klasse ist wieder aufgetaucht. Ein aufmerksamer Bürger entdeckte den olivgrünen Geländewagen am Mittwochnachmittag abgestellt im Stadtteil Todtenhausen und teilte …",
-   "source": "Polizei Minden-Lübbecke",
-   "published": "2026-12-23T17:12:20Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43553/6415997"
-  },
-  {
-   "title": "Große Freude zur Weihnachtszeit bei den LöschKids der Gemeinde Kirchhundem",
-   "prefix": "FW-OE",
-   "place": "Kirchhundem/Würdinghausen",
-   "teaser": "Eine besondere Überraschung durch die Firma Dehonit (Deutsche Holzveredelung )gab es für die Kinderfeuerwehr der Gemeinde Kirchhundem: Insgesamt 3.000 Euro durfte die Feuerwehr Kirchhundem als Spende …",
-   "source": "Feuerwehr Kirchhundem",
-   "published": "2026-12-23T17:11:05Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116945/6415996"
-  },
-  {
-   "title": "36-Jähriger mit Drogen und Schlagring angetroffen- Untersuchungshaft angeordnet",
-   "prefix": "POL-MG",
-   "place": "Mönchengladbach",
-   "teaser": "Ein 36-Jähriger ist am Dienstagabend, 22. Dezember, mit rund 70 Gramm Haschisch und einem Schlagring angetroffen worden. Gegen 22.30 Uhr ist Einsatzkräften der Polizei ein Mann auf der Stephanstraße aufgefallen, den sie …",
-   "source": "Polizei Mönchengladbach",
-   "published": "2026-12-23T15:26:46Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30127/6415985"
-  },
-  {
-   "title": "LKW-Fahrer blockieren Pkw und Fahrstreifen der A2",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "MK / Bielefeld - BAB 2 - Minden - Veltheim - Auf der Autobahn 2 haben zwei aggressive Lkw-Fahrer am Montagabend, 21.12.2026, einen Tesla mit Eiern beworfen, den Fahrer an der Weiterfahrt gehindert und seinen Pkw zerkratzt. Ein …",
-   "source": "Polizei Bielefeld",
-   "published": "2026-12-23T14:35:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6415966"
-  },
-  {
-   "title": "Zusammenstoß zweier Radfahrer im Einmündungsbereich Königstraße / Schillerstraße - Polizei sucht jugendlichen Radfahrer",
-   "prefix": "POL-MI",
-   "place": "Minden",
-   "teaser": "Im Einmündungsbereich Königstraße / Schillerstraße (Höhe \"Café 107\") kam es am Dienstagmorgen (15.12.2026) gegen 07:35 Uhr zu einem Verkehrsunfall zwischen zwei Radfahrern, zu dem die Polizei nun Zeugen und den beteiligten …",
-   "source": "Polizei Minden-Lübbecke",
-   "published": "2026-12-23T14:30:00Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43553/6415963"
-  },
-  {
-   "title": "W Wuppertal - E-Scooter-Fahrer fährt Fußgänger an und flüchtet - Polizei sucht Zeugen",
-   "prefix": "POL-W",
-   "place": "Wuppertal",
-   "teaser": "Am Dienstag, 22. Dezember 2026, kam es gegen 13:05 Uhr auf dem Gehweg der Straße Kleeblatt in Wuppertal zu einem Verkehrsunfall mit anschließender Unfallflucht. Nach bisherigen Erkenntnissen war ein Junge auf dem Gehweg in …",
-   "source": "Polizei Wuppertal",
-   "published": "2026-12-23T14:26:08Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11811/6415960"
-  },
-  {
-   "title": "Haftantritt nach versuchtem Einbruch in Apotheke",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "MK / Bielefeld - Mitte - Nach der Alarmauslösung in einer Apotheke sind Streifenbeamte in der Nacht zu Mittwoch, 23.12.2026 in der Nähe eines Tatorts auf einen polizeibekannten Einbrecher und seine Komplizin gestoßen. Informiert …",
-   "source": "Polizei Bielefeld",
-   "published": "2026-12-23T14:23:58Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6415959"
   }
  ]
 }
