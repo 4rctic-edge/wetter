@@ -1,8 +1,44 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-25T20:07:46Z",
+ "checked": "2026-12-25T23:54:30Z",
  "items": [
+  {
+   "title": "Junge durch Pyrotechnik schwer verletzt",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "MK / Bielefeld - Brake - Durch das Zünden eines Böllers erlitt ein 12-Jähriger am Freitagnachmittag, 25.12.2026, schwere Verletzungen an einer Hand. Nach den ersten Informationen soll es sich um einen selbstgebauten Böller …",
+   "source": "Polizei Bielefeld",
+   "published": "2026-12-25T22:42:34Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6416324"
+  },
+  {
+   "title": "Zug kollidiert mit unbesetztem Pkw - Keine Verletzten",
+   "prefix": "POL-MG",
+   "place": "Mönchengladbach",
+   "teaser": "Am heutigen Freitag, 25. Dezember 2026, kam es am Abend nahe Wickrathhahn zu einem Zusammenstoß zwischen einem Auto und einer Regionalbahn. Ersten Erkenntnissen zufolge geriet ein 41-jähriger Fahrer mit seinem Auto gegen …",
+   "source": "Polizei Mönchengladbach",
+   "published": "2026-12-25T21:56:23Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30127/6416323"
+  },
+  {
+   "title": "Feuerwehr unterstützt Rettungsdienst",
+   "prefix": "FW-EN",
+   "place": "Ennepetal",
+   "teaser": "Am Freitagabend wurden die Einsatzkräfte der Feuerwehr Ennepetal zur Unterstützung des Rettungsdienstes in die Goethestraße alarmiert. Aufgrund des Krankheitsbildes des Patienten sowie der baulichen Gegebenheiten vor Ort …",
+   "source": "Feuerwehr Ennepetal",
+   "published": "2026-12-25T20:38:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69780/6416313"
+  },
+  {
+   "title": "Zwei Brandeinsätze am ersten Weihnachtsfeiertag: Feuerwehr Bochum rettet fünf Menschen aus verrauchten Gebäuden",
+   "prefix": "FW-BO",
+   "place": "Bochum Querenburg und Weitmar",
+   "teaser": "Am ersten Weihnachtsfeiertag wurde die Feuerwehr Bochum innerhalb weniger Minuten zu zwei Brandeinsätzen in den Stadtteilen Querenburg und Weitmar alarmiert. In beiden Fällen bestand zunächst der Verdacht auf …",
+   "source": "Feuerwehr Bochum",
+   "published": "2026-12-25T20:04:30Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6416312"
+  },
   {
    "title": "Pkw-Brand auf der A46 | Keine Verletzten",
    "prefix": "FW-NE",
@@ -101,42 +137,6 @@
    "source": "Kreispolizeibehörde Oberbergischer Kreis",
    "published": "2026-12-25T10:15:01Z",
    "link": "https://www.presseportal.de/blaulicht/pm/65843/6416269"
-  },
-  {
-   "title": "FFW Bornheim: Brand am Nebengebäude eines Wohnhauses am 1.Weihnachtstag",
-   "prefix": "",
-   "place": "Bornheim",
-   "teaser": "Gegen 01:35 Uhr am 25.12.2026 wurden Einheiten der Feuerwehr Bornheim zu einem Gebäudebrand in Bornheim Hemmerich alarmiert. Bei Eintreffen an der Einsatzstelle befanden sich eine Feuertonne und mehrere Transportbehälter mit …",
-   "source": "Freiwillige Feuerwehr Bornheim",
-   "published": "2026-12-25T10:14:46Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/183214/6416268"
-  },
-  {
-   "title": "Einbruch in Einfamilienhaus an Heiligabend - Zeugen gesucht",
-   "prefix": "POL-SO",
-   "place": "Werl-Büderich",
-   "teaser": "Am Donnerstagabend (24.12.2026) meldete ein 73-jähriger Werler einen Einbruch in ein Einfamilienhaus an der Mönigstraße in Werl-Büderich. Er sei gegen 22:00 Uhr nach Hause gekommen und habe beim Betreten des Hauses bereits …",
-   "source": "Kreispolizeibehörde Soest",
-   "published": "2026-12-25T10:13:40Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65855/6416266"
-  },
-  {
-   "title": "Fahrrad aus Keller gestohlen",
-   "prefix": "POL-GM",
-   "place": "Waldbröl",
-   "teaser": "Im Ernst-Wiechert-Weg haben sich Unbekannte unbefugt Zugang zum Keller eines Mehrfamilienhauses verschafft. Zwischen 17 Uhr am Montag (21. Dezember) und 17 Uhr am Mittwoch entwendeten die Unbekannten ein blaues Damenrad der Marke …",
-   "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-25T10:10:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6416265"
-  },
-  {
-   "title": "Einbrecher steigen in Werkstatt ein",
-   "prefix": "POL-GM",
-   "place": "Marienheide",
-   "teaser": "Zwischen 8 Uhr am Dienstag (22. Dezember) und 8 Uhr am Mittwoch verschafften sich Unbekannte Zugang zu einer Werkstatt in der Wiesenstraße. Sie hebelten gewaltsam einen Nebeneingang auf und lösten dabei einen Alarm aus. Beute …",
-   "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-25T10:10:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6416264"
   }
  ]
 }
