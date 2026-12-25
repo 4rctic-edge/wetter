@@ -1,8 +1,107 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-25T00:47:17Z",
+ "checked": "2026-12-25T07:09:05Z",
  "items": [
+  {
+   "title": "Geldern - Einbruch in Wohnung / Schmuck gestohlen",
+   "prefix": "POL-KLE",
+   "place": "Geldern-Veert",
+   "teaser": "Zwischen Sonntagabend und Mittwochnachmittag (23. Dezember 2026) haben unbekannte Täter das Fenster einer Erdgeschosswohnung an der Straße Rayendonk aufgehebelt, um sich zu den Räumlichkeiten Zutritt zu verschaffen. Sie …",
+   "source": "Kreispolizeibehörde Kleve",
+   "published": "2026-12-25T06:38:22Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65849/6416208"
+  },
+  {
+   "title": "Verdächtiges Ansprechen einer Minderjährigen in Beckhausen",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Am Donnerstag, den 24.12.2026, gegen 14.00 Uhr, wurde ein 14-Jähriges Mädchen, auf der Bergstraße in Beckhausen, in Höhe der Kirche, durch einen ihr unbekannten Mann durch Zuwinken aufgefordert zu ihm zu kommen. Dabei saß …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-25T06:28:51Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6416207"
+  },
+  {
+   "title": "Bergkamen - Verkehrsunfall mit 2 Leichtverletzten - Vorfahrt missachtet",
+   "prefix": "POL-UN",
+   "place": "Bergkamen",
+   "teaser": "An Heiligabend, gegen 12.40 Uhr, fiel im Kreuzungsbereich Lünener Straße / Jahnstraße / Mühlenstraße in 59192 Bergkamen die Lichtzeichenanlage aus. Die 74-jährige Unfallbeteiligte aus Kamen beabsichtigte von der …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-25T06:27:21Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6416206"
+  },
+  {
+   "title": "Rees - Einbruch in Wohnung / Täter durchwühlen Schränke und Schubladen",
+   "prefix": "POL-KLE",
+   "place": "Rees-Haldern",
+   "teaser": "An Heiligabend (24. Dezember 2026) zwischen 17:00 und 20:35 Uhr sind unbekannte Täter durch eine aufgehebelte Terrassentür in die Erdgeschosswohnung eines Mehrfamilienhauses an der Feldstraße eingedrungen. Sie durchsuchten …",
+   "source": "Kreispolizeibehörde Kleve",
+   "published": "2026-12-25T06:21:53Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65849/6416205"
+  },
+  {
+   "title": "Ladendiebstahl - Täter vom Ladendetektiv gestellt worden",
+   "prefix": "POL-HA",
+   "place": "Hagen-Mitte",
+   "teaser": "Am 24.12.2026 kam es gegen 13:00 Uhr in der Hagener Innenstadt zu einem Ladendiebstahl. Der 18-jährige, in Hagen lebende Tatverdächtige, entwendete ein Parfum im Wert von 120 Euro. Der Diebstahl wurde von einem Ladendetektiv …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-25T06:15:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6416204"
+  },
+  {
+   "title": "Zeugen nach Pkw - Aufbruch gesucht",
+   "prefix": "POL-HA",
+   "place": "Hagen-Haspe",
+   "teaser": "Im Hagener Stadtteil Haspe kam es in der Nacht vom 24.12. auf den 25.12.2026 zu einem Pkw Aufbruch. Der 61-jährige Hagener Fahrzeughalter stellte seinen Fiat Panda gegen 21:00 Uhr in der Kurze Straße, im Bereich des …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-25T06:10:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6416203"
+  },
+  {
+   "title": "FW Dinslaken: Dienstschicht am Heiligen Abend",
+   "prefix": "",
+   "place": "Dinslaken",
+   "teaser": "In der zurückliegenden Dienstschicht von gestern bis heute Morgen mussten die Einsatzkräfte der Feuerwehr Dinslaken und des Rettungsdienstes zu insgesamt 38 Einsätzen ausrücken. Die erste Alarmierung für die Feuerwehr erfolgte …",
+   "source": "Feuerwehr Dinslaken",
+   "published": "2026-12-25T06:09:44Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116534/6416202"
+  },
+  {
+   "title": "Schwerte - Wohnungseinbruch - Bargeld und Schmuck entwendet",
+   "prefix": "POL-UN",
+   "place": "Schwerte",
+   "teaser": "An Heiligabend, in dem Zeitraum von 13:30-21:30 Uhr, drangen unbekannte Täter gewaltsam in ein freistehendes Einfamilienhaus in der Fichtenstraße in Schwerte ein. Sie durchsuchten die Räumlichkeiten nach Wertgegenständen und …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-25T06:06:39Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6416201"
+  },
+  {
+   "title": "Unna - Tageswohnungseinbruch in der Schweriner Straße",
+   "prefix": "POL-UN",
+   "place": "Unna",
+   "teaser": "An Heiligabend, in dem Zeitraum von 16:00-19:20 Uhr, drangen unbekannte Täter in eine Wohnung eines Mehrfamilienhauses in der Schweriner Str. in Unna ein. Sie durchsuchten die gesamte Wohnung nach Diebesgut. Ob jedoch etwas entwendet …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-25T05:57:41Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6416200"
+  },
+  {
+   "title": "Sicherer Jahreswechsel: Hauptzollamt Krefeld warnt vor gefährlicher Pyrotechnik aus dem Ausland",
+   "prefix": "HZA-KR",
+   "place": "Krefeld, Mönchengladbach, Viersen, Neuss",
+   "teaser": "Der Jahreswechsel rückt näher und vielerorts laufen die Vorbereitungen für Silvester bereits auf Hochtouren. Für viele Menschen gehört Feuerwerk zum Jahreswechsel dazu. Das Hauptzollamt Krefeld …",
+   "source": "Hauptzollamt Krefeld",
+   "published": "2026-12-25T05:50:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/121252/6416199"
+  },
+  {
+   "title": "Update: Polizei sucht vermissten 12-jährigen Jungen #polsiwi",
+   "prefix": "POL-SI",
+   "place": "Freudenberg",
+   "teaser": "Update: Der vermisste Zwölfjährige meldete sich an Heiligabend (24.12.2026, 20:00 Uhr) selbstständig auf der Polizeiwache in Siegen. Die Fahndung wird hiermit zurückgenommen. Die Polizei bedankt sich für die Mithilfe der …",
+   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
+   "published": "2026-12-25T05:06:27Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65854/6416196"
+  },
   {
    "title": "Brand im Bürotrakt einer Werkstatt - Aufwendige Entrauchungsmaßnahmen an Heiligabend",
    "prefix": "FW-E",
@@ -38,105 +137,6 @@
    "source": "Kreispolizeibehörde Unna",
    "published": "2026-12-24T15:00:30Z",
    "link": "https://www.presseportal.de/blaulicht/pm/65856/6416150"
-  },
-  {
-   "title": "FW Tönisvorst: Musikzug der Freiwilligen Feuerwehr Tönisvorst bringt Weihnachtsfreude ins Altenheim St. Tönis",
-   "prefix": "",
-   "place": "Tönisvorst",
-   "teaser": "24. Dezember 2026 - Am Morgen des Heiligen Abends war es wieder soweit: Der Musikzug der Freiwilligen Feuerwehr Tönisvorst hat mit ihren festlichen Klängen die Bewohner des Altenheims in St. Tönis verzaubert. Die langjährige …",
-   "source": "Freiwillige Feuerwehr Tönisvorst",
-   "published": "2026-12-24T14:48:32Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/128354/6416148"
-  },
-  {
-   "title": "FW Meerbusch: Zimmerbrand am Heiligabend in Osterath: Vier Personen zur Kontrolle im Krankenhaus",
-   "prefix": "",
-   "place": "Meerbusch Osterath",
-   "teaser": "Meerbusch-Osterath, 24. Dezember 2026. Am Morgen des Heiligen Abends wurde die Feuerwehr Meerbusch zu einem Zimmerbrand am Schweinheimer Weg im Stadtteil Osterath alarmiert. In einem Wohnhaus war es im Bereich der Küche …",
-   "source": "Feuerwehr Meerbusch",
-   "published": "2026-12-24T14:38:07Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116674/6416144"
-  },
-  {
-   "title": "Kreis Kleve - Landrat dankt an Heiligabend Beamtinnen und Beamten der Polizei-Leitstelle in Kleve",
-   "prefix": "POL-KLE",
-   "place": "Kreis Kleve",
-   "teaser": "Der Besuch des Behördenleiters bei einer Polizeidienststelle an Heiligabend fand in diesem Jahr bei der Leitstelle statt. Landrat Christoph Gerwers setzte damit die Tradition fort, den an diesem besonderen Tag …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-24T13:28:14Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6416133"
-  },
-  {
-   "title": "FW Moers: Dachstuhlbrand an Heiligabend",
-   "prefix": "",
-   "place": "Moers",
-   "teaser": "Am Donnerstag (24.12.26) wurde die Feuerwehr Moers gegen 09:10 Uhr zu einem Dachstuhlbrand auf der Römerstraße in Moers-Meerbeck alarmiert. Beim Eintreffen der ersten Einsatzkräfte brannte das Dachgeschoss des Reihenmittelhauses …",
-   "source": "Feuerwehr Moers",
-   "published": "2026-12-24T13:06:19Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/156944/6416131"
-  },
-  {
-   "title": "Erneut mehrere Brände in der Innenstadt - Kriminalpolizei ermittelt",
-   "prefix": "POL-AC",
-   "place": "Aachen",
-   "teaser": "In der Nacht auf Donnerstag (23./24.12.2026) hat es erneut mehrere Feuerwehr- und Polizeieinsätze aufgrund von Bränden gegeben. In der Zeit zwischen 23:30 Uhr am Mittwochabend und 08:00 Uhr am Donnerstagmorgen hat es nach aktuellem …",
-   "source": "Polizei Aachen",
-   "published": "2026-12-24T11:00:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11559/6416116"
-  },
-  {
-   "title": "Unna - Zwei Tatverdächtige nach Ladendiebstahl vorläufig festgenommen",
-   "prefix": "POL-UN",
-   "place": "Unna",
-   "teaser": "Am Mittwoch (23.12.2026) flüchteten zunächst zwei Tatverdächtige nach einem Ladendiebstahl in der Unnaer Innenstadt. Gegen 14:20 Uhr hielten sich die zwei Männer in einer Drogerie an der Bahnhofstraße auf und entwendeten dort Waren …",
-   "source": "Kreispolizeibehörde Unna",
-   "published": "2026-12-24T10:38:43Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65856/6416113"
-  },
-  {
-   "title": "Berichtigung zur Meldung: Einbruch in Jugendzentrum",
-   "prefix": "POL-MG",
-   "place": "Mönchengladbach",
-   "teaser": "In unserer ursprünglichen Pressemitteilung zum Einbruch in ein Jugendzentrum an der Welfenstraße sind Fehler aufgetreten. Der Einbruch ereignete sich nicht, wie zunächst mitgeteilt, von Sonntag auf Montag, sondern von …",
-   "source": "Polizei Mönchengladbach",
-   "published": "2026-12-24T10:31:13Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30127/6416112"
-  },
-  {
-   "title": "Ladendieb mit zwei Haftbefehlen festgenommen",
-   "prefix": "POL-HAM",
-   "place": "Hamm-Heessen",
-   "teaser": "Ein 38jähjriger Inder wurde am Mittwoch, 23. Dezember um 12:55 Uhr bei einem Ladendiebstahl auf frischer Tat betroffen. Der Langfinger hatte zuvor einen Lebensmitteldiscounter in Hamm-Heessen aufgesucht. Hier verstaute er …",
-   "source": "Polizeipräsidium Hamm",
-   "published": "2026-12-24T10:18:25Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65844/6416109"
-  },
-  {
-   "title": "19jähriger verursacht am heiligen Abend unter Einfluss von Alkohol und Drogen Verkehrsunfall",
-   "prefix": "POL-HAM",
-   "place": "Hamm-Uentrop",
-   "teaser": "Sachschaden in Höhe von 11.500 Euro entstand bei einem Verkehrsunfall am Donnerstag, 24. Dezember um 5:15 Uhr auf der Ostwennemarstraße in Hamm-Werries. Zur Unfallzeit befuhr ein 19jähriger die Ostwennemarstraße in …",
-   "source": "Polizeipräsidium Hamm",
-   "published": "2026-12-24T09:50:39Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65844/6416097"
-  },
-  {
-   "title": "Umfangreiches Auswahlverfahren: 500 Paar neue Feuerwehrstiefel für die Einsatzkräfte beschafft",
-   "prefix": "FW-AR",
-   "place": "Arnsberg",
-   "teaser": "Gute und zuverlässige Schutzausrüstung ist eine wesentliche Voraussetzung für die Sicherheit der Feuerwehrangehörigen im Einsatz. Gerade Feuerwehrstiefel müssen dabei höchsten Anforderungen gerecht werden. Sie sollen nicht nur …",
-   "source": "Feuerwehr der Stadt Arnsberg",
-   "published": "2026-12-24T08:38:31Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116297/6416068"
-  },
-  {
-   "title": "Kalletal - Verkehrsunfall mit Personenschaden",
-   "prefix": "POL-LIP",
-   "place": "Lippe",
-   "teaser": "Ein schwerer Verkehrsunfall ereignete sich am Mittwochabend in Kalletal zwischen Hohenhausen und Herbrechtsdorf. Ein zufällig vorbeifahrender Verkehrsteilnehmer entdeckte ein auf dem Dach liegenden Pkw der auf der Selser Straße von …",
-   "source": "Polizei Lippe",
-   "published": "2026-12-24T06:08:52Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12727/6416048"
   }
  ]
 }
