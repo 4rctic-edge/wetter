@@ -1,8 +1,26 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-25T23:54:30Z",
+ "checked": "2026-12-26T03:29:56Z",
  "items": [
+  {
+   "title": "Einbruch in Einfamilienhaus - Polizei sucht Zeugen",
+   "prefix": "POL-BO",
+   "place": "Bochum",
+   "teaser": "Nach einem Einbruch in ein Einfamilienhaus am Freitag, 25. Dezember, in Bochum-Hamme bittet die Polizei um Zeugenhinweise. Nach bisherigen Kenntnissen verschafften sich bislang unbekannte Tatverdächtige gegen 12.15 Uhr gewaltsam …",
+   "source": "Polizei Bochum",
+   "published": "2026-12-26T02:31:46Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11530/6416332"
+  },
+  {
+   "title": "POL-SI: Betrunkener 61-Jähriger touchiert einen geparkten Pkw - Dank aufmerksamer Anwohner konnte die Polizei ihn noch vor Ort stellen #polsiwi",
+   "prefix": "POL-SI",
+   "place": "Siegen (OT Geisweid)",
+   "teaser": "Siegen-Geisweid (ots) - Am Freitag (25.12.2026) kam es gegen 18:50 Uhr in der Albert-Nöll-Straße zu einem Verkehrsunfall, bei dem leichter Sachschaden entstand. Der 61-jährige Toyota-Fahrer touchierte - wie sich …",
+   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
+   "published": "2026-12-26T00:49:42Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65854/6416328"
+  },
   {
    "title": "Junge durch Pyrotechnik schwer verletzt",
    "prefix": "POL-BI",
@@ -119,24 +137,6 @@
    "source": "Kreispolizeibehörde Oberbergischer Kreis",
    "published": "2026-12-25T10:15:07Z",
    "link": "https://www.presseportal.de/blaulicht/pm/65843/6416271"
-  },
-  {
-   "title": "Terrassentür eingeschlagen",
-   "prefix": "POL-GM",
-   "place": "Waldbröl",
-   "teaser": "Einbrecher haben sich am Mittwoch (23. Dezember) gegen 18:35 Uhr Zugang zu einem Einfamilienhaus im Bitzenweg verschafft. Die Unbekannten deckten eine Überwachungskamera ab, schlugen dann eine Terrassentür ein. Nach aktuellem …",
-   "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-25T10:15:04Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6416270"
-  },
-  {
-   "title": "Schmuck bei Einbruch erbeutet",
-   "prefix": "POL-GM",
-   "place": "Nümbrecht",
-   "teaser": "Zwischen 14 Uhr und 21:30 Uhr am Donnerstag (24. Dezember) brachen Unbekannte in ein Einfamilienhaus in der Wiehler Straße ein. Die Einbrecher hebelten eine Kellertür auf und durchwühlten dann sämtliche Räume im Haus. Sie …",
-   "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-25T10:15:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6416269"
   }
  ]
 }
