@@ -1,8 +1,44 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-26T20:26:19Z",
+ "checked": "2026-12-26T23:50:38Z",
  "items": [
+  {
+   "title": "23jähriger ohne Fahrerlaubnis und ohne Versicherungsschutz unterwegs",
+   "prefix": "POL-HAM",
+   "place": "Hamm-Mitte",
+   "teaser": "Einer aufmerksamen Streifenwagenbesatzung fielen am Freitag, 25. Dezember um 18:30 Uhr die entsiegelten Kennzeichen an einem VW Passat auf. Der 23jährige Fahrzeugführer befuhr mit dem Passat die Alleestraße in Hamm-Mitte. Hier …",
+   "source": "Polizeipräsidium Hamm",
+   "published": "2026-12-26T23:07:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65844/6416451"
+  },
+  {
+   "title": "Pkw überschlägt sich und verursacht erheblichen Sachschaden",
+   "prefix": "POL-SI",
+   "place": "Netphen (OT Eckmannshausen)",
+   "teaser": "Netphen-Eckmannshausen Am Samstag (26.12.2026) ereignete sich gegen 21:10 Uhr in der Allenbacher Straße ein nicht alltäglicher Verkehrsunfall. Ein 47-jähriger Skoda-Fahrer befuhr die Allenbacher Straße aus …",
+   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
+   "published": "2026-12-26T23:01:45Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65854/6416450"
+  },
+  {
+   "title": "Einbrecher wirft Scheibe am Sanitätshaus ein und flüchtet",
+   "prefix": "POL-HAM",
+   "place": "Hamm-Mitte",
+   "teaser": "Ein Zeuge beobachtet am Freitag, 25. Dezember um 22:10 Uhr einen Einbruch an der Werler Straße im Hammer Süden. Der unbekannte Täter warf die Scheibe eines Sanitätshauses ein und drang in das Innere ein. Kurze Zeit später …",
+   "source": "Polizeipräsidium Hamm",
+   "published": "2026-12-26T22:23:21Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65844/6416448"
+  },
+  {
+   "title": "Wohnungen und Friseursalon in Heessen Ziel von Einbrechern",
+   "prefix": "POL-HAM",
+   "place": "Hamm-Heessen",
+   "teaser": "Unbekannte Täter brachen am Freitag, 25. Dezember zwischen 17 und 22 Uhr in eine Wohnung innerhalb eines Mehrfamilienhauses an der Ermelinghoffstraße ein. Hierbei wurde durch den oder die Täter die Wohnungstür aufgehebelt. …",
+   "source": "Polizeipräsidium Hamm",
+   "published": "2026-12-26T21:59:08Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65844/6416447"
+  },
   {
    "title": "Versuchter Einbruch in Bochum - Polizei sucht Zeugen",
    "prefix": "POL-BO",
@@ -101,42 +137,6 @@
    "source": "Kreispolizeibehörde Kleve",
    "published": "2026-12-26T11:33:57Z",
    "link": "https://www.presseportal.de/blaulicht/pm/65849/6416409"
-  },
-  {
-   "title": "Dülmen, Münsterstraße / Container aufgebrochen und Feuerwerkskörper entwendet",
-   "prefix": "POL-COE",
-   "place": "Coesfeld",
-   "teaser": "In der Nacht zum 24.12.2026 kam es auf dem Gelände des Lidl-Verbrauchermarktes an der Münsterstraße in Dülmen zu einem Einbruch in einen dort aufgestellten Warencontainer. Die bislang unbekannten Täter entwendeten daraus …",
-   "source": "Polizei Coesfeld",
-   "published": "2026-12-26T11:21:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/6006/6416407"
-  },
-  {
-   "title": "Ascheberg, Lindertrup / Einbruch in ein Einfamilienhaus",
-   "prefix": "POL-COE",
-   "place": "Coesfeld",
-   "teaser": "Am Heiligen Abend, gegen 17.25 Uhr, brachen bislang unbekannte Täter in ein Einfamilienhaus an der Straße Lindertrup in Ascheberg ein. Um in das Haus zu gelangen, hebelten die Unbekannten ein rückwärtig gelegenes Küchenfenster …",
-   "source": "Polizei Coesfeld",
-   "published": "2026-12-26T10:58:35Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/6006/6416402"
-  },
-  {
-   "title": "Nach Explosion in Jülich - Maßnahmen dauern an",
-   "prefix": "POL-DN",
-   "place": "Jülich",
-   "teaser": "Im Nachgang der Explosion in einem Wohnhaus in Jülich am vergangenen Donnerstag (24.12.2026) dauern die Maßnahmen von Feuerwehr, Technischen Hilfswerk und Polizei auch am zweiten Tag danach an. Eine Person wird nach wie vor …",
-   "source": "Polizei Düren",
-   "published": "2026-12-26T10:50:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/8/6416401"
-  },
-  {
-   "title": "FW Alpen: Ölspur",
-   "prefix": "",
-   "place": "Alpen",
-   "teaser": "Einsatzstichwort: CBRN1 Meldebild: Ölspur Datum: 25.12.2026 Uhrzeit: 17:14 Uhr Einsatzort: Hoerstgener Weg, Alpen Eingesetzte Einheiten: Einheit Alpen Um 17:14 Uhr wurde eine Ölspur auf dem Hoerstgener Weg gemeldet. Vor Ort konnte …",
-   "source": "Freiwillige Feuerwehr Alpen",
-   "published": "2026-12-26T10:29:17Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/131475/6416398"
   }
  ]
 }
