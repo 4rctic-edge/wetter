@@ -1,8 +1,17 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-26T16:33:58Z",
+ "checked": "2026-12-26T20:26:19Z",
  "items": [
+  {
+   "title": "Versuchter Einbruch in Bochum - Polizei sucht Zeugen",
+   "prefix": "POL-BO",
+   "place": "Bochum",
+   "teaser": "Nach einem versuchten Einbruch in Bochum-Dahlhausen am Freitagabend, 25. Dezember, sucht die Polizei Zeugen. Gegen 18.10 Uhr versuchten zwei unbekannte Personen, sich durch Aufhebeln eines Fensters Zutritt zu einem Einfamilienhaus an …",
+   "source": "Polizei Bochum",
+   "published": "2026-12-26T19:21:52Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11530/6416441"
+  },
   {
    "title": "FW Sonsbeck: Auslaufende Betriebsmittel nach Verkehrsunfall",
    "prefix": "",
@@ -128,15 +137,6 @@
    "source": "Freiwillige Feuerwehr Alpen",
    "published": "2026-12-26T10:29:17Z",
    "link": "https://www.presseportal.de/blaulicht/pm/131475/6416398"
-  },
-  {
-   "title": "Zimmerbrand in Mehrfamilienhaus",
-   "prefix": "FW-DO",
-   "place": "Dortmund",
-   "teaser": "Die Feuerwehr Dortmund wurde am frühen Morgen zu einem Zimmerbrand in einem Mehrfamilienhaus in der Schulte-Heuthaus-Straße alarmiert. Bei Eintreffen der ersten Einsatzkräfte wurden diese bereits vom Bewohner der betroffenen …",
-   "source": "Feuerwehr Dortmund",
-   "published": "2026-12-26T10:23:45Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115869/6416393"
   }
  ]
 }
