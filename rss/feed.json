@@ -1,8 +1,89 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-26T03:29:56Z",
+ "checked": "2026-12-26T10:29:23Z",
  "items": [
+  {
+   "title": "Ahlen. Mit Auto unter Drogeneinfluss gefahren",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Freitag (25.12.2026) um 17 Uhr hielten Polizisten auf der Hammer Straße in Ahlen einen Autofahrer an. Bei der Überprüfung des 29-Jährigen aus Beckum stellten die Einsatzkräfte fest, dass der Mann Betäubungsmittel …",
+   "source": "Polizei Warendorf",
+   "published": "2026-12-26T07:36:15Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6416363"
+  },
+  {
+   "title": "Pkw fährt 18-jährige E-Scooter-Fahrerin an und flüchtet",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "(fl) Am Samstagmorgen, gegen 05:40 Uhr, befuhr eine 18-jährige E-Scooter-Fahrerin aus Bielefeld die Herforder Straße stadtauswärts. An der Kreuzung Beckhausstraße beabsichtigte sie, nach links in diese abzubiegen. Dabei wurde …",
+   "source": "Polizei Bielefeld",
+   "published": "2026-12-26T06:26:40Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6416348"
+  },
+  {
+   "title": "Einbruch in Einfamilienhaus - Tatbeute unbekannt",
+   "prefix": "POL-EN",
+   "place": "Wetter",
+   "teaser": "Im Zeitraum vom 05.12.2026 bis zum 25.12.2026 kam es in der Wachholderstraße zu einem Einbruch. Nach ersten Erkenntnissen verschafften sich ein oder mehrere unbekannte Täter Zutritt zu dem Objekt. Vermutlich gelangen sie hierbei …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-26T06:24:38Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6416347"
+  },
+  {
+   "title": "Einbruchdiebstahl",
+   "prefix": "POL-HSK",
+   "place": "Arnsberg / Neheim",
+   "teaser": "Zeitraum vom 24.12.2026, 12:00 Uhr bis 25.12.2026, 10:30 Uhr Arnsberg, Neheim, Schwester-Aicharda-Straße. Im genannten Zeitraum entwendeten unbekannte Täter ein Pedelec der Marke KTM aus einer Garage. An der Garage oder …",
+   "source": "Kreispolizeibehörde Hochsauerlandkreis",
+   "published": "2026-12-26T06:19:39Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65847/6416346"
+  },
+  {
+   "title": "Verkehrsunfallflucht nach Vollbremsung eines Linienbusses - Zwei Fahrgäste leicht verletzt",
+   "prefix": "POL-HA",
+   "place": "Hagen-Mitte",
+   "teaser": "Nach einer Verkehrsunfallflucht am Freitagnachmittag (25.12.2026) gegen 15:56 Uhr im Bereich Graf-von-Galen-Ring / Elberfelder Straße sucht die Polizei nach dem flüchtigen Unfallverursacher sowie möglichen Zeugen. Nach …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-26T06:15:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6416345"
+  },
+  {
+   "title": "E-Scooter Fahrer unter Drogeneinfluss gestoppt",
+   "prefix": "POL-HA",
+   "place": "Hagen-Mitte",
+   "teaser": "In der Nacht zum Samstag (26.12.2026) kontrollierten Polizeikräfte im Bahnhofsbereich auf dem Graf-von-Galen-Ring einen 23-jährigen E-Scooter-Fahrer. Im Rahmen der Verkehrskontrolle räumte der Hagener ein, am Vortag Cannabis …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-26T06:10:00Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6416342"
+  },
+  {
+   "title": "Einbruch in Reihenendhaus - Täter stehlen Schmuck und Bargeld",
+   "prefix": "POL-EN",
+   "place": "Gevelsberg",
+   "teaser": "Am 25.12.2026, zwischen 16:30 Uhr und 20:20 Uhr, kam es in der Friedhofstraße zu einem Einbruch. Nach ersten Erkenntnissen verschafften sich unbekannte Täter über das Gartentor Zutritt zum Garten. Danach hebelten diese die …",
+   "source": "Kreispolizeibehörde Ennepe-Ruhr-Kreis",
+   "published": "2026-12-26T06:03:09Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12726/6416341"
+  },
+  {
+   "title": "Gefährliche Körperverletzung in der Gelsenkirchener Altstadt",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Am Freitag, 25.12.2026, gegen 23:30 Uhr, kam es im Bereich Bahnhofsvorplatz, Bereich Ausgang Nord, zu einer körperlichen Auseinandersetzung zwischen zwei Gruppen von Jugendlichen. Es sollen ein Schlagring und ein Messer …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-26T05:59:10Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6416340"
+  },
+  {
+   "title": "Zusammenstoß an Bahnübergang endet glimpflich",
+   "prefix": "FW-MG",
+   "place": "Mönchengladbach-Wickrath-Mitte, 25.12.2026, 20:32 Uhr, Dahler Weg",
+   "teaser": "Am Abend des ersten Weihnachtstages ereignete sich am Bahnübergang am Dahler Weg ein Unfall zwischen einer Regionalbahn und einem PKW. Glücklicherweise wurde dabei niemand …",
+   "source": "Feuerwehr Mönchengladbach",
+   "published": "2026-12-26T05:55:22Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115879/6416339"
+  },
   {
    "title": "Einbruch in Einfamilienhaus - Polizei sucht Zeugen",
    "prefix": "POL-BO",
@@ -56,87 +137,6 @@
    "source": "Feuerwehr Bochum",
    "published": "2026-12-25T20:04:30Z",
    "link": "https://www.presseportal.de/blaulicht/pm/115868/6416312"
-  },
-  {
-   "title": "Pkw-Brand auf der A46 | Keine Verletzten",
-   "prefix": "FW-NE",
-   "place": "Neuss",
-   "teaser": "Am Mittwochnachmittag, dem 23. Dezember 2026, wurde die Feuerwehr Neuss um 16:32 Uhr zu einem Pkw-Brand auf die A46 alarmiert. Beim Eintreffen der ersten Einsatzkräfte stand ein Pkw auf der Überleitung zur A57 in Fahrtrichtung Köln …",
-   "source": "Feuerwehr Neuss",
-   "published": "2026-12-25T13:33:17Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/122045/6416292"
-  },
-  {
-   "title": "Essen: Unbekannte beschädigen und bestehlen mehrere Gräber - Zeugen gesucht",
-   "prefix": "POL-E",
-   "place": "Essen",
-   "teaser": "45138 E.-Südostviertel: Gestern Nachmittag (24. Dezember) entdeckte eine Zeugin sechs beschädigte Gräber auf einem Friedhof an der Saarbrücker Straße. Zudem wurden von mindestens zwei Gräbern Laternen entwendet. Die Polizei sucht …",
-   "source": "Polizei Essen",
-   "published": "2026-12-25T12:56:35Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11562/6416290"
-  },
-  {
-   "title": "Einbruch in zwei Firmen",
-   "prefix": "POL-SO",
-   "place": "Warstein",
-   "teaser": "Im Industriegebiet Enkerbruch in Warstein brachen in der Zeit von Mittwoch (23.12.2024), 20:00 Uhr, bis Donnerstag (24.12.2026), 11:30 Uhr, bisher unbekannte Täter gewaltsam in zwei benachbarte Firmen ein. In der ersten Firma für …",
-   "source": "Kreispolizeibehörde Soest",
-   "published": "2026-12-25T12:09:05Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65855/6416287"
-  },
-  {
-   "title": "Rheinberg- Unbekannte versuchen erfolglos, in Sparkasse einzubrechen. Polizei bittet um Hinweise.",
-   "prefix": "POL-WES",
-   "place": "Rheinberg",
-   "teaser": "Die Polizei ist seit dem frühen Freitagmorgen, 25. Dezember 2026, wegen eines Einbruchversuchs in eine Sparkassenfiliale in der Rheinberger Innenstadt im Einsatz. Bei der Begehung des Gebäudes stellte die Polizei zusammen mit …",
-   "source": "Kreispolizeibehörde Wesel",
-   "published": "2026-12-25T11:35:25Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65858/6416283"
-  },
-  {
-   "title": "Bargeld und Wertgegenstände aus Wohnung gestohlen",
-   "prefix": "POL-SO",
-   "place": "Lippstadt",
-   "teaser": "Am Mittwoch (23.12.2026) meldete um 15:00 Uhr ein 36-jähriger Mann aus Lippstadt, dass während seiner Abwesenheit in seine Wohnung eingebrochen wurde. Der Mitteiler war mit seiner Familie in der Zeit von 13:00 Uhr an einkaufen …",
-   "source": "Kreispolizeibehörde Soest",
-   "published": "2026-12-25T11:00:22Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65855/6416278"
-  },
-  {
-   "title": "FW Paderborn: Zimmerbrand mit Menschenleben in Gefahr in Paderborn",
-   "prefix": "",
-   "place": "Paderborn",
-   "teaser": "Die Feuerwehr Paderborn wurde am frühen Morgen (kurz vor 06 Uhr) des 1. Weihnachtsfeiertages zu einem Zimmerbrand mit Menschenleben in Gefahr in den Linnebornweg alarmiert. Bereits auf der Anfahrt wurde den ausrückenden …",
-   "source": "Feuerwehr Paderborn",
-   "published": "2026-12-25T10:54:24Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/173646/6416277"
-  },
-  {
-   "title": "Unbekannte durchwühlen Wohnung",
-   "prefix": "POL-SO",
-   "place": "Lippstadt",
-   "teaser": "Am Mittwochnachmittag (23.12.2026) in der Zeit von 15:45 Uhr bis 16:00 Uhr drangen bisher unbekannte Personen in eine Dachgeschosswohnung in einem Mehrfamilienhaus in der Lange Straße in Lippstadt ein. Sie öffneten in Abwesenheit …",
-   "source": "Kreispolizeibehörde Soest",
-   "published": "2026-12-25T10:41:48Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65855/6416276"
-  },
-  {
-   "title": "Einbrecher wird überrascht und flüchtet - Hinweis erbeten",
-   "prefix": "POL-SO",
-   "place": "Möhnesee-Günne",
-   "teaser": "Als ein 46-Jähriger aus Möhnesee am Heiligen Abend, gegen 21:20 Uhr, in seine Wohnung in Möhnesee-Günne zurückkam, hörte es den Hund seines Nachbarn bellen. Als er daraufhin auf seine Terrasse trat, sah er eine dunkel …",
-   "source": "Kreispolizeibehörde Soest",
-   "published": "2026-12-25T10:15:16Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65855/6416272"
-  },
-  {
-   "title": "48-Jähriger bei Autounfall schwer verletzt",
-   "prefix": "POL-GM",
-   "place": "Gummersbach",
-   "teaser": "Ein 48-Jähriger aus Gummersbach fuhr am Donnerstag (24. Dezember) gegen 01:10 Uhr auf der L323. In Höhe der Ortschaft Drieberhausen, im Bereich einer Linkskurve, kam er von der Straße ab und kollidierte mit einer Brücke. Bei …",
-   "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-25T10:15:07Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6416271"
   }
  ]
 }
