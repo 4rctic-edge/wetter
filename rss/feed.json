@@ -1,8 +1,35 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-26T23:50:38Z",
+ "checked": "2026-12-27T02:58:01Z",
  "items": [
+  {
+   "title": "mehrere Fahrzeugführer unter Alkohol- /Drogeneinfluss festgestellt",
+   "prefix": "POL-HAM",
+   "place": "Hamm-Mitte",
+   "teaser": "Gleich mehrere Fahrzeugführer wurden an den Weihnachtsfeiertagen im Zuge von gezielten Kontrollen unter Alkohol- bzw. Betäubungsmitteleinfluss durch Einsatzkräfte der Polizei Hamm festgestellt. Am Freitag, 25. Dezember um 23:15 …",
+   "source": "Polizeipräsidium Hamm",
+   "published": "2026-12-27T00:27:12Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65844/6416456"
+  },
+  {
+   "title": "Überfall auf Restaurant in Übach-Palenberg",
+   "prefix": "POL-HS",
+   "place": "Kreis Heinsberg",
+   "teaser": "Am Abend des 26.12.2026 wurde ein Restaurant am Rathausplatz in Übach-Palenberg überfallen. Gegen 22:45 Uhr betrat nach dem Verlassen der letzten Gäste ein einzelner männlicher Täter das Restaurant und nahm unter Vorhalt …",
+   "source": "Kreispolizeibehörde Heinsberg",
+   "published": "2026-12-27T00:05:08Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65845/6416455"
+  },
+  {
+   "title": "FW Hünxe: Person in verschlossener Wohnung",
+   "prefix": "",
+   "place": "Hünxe",
+   "teaser": "Die Einheit Drevenack wurde am 26. Dezember 2026 um 14:04 Uhr mit dem Einsatzstichwort \"Person in verschlossener Wohnung\" zum Esseltweg alarmiert. Die Einsatzkräfte der Freiwilligen Feuerwehr Hünxe verschafften dem Rettungsdienst …",
+   "source": "Freiwillige Feuerwehr Hünxe",
+   "published": "2026-12-26T23:29:31Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/133631/6416452"
+  },
   {
    "title": "23jähriger ohne Fahrerlaubnis und ohne Versicherungsschutz unterwegs",
    "prefix": "POL-HAM",
@@ -110,33 +137,6 @@
    "source": "Polizei Coesfeld",
    "published": "2026-12-26T11:35:57Z",
    "link": "https://www.presseportal.de/blaulicht/pm/6006/6416413"
-  },
-  {
-   "title": "Kevelaer - Kollision zwischen E-Scooter und Pkw: Polizei ermittelt nach Verkehrsunfallflucht",
-   "prefix": "POL-KLE",
-   "place": "Kevelaer",
-   "teaser": "Am Donnerstag (24. Dezember 2026) kam es gegen 20:45 Uhr im Kreuzungsbereich Rheinstraße / Basilikastraße in Kevelaer zu einer Verkehrsunfallflucht. Ein 15-jähriges Mädchen befuhr mit einem E-Scooter den Radfahrstreifen der …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-26T11:35:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6416412"
-  },
-  {
-   "title": "Kleve - Tabakwaren aus Ladenlokal entwendet: Überwachungskamera zeichnet Täter auf",
-   "prefix": "POL-KLE",
-   "place": "Kleve-Kellen",
-   "teaser": "Am Freitag (25. Dezember 2026) kam es gegen 04:13 Uhr an der Briener Straße in Kleve zu einem Einbruchsdiebstahl. Mehrere Täter beschädigten eine Zugangstür eines Ladenlokals und entwendeten in der Folge diverse Tabakwaren …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-26T11:34:53Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6416410"
-  },
-  {
-   "title": "Emmerich - Fenster aufgehebelt: Täter durchsuchen Einfamilienhaus und entwenden Schmuck",
-   "prefix": "POL-KLE",
-   "place": "Emmerich am Rhein-Emmerich",
-   "teaser": "Im Zeitraum von Donnerstag (24. Dezember 2026), 14:45 Uhr und Freitag (25. Dezember 2026), 11:20 Uhr kam es am Groendahlscher Weg in Emmerich zu einem Einbruchsdiebstahl. Der oder die Täter hebelten ein Fenster …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-26T11:33:57Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6416409"
   }
  ]
 }
