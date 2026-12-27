@@ -1,8 +1,26 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-27T16:38:36Z",
+ "checked": "2026-12-27T20:59:02Z",
  "items": [
+  {
+   "title": "Brennender Adventskranz in einer Wohnung",
+   "prefix": "FW-MG",
+   "place": "Mönchengladbach-Bettrath Hoven, 27.12.2026, 09:35 Uhr , Hackesstraße",
+   "teaser": "Am heutigen Morgen wurde die Feuerwehr zu einem Brand in ein Mehrfamilienhaus alarmiert. Die Bewohnerin hatte der Leitstelle gemeldet, dass in ihrer Wohnung ein …",
+   "source": "Feuerwehr Mönchengladbach",
+   "published": "2026-12-27T19:16:42Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115879/6416725"
+  },
+  {
+   "title": "Hoher Bargeldbetrag in Tankstelle gefunden",
+   "prefix": "POL-HF",
+   "place": "Herford",
+   "teaser": "Am 27.12. meldete sich ein ehrlicher Finder bei der Polizei Herford. Er übergab einen vierstelligen Bargeldbetrag, welcher in einer Tankstelle im Stadtteil Elverdissen im Verkaufsraum liegen gelassen wurde. Es gibt konkrete Hinweise …",
+   "source": "Kreispolizeibehörde Herford",
+   "published": "2026-12-27T19:12:40Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65846/6416724"
+  },
   {
    "title": "Wohnungseinbruch über die Feiertage",
    "prefix": "POL-HF",
@@ -119,24 +137,6 @@
    "source": "Polizei Essen",
    "published": "2026-12-27T11:14:46Z",
    "link": "https://www.presseportal.de/blaulicht/pm/11562/6416645"
-  },
-  {
-   "title": "Essen: Unbekannter stiehlt Designerbrillen aus Fachgeschäft - Fotofahndung",
-   "prefix": "POL-E",
-   "place": "Essen",
-   "teaser": "45276 E.-Steele: Am 27. Oktober stahl ein unbekannter Mann zwei hochwertige Designerbrillen aus einem entsprechenden Fachgeschäft am Kaiser-Otto-Platz. Die Polizei sucht mit einem Foto nach dem Unbekannten. Gegen 16:30 Uhr betrat der …",
-   "source": "Polizei Essen",
-   "published": "2026-12-27T11:13:26Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11562/6416643"
-  },
-  {
-   "title": "Einbruch bei Autohändler: Polizei fasst Duo",
-   "prefix": "POL-ME",
-   "place": "Velbert",
-   "teaser": "In Velbert hat die Polizei am zweiten Weihnachtstag (Samstag, 26. Dezember 2026) zwei Männer gefasst, die sich unbefugt Zugang auf das Gelände eines Autohändlers verschafften und dort versucht haben sollen, Autofelgen zu …",
-   "source": "Polizei Mettmann",
-   "published": "2026-12-27T10:54:31Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6416628"
   }
  ]
 }
