@@ -1,8 +1,17 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-27T20:59:02Z",
+ "checked": "2026-12-28T00:34:18Z",
  "items": [
+  {
+   "title": "Verkehrsunfall BAB42",
+   "prefix": "FW-BOT",
+   "place": "Bottrop",
+   "teaser": "Am heutigen Sonntag wurde die Feuerwehr Bottrop gegen 20:30 Uhr zu einem Verkehrsunfall auf der BAB42 in Fahrtrichtung Dortmund im Bereich der Anschlussstelle Essen-Nord alarmiert. Vor Ort bestätigte sich die Meldung. An dem …",
+   "source": "Feuerwehr Bottrop",
+   "published": "2026-12-27T21:25:27Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115891/6416732"
+  },
   {
    "title": "Brennender Adventskranz in einer Wohnung",
    "prefix": "FW-MG",
@@ -128,15 +137,6 @@
    "source": "Polizei Essen",
    "published": "2026-12-27T11:17:11Z",
    "link": "https://www.presseportal.de/blaulicht/pm/11562/6416646"
-  },
-  {
-   "title": "Essen: Unbekannter raubt Handtasche auf \"Himmelsleiter\" - Zeugen gesucht",
-   "prefix": "POL-E",
-   "place": "Essen",
-   "teaser": "45219 E.-Kettwig: Am Mittwochnachmittag (23. Dezember) raubte ein unbekannter Mann die Handtasche einer 52-jährigen Essenerin an einer Verbindungstreppe zwischen der Straße Am Bilstein und der Ruhrtalstraße. Die Polizei sucht …",
-   "source": "Polizei Essen",
-   "published": "2026-12-27T11:14:46Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11562/6416645"
   }
  ]
 }
