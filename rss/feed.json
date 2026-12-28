@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-28T07:21:41Z",
+ "checked": "2026-12-28T17:58:17Z",
  "items": [
   {
-   "title": "Faustschlag in Winterberger Schnellrestaurant - Polizei sucht Zeugen",
-   "prefix": "POL-HSK",
-   "place": "Winterberg",
-   "teaser": "In der Nacht zum zweiten Weihnachtsfeiertag hat ein bislang unbekannter Mann einem anderen Gast in einem Schnellrestaurant an der Straße Am Hagenblech ins Gesicht geschlagen. Der 20-jährige Verletzte verlor das Bewusstsein. Die …",
-   "source": "Kreispolizeibehörde Hochsauerlandkreis",
-   "published": "2026-12-28T06:25:29Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65847/6416757"
+   "title": "Streit vor Obdachlosenunterkunft: Polizei sucht Zeugen",
+   "prefix": "POL-MK",
+   "place": "Schalksmühle",
+   "teaser": "In der Straße \"In der Lieth\" kam es heute Vormittag gegen 9 Uhr zu einer körperlichen Auseinandersetzung zwischen zwei Männern. Dabei wurde ein 43-Jähriger verletzt und musste zur weiteren medizinischen Behandlung in ein …",
+   "source": "Kreispolizeibehörde Märkischer Kreis",
+   "published": "2026-12-28T15:21:39Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65850/6417451"
   },
   {
-   "title": "Versuchter Einbruch in Fahrradgeschäft - Polizei sucht Zeugen",
-   "prefix": "POL-HSK",
-   "place": "Marsberg",
-   "teaser": "Bislang unbekannte Täter haben nach bisherigen Erkenntnissen versucht, die Tür zum Lagerraum eines Fahrradgeschäfts an der Hauptstraße aufzuhebeln. Als Tatzeit kommt der Zeitraum von Montag, 21.12.2026, gegen 18:00 Uhr bis …",
-   "source": "Kreispolizeibehörde Hochsauerlandkreis",
-   "published": "2026-12-28T06:17:31Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65847/6416753"
+   "title": "Legden - Pkw beschädigt und davongefahren",
+   "prefix": "POL-BOR",
+   "place": "Legden",
+   "teaser": "Unfallort: Legden, Zur Dinkel; Unfallzeit: 19.12.2026, zwischen 07:00 Uhr und 11:30 Uhr; Einen schwarzen Audi A8 beschädigt hat ein bislang Unbekannter am Samstag in Legden. Das Fahrzeug hatte in der Zeit zwischen 07:00 Uhr und 11.30 …",
+   "source": "Kreispolizeibehörde Borken",
+   "published": "2026-12-28T15:09:34Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/24843/6417445"
   },
   {
-   "title": "Versuchter Einbruch in Bremke - Wer hat einen dunklen Kombi gesehen?",
-   "prefix": "POL-HSK",
-   "place": "Eslohe",
-   "teaser": "Bislang unbekannte Täter haben nach bisherigen Erkenntnissen am Montagabend, den 21.12.2026, versucht, in einen metallverarbeitenden Betrieb an der Straße \"Im Wennetal\" in Eslohe-Bremke einzubrechen. Gegen 21:00 Uhr löste der Alarm …",
-   "source": "Kreispolizeibehörde Hochsauerlandkreis",
-   "published": "2026-12-28T06:13:53Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65847/6416752"
+   "title": "261228-1-K Öffentlichkeitsfahndung nach gefährlicher Körperverletzung - Polizei sucht Tatverdächtige",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Mit Fotos fahndet die Polizei Köln nach einer bislang unbekannten Frau. Sie steht im Verdacht, gemeinsam mit fünf bereits identifizierten Tatverdächtigen am Donnerstagabend (4. Juni) gegen 22.30 Uhr im Bereich der Bachemer …",
+   "source": "Polizei Köln",
+   "published": "2026-12-28T15:04:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6417439"
   },
   {
-   "title": "Zehnjähriger bei Fahrradunfall leicht verletzt - Polizei appelliert an Erwachsene",
-   "prefix": "POL-HSK",
-   "place": "Arnsberg",
-   "teaser": "Am zweiten Weihnachtsfeiertag ist ein zehnjähriger Radfahrer an der Kreuzung Herbeckeweg/Erlenbruch mit einem Auto zusammengestoßen. Auf die Frage des Autofahrers, ob er sich verletzt habe, antwortete der Junge mit Nein. Bei der …",
-   "source": "Kreispolizeibehörde Hochsauerlandkreis",
-   "published": "2026-12-28T06:05:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65847/6416751"
-  },
-  {
-   "title": "Angriff vor Schnellrestaurant in Neheim - Polizei sucht Zeugen",
-   "prefix": "POL-HSK",
-   "place": "Arnsberg",
-   "teaser": "In der Nacht zum zweiten Weihnachtstag sind ein Mann und eine Frau vor einem Schnellrestaurant an der Werler Straße im Gesicht verletzt worden. Die Polizei wurde am Samstag, 26. Dezember, um 1:54 Uhr alarmiert und ermittelt wegen …",
-   "source": "Kreispolizeibehörde Hochsauerlandkreis",
-   "published": "2026-12-28T05:55:10Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65847/6416749"
-  },
-  {
-   "title": "Wohnmobil und Pkw in Vollbrand - Feuerwehr verhindert Übergreifen auf Wohnhaus",
-   "prefix": "FW-OB",
-   "place": "Oberhausen",
-   "teaser": "Umfangreicher Brandeinsatz auf der Siepmannstraße - Zwei Wohnhäuser derzeit nicht bewohnbar In den frühen Morgenstunden kam es auf der Siepmannstraße zu einem größeren Brandeinsatz der Feuerwehr Oberhausen. Vor einer …",
-   "source": "Feuerwehr Oberhausen",
-   "published": "2026-12-28T05:36:26Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115881/6416748"
-  },
-  {
-   "title": "BPOL NRW: Bundespolizei vollstreckt Haftbefehle am Sonntag, 27. Dezember 2026",
-   "prefix": "",
-   "place": "Kleve - Weeze - Gronau",
-   "teaser": "Am Sonntagmorgen, 27. Dezember 2026, kontrollierte die Bundespolizei am Flughafen Niederrhein in Weeze eine 27-jährige Niederländerin im Rahmen der grenzpolizeilichen Ausreisekontrolle eines Fluges nach Tanger. Zur …",
-   "source": "Bundespolizeidirektion Sankt Augustin",
-   "published": "2026-12-28T05:34:52Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70116/6416747"
-  },
-  {
-   "title": "FW Paderborn: Wohnungsbrand mit Menschenleben in Gefahr in Paderborn",
-   "prefix": "",
-   "place": "Paderborn",
-   "teaser": "(sw) In der Paderborner Gartenstadt ist es aus bislang ungeklärter Ursache zu einem Brand in einem Reihenendhaus gekommen. Die Bewohner sowie deren Gäste, insgesamt fünf Personen, konnten das Gebäude unverletzt verlassen und …",
-   "source": "Feuerwehr Paderborn",
-   "published": "2026-12-28T04:50:47Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/173646/6416742"
-  },
-  {
-   "title": "Feuerwehr streut erneut Ölspur ab",
+   "title": "Brennende Sägespäne lösen Brandmeldeanlage am Sonntag aus - Person hinter verschlossener Tür am Montag",
    "prefix": "FW-EN",
-   "place": "Sprockhövel",
-   "teaser": "Am Sonntagmorgen zog sich eine lange Ölspur durch das Stadtgebiet von Sprockhövel. Beginnend auf der Haßlinghauser Straße erstreckte sich diese bis zur Stadtgrenze Wuppertal. Die gegen 9 Uhr alarmierte Feuerwehr brachte rund …",
-   "source": "Feuerwehr Sprockhövel",
-   "published": "2026-12-28T04:42:22Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/69788/6416741"
+   "place": "Wetter (Ruhr)",
+   "teaser": "Am Sonntagmittag wurden um 11:59 Uhr die Löscheinheiten Volmarstein und Grundschöttel zu einer ausgelösten Brandmeldeanlage in einer Bildungseinrichtung in die Hartmannstraße alarmiert. Bei Eintreffen der ehrenamtlichen …",
+   "source": "Feuerwehr Wetter (Ruhr)",
+   "published": "2026-12-28T14:57:15Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69783/6417435"
   },
   {
-   "title": "Verkehrsunfall BAB42",
-   "prefix": "FW-BOT",
-   "place": "Bottrop",
-   "teaser": "Am heutigen Sonntag wurde die Feuerwehr Bottrop gegen 20:30 Uhr zu einem Verkehrsunfall auf der BAB42 in Fahrtrichtung Dortmund im Bereich der Anschlussstelle Essen-Nord alarmiert. Vor Ort bestätigte sich die Meldung. An dem …",
-   "source": "Feuerwehr Bottrop",
-   "published": "2026-12-27T21:25:27Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115891/6416732"
+   "title": "Beeck: Polizei fasst mutmaßlichen Drogendealer",
+   "prefix": "POL-DU",
+   "place": "Duisburg",
+   "teaser": "Auf der Karolingerstraße kontrollierten Beamte am Mittwochabend (23. Dezember, 22 Uhr) einen 28-Jährigen, der zugab mit Drogen zu handeln. Der Mann hatte Cannabis und ein Tierabwehrspray bei sich. Beides stellten die Beamten …",
+   "source": "Polizei Duisburg",
+   "published": "2026-12-28T14:42:35Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/50510/6417422"
   },
   {
-   "title": "Brennender Adventskranz in einer Wohnung",
-   "prefix": "FW-MG",
-   "place": "Mönchengladbach-Bettrath Hoven, 27.12.2026, 09:35 Uhr , Hackesstraße",
-   "teaser": "Am heutigen Morgen wurde die Feuerwehr zu einem Brand in ein Mehrfamilienhaus alarmiert. Die Bewohnerin hatte der Leitstelle gemeldet, dass in ihrer Wohnung ein …",
-   "source": "Feuerwehr Mönchengladbach",
-   "published": "2026-12-27T19:16:42Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115879/6416725"
+   "title": "Marxloh: Jacke zum Verkauf angeboten - Duo raubt 18-Jährigen aus",
+   "prefix": "POL-DU",
+   "place": "Duisburg",
+   "teaser": "Ein 18-Jähriger bot über eine Social-Media-Plattform eine Daunenjacke der Marke Nike zum Verkauf an und verabredete sich am Sonntag (27. Dezember, 17 Uhr) mit einem vermeintlichen Kaufinteressenten auf der Henriettenstraße. …",
+   "source": "Polizei Duisburg",
+   "published": "2026-12-28T14:37:16Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/50510/6417419"
   },
   {
-   "title": "Hoher Bargeldbetrag in Tankstelle gefunden",
-   "prefix": "POL-HF",
-   "place": "Herford",
-   "teaser": "Am 27.12. meldete sich ein ehrlicher Finder bei der Polizei Herford. Er übergab einen vierstelligen Bargeldbetrag, welcher in einer Tankstelle im Stadtteil Elverdissen im Verkaufsraum liegen gelassen wurde. Es gibt konkrete Hinweise …",
-   "source": "Kreispolizeibehörde Herford",
-   "published": "2026-12-27T19:12:40Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65846/6416724"
+   "title": "Kreis Viersen: Vorsicht beim Umgang mit Feuer",
+   "prefix": "POL-VIE",
+   "place": "Kreis Viersen",
+   "teaser": "Vier Mülltonnenbrände hat es während der Weihnachtstage im Kreis Viersen gegeben. Am Abend des 23. Dezember hat ein Zeuge gegen 22.10 Uhr einen lauten Knall an der Anne-Frank-Straße in Süchteln wahrgenommen und …",
+   "source": "Kreispolizeibehörde Viersen",
+   "published": "2026-12-28T14:22:19Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65857/6417405"
   },
   {
-   "title": "Wohnungseinbruch über die Feiertage",
-   "prefix": "POL-HF",
-   "place": "Herford",
-   "teaser": "Zwischen 21 Uhr an Heiligabend und dem 26.12. um 15:30 Uhr stiegen unbekannte Täter in ein freistehendes Einfamilienhaus im oberen Bereich der Amselstraße in Herford ein. Es wurde ein Fenster aufgehebelt, die Wohnung durchwühlt …",
-   "source": "Kreispolizeibehörde Herford",
-   "published": "2026-12-27T13:34:14Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65846/6416688"
+   "title": "Unna - Zwei Marokkaner nach räuberischem Diebstahl vorläufig festgenommen",
+   "prefix": "POL-UN",
+   "place": "Unna",
+   "teaser": "Mittwochnachmittag (23.12.2026) wurden gegen 14:30 Uhr ein 27-jähriger Marokkaner und ein 18-jähriger Marokkaner beim Ladendiebstahl in einer Drogerie an der Bahnhofstraße in Unna beobachtet. Der Zeuge, der den Diebstahl mit …",
+   "source": "Kreispolizeibehörde Unna",
+   "published": "2026-12-28T14:19:45Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65856/6417403"
   },
   {
-   "title": "BPOL NRW: Massiver Angriff auf Einsatzkräfte im Hauptbahnhof Gelsenkirchen - Gesuchter Mann verletzt Bundespolizisten",
-   "prefix": "",
-   "place": "Gelsenkirchen",
-   "teaser": "Am 24. Dezember griff ein hochgradig aggressiver Mann im Hauptbahnhof Gelsenkirchen Einsatzkräfte der Bundespolizei an und versuchte, nach der Dienstwaffe eines Beamten zu greifen. Zwei Polizisten wurden verletzt. Gegen den …",
-   "source": "Bundespolizeidirektion Sankt Augustin",
-   "published": "2026-12-27T13:00:15Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70116/6416684"
+   "title": "Dellviertel: Verkaufsbuden auf dem Weihnachtsmarkt aufgebrochen - Zeugensuche",
+   "prefix": "POL-DU",
+   "place": "Duisburg",
+   "teaser": "Unbekannte haben am Sonntag (27. Dezember) in der Zeit zwischen 8 und 21:30 Uhr vier Verkaufsbuden auf dem Duisburger Weihnachtsmarkt auf der Königstraße aufgebrochen - darunter auch eine Hütte mit einer Fotobox, die beschädigt …",
+   "source": "Polizei Duisburg",
+   "published": "2026-12-28T14:19:37Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/50510/6417402"
   },
   {
-   "title": "BPOL NRW: Kosmetik entwendet und Messer mitgeführt - Bundespolizei stellt 14-Jährige im Hauptbahnhof Essen",
-   "prefix": "",
-   "place": "Essen",
-   "teaser": "Am 23. Dezember stellten Einsatzkräfte der Bundespolizei im Hauptbahnhof Essen eine Jugendliche nach einem Ladendiebstahl. Bei der anschließenden Durchsuchung fanden die Beamten ein Messer. Gegen 14:00 Uhr entwendete eine 14-jährige …",
-   "source": "Bundespolizeidirektion Sankt Augustin",
-   "published": "2026-12-27T13:00:12Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70116/6416683"
+   "title": "Viersen: Zwei Einbrüche - Kripo sucht Zeuginnen und Zeugen",
+   "prefix": "POL-VIE",
+   "place": "Viersen",
+   "teaser": "Die Kripo ermittelt derzeit zu zwei Einbrüchen in der Viersener Innenstadt. Am 25. Dezember sind Unbekannte in einen Kiosk auf der Löhstraße eingebrochen. Sie brachen eine Tür auf und stahlen nach ersten Feststellungen Bargeld. …",
+   "source": "Kreispolizeibehörde Viersen",
+   "published": "2026-12-28T14:18:43Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65857/6417401"
+  },
+  {
+   "title": "Grefrath: Unbekannte brechen in Wohn- und Geschäftsräume ein",
+   "prefix": "POL-VIE",
+   "place": "Grefrath",
+   "teaser": "Am 24. Dezember sind Unbekannte in ein Haus auf der Straße 'Am Weidenbusch' in Grefrath eingebrochen. Zwischen 19:00 Uhr und ca. 21:00 Uhr verschafften sie sich gewaltsam Zugang zum Gebäude und durchsuchten mehrere Räume. …",
+   "source": "Kreispolizeibehörde Viersen",
+   "published": "2026-12-28T14:17:41Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65857/6417399"
+  },
+  {
+   "title": "Nettetal-Breyell: Unbekannte stehlen grauen Mercedes",
+   "prefix": "POL-VIE",
+   "place": "Nettetal-Breyell",
+   "teaser": "Am 23. Dezember wurde der Polizei der Diebstahl eines grauen Mercedes S 580 angezeigt. Das Fahrzeug mit KK-Kennzeichen wurde vermutlich am 22. Dezember zwischen 18 und 18.30 Uhr auf dem Lötscher-Weg in Nettetal-Breyell …",
+   "source": "Kreispolizeibehörde Viersen",
+   "published": "2026-12-28T14:16:18Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65857/6417398"
+  },
+  {
+   "title": "Nettetal-Hinsbeck: Unfall am Heiligabend - Zeuginnen und Zeugen gesucht",
+   "prefix": "POL-VIE",
+   "place": "Nettetal-Hinsbeck",
+   "teaser": "Am Nachmittag des Heiligen Abends sind gegen 16.15 Uhr ein Fahrrad und ein Auto, das gerade ausparkte, zusammengestoßen. Ein 69-jähriger Nettetaler war mit seinem Fahrrad auf der Straße Büschen unterwegs gewesen. Kurz …",
+   "source": "Kreispolizeibehörde Viersen",
+   "published": "2026-12-28T14:15:18Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65857/6417396"
+  },
+  {
+   "title": "Willich: Unbekannte blenden mit Laserpointer - Zeuginnen, Zeugen und mögliche Geschädigte gesucht",
+   "prefix": "POL-VIE",
+   "place": "Willich",
+   "teaser": "Am Sonntagabend ist eine 22-jährige Frau aus Münster in ihrem Auto in Willich von einem grünen Laserpointer geblendet worden. Einen Unfall konnte sie zum Glück vermeiden. Die junge Frau war mit ihrem Beifahrer auf der St. …",
+   "source": "Kreispolizeibehörde Viersen",
+   "published": "2026-12-28T14:13:45Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65857/6417393"
+  },
+  {
+   "title": "Senden, Siebenstücken/Einbruch in Einfamilienhaus",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Unbekannte Täter verschafften sich am Samstag (26.12.) zwischen 14:40 Uhr und 19:30 Uhr Zutritt zu einem Einfamilienhaus an der Straße Siebenstücken, indem sie die Terrassentür aufhebelten. Anschließend durchsuchten sie …",
+   "source": "Polizei Coesfeld",
+   "published": "2026-12-28T14:05:58Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6417387"
   }
  ]
 }
