@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-29T08:32:17Z",
+ "checked": "2026-12-29T16:46:16Z",
  "items": [
   {
-   "title": "Goch - Bargeld und Tabakwaren aus Imbiss entwendet: Polizei ermittelt und sucht Zeugen",
-   "prefix": "POL-KLE",
-   "place": "Goch",
-   "teaser": "Im Zeitraum von Sonntag (27. Dezember 2026), 11:00 Uhr und Montag (28. Dezember 2026), 10:15 Uhr drangen unbekannte Täter in einen Imbiss am Westring in Goch ein. Durch die Täter wurde eine Tür aufgehebelt und eine niedrige …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-29T07:53:31Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6417560"
+   "title": "Öffentlichkeitsfahndung: Vermisste 13-Jährige",
+   "prefix": "POL-EU",
+   "place": "Schleiden",
+   "teaser": "Die 13-Jährige ist seit dem 27.12.2026 um 14:30 Uhr von ihrer Wohnanschrift abgängig. Nach hier vorliegenden Erkenntnissen lässt sie ihr Handy ausgeschaltet, da sie beim letzten Mal darüber gefunden werden konnte. Ermittlungen …",
+   "source": "Kreispolizeibehörde Euskirchen",
+   "published": "2026-12-29T16:15:50Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65841/6418018"
   },
   {
-   "title": "Kevelaer - Einbruchsdiebstahl: Unbekannte Täter schlagen Scheibe ein und entwenden Wertgegenstände",
+   "title": "261229-2-K Polizei bereitet sich auf Jahreswechsel vor - zahlreiche Einsatzkräfte in Köln und Leverkusen",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Die Polizei wird in der Silvesternacht mit zahlreichen Beamtinnen und Beamten in Köln und Leverkusen im Einsatz sein, um für einen friedlichen Jahreswechsel zu sorgen. Neben der Unterstützung durch die Bereitschaftspolizei wird auch …",
+   "source": "Polizei Köln",
+   "published": "2026-12-29T15:37:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6418013"
+  },
+  {
+   "title": "Dülmen, Kapellenweg/Einbruch in Werkstatt",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "In eine Werkstatt am Kapellenweg brachen unbekannte Täter im Zeitraum zwischen Dienstag (22.12.), 16:00 Uhr und Dienstag (29.12.), 10:45 Uhr ein. Sie schlugen eine Fensterscheibe ein und durchsuchten die Räumlichkeiten offenbar …",
+   "source": "Polizei Coesfeld",
+   "published": "2026-12-29T15:11:02Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6418003"
+  },
+  {
+   "title": "261229-1-K Hauseinsturz in Leverkusen - Ermittlungen wegen Herbeiführens eines Sprengstoffexplosion mit Todesfolge",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Staatsanwaltschaft Köln und Polizei Köln geben bekannt: Nach dem Hauseinsturz in Leverkusen-Alkenrath am Montag (28. Dezember) ermitteln Staatsanwaltschaft und Polizei nunmehr wegen des Anfangsverdachts des Herbeiführens einer …",
+   "source": "Polizei Köln",
+   "published": "2026-12-29T15:09:17Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6418002"
+  },
+  {
+   "title": "Kollision bei Abbiegevorgang",
+   "prefix": "POL-GM",
+   "place": "Radevormwald",
+   "teaser": "Ein 82-Jähriger aus Radevormwald beabsichtigte am Dienstag (29. Dezember) um kurz nach 15 Uhr in Höhe der Ortschaft Obernhof auf die B483 in Richtung Radevormwald abzubiegen. Dabei kam es zur Kollision mit dem Auto eines …",
+   "source": "Kreispolizeibehörde Oberbergischer Kreis",
+   "published": "2026-12-29T15:03:38Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65843/6417997"
+  },
+  {
+   "title": "Kevelaer - Öffentlichkeitsfahndung nach Betrug: Wer kennt die Tatverdächtigen?",
    "prefix": "POL-KLE",
    "place": "Kevelaer",
-   "teaser": "Im Zeitraum von Donnerstag (24. Dezember 2026), 12:00 Uhr und Montag (28. Dezember 2026), 08:00 Uhr kam es an der Bahnstraße in Kevelaer zu einem Einbruchsdiebstahl. Durch unbekannte Täter wurde die Scheibe eines Gemeindehauses …",
+   "teaser": "Am Dienstag (27. Oktober 2026) suchten zwei unbekannte männliche Tatverdächtige, in der Zeit zwischen 12:00 Uhr und 14:00 Uhr, die Wohnanschrift einer lebensälteren Person am Ortsrand von Kevelaer auf. Die Tatverdächtigen gaben …",
    "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-29T07:53:02Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6417559"
+   "published": "2026-12-29T14:49:51Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65849/6417993"
   },
   {
-   "title": "Emmerich - Tür aufgehebelt: Täter brechen in Einfamilienhaus ein und durchsuchen mehrere Räume",
-   "prefix": "POL-KLE",
-   "place": "Emmerich am Rhein-Emmerich",
-   "teaser": "Am Montag (28. Dezember 2026) kam es in der Zeit von 17:00 Uhr und 18:00 Uhr, am Rastenburger Weg in Emmerich, zu einem Einbruch. Unbekannte Täter hebelten die Tür eines Einfamilienhauses auf und durchsuchten …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-29T07:52:31Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6417558"
+   "title": "Kleinbrand in Imbiss in Oberhausen-Alsfeld",
+   "prefix": "FW-OB",
+   "place": "Oberhausen",
+   "teaser": "Am heutigen Mittag, Dienstag 29.12.2026 kam es in einem Imbiss an der Weierstraße in Oberhausen-Alsfeld zu einem Kleinbrand. Um 12:13 Uhr wurde die Feuerwehr über den Notruf alarmiert. Beim Eintreffen der Einsatzkräfte hatten …",
+   "source": "Feuerwehr Oberhausen",
+   "published": "2026-12-29T14:34:37Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115881/6417985"
   },
   {
-   "title": "Schüsse in die Luft bei Feierlichkeit - Polizei stellt Waffen sicher",
-   "prefix": "POL-SO",
-   "place": "Bad Sassendorf",
-   "teaser": "Am Montagabend (28. Dezember 2026) rückten Einsatzkräfte der Polizei gegen 21:50 Uhr zu einer Feierlichkeit in den Steinkuhler Weg in Bad Sassendorf aus. Ein Zeuge hatte zuvor über soziale Medien ein Video erhalten, auf dem …",
-   "source": "Kreispolizeibehörde Soest",
-   "published": "2026-12-29T07:50:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65855/6417557"
+   "title": "Gemeinsam friedlich und sicher ins neue Jahr - Polizei kündigt verschärfte Kontrollen und erhöhte Präsenz an Silvester an",
+   "prefix": "POL-ME",
+   "place": "Kreis Mettmann",
+   "teaser": "Mit Blick auf die bevorstehende Silvesternacht ist die Polizei im Kreis Mettmann auch in diesem Jahr gut aufgestellt. Wie bereits in den Vorjahren setzt sie hierbei erneut auf eine erhöhte Präsenz in allen Städten des …",
+   "source": "Polizei Mettmann",
+   "published": "2026-12-29T14:33:16Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/43777/6417983"
   },
   {
-   "title": "Fahndungsrücknahme - 62-Jähriger wohlbehalten angetroffen",
-   "prefix": "POL-GT",
-   "place": "Gütersloh",
-   "teaser": "Gütersloh (MK) - Der seit Montag (28.12.) vermisst gemeldete 62-Jährige konnte in Bielefeld wohlbehalten angetroffen werden. Die Fahndungsmaßnahmen sowie auch die Öffentlichkeitsfahndung wurden eingestellt. Rückfragen bitte …",
-   "source": "Polizei Gütersloh",
-   "published": "2026-12-29T07:42:30Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/23127/6417553"
+   "title": "Schwere Handverletzung: Feuerwerkskörper verletzt Jugendlichen",
+   "prefix": "POL-AC",
+   "place": "Aachen",
+   "teaser": "Der unsachgemäße Umgang mit Feuerwerkskörpern hat am Montagnachmittag (28.12.26) im Stadtteil Richterich zu einer erheblichen Verletzung geführt. Ein 14-jähriger Jugendlicher hatte gegen 16:30 Uhr auf einem Spielplatz an der …",
+   "source": "Polizei Aachen",
+   "published": "2026-12-29T14:00:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11559/6417961"
   },
   {
-   "title": "Einbruch in Waldbröl",
-   "prefix": "POL-GM",
-   "place": "Waldbröl",
-   "teaser": "Zwischen Sonntagmorgen (27. Dezember, 8 Uhr) und Montagmorgen (28. Dezember, 8 Uhr) sind Unbekannte in ein Wohnhaus in der Waldbröler Ortschaft Ziegenhardt eingebrochen. Die Unbekannten hebelten die Balkontür auf und gelangten so …",
-   "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-29T07:35:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6417548"
+   "title": "Stadtgebiet: Polizei Duisburg bereitet sich auf die Silvesternacht vor - verstärkte Kräfte im Einsatz, Videobeobachtung in Hochfeld",
+   "prefix": "POL-DU",
+   "place": "Duisburg",
+   "teaser": "Der Jahreswechsel steht bevor und damit für viele Menschen eine Nacht, die sie gemeinsam mit Familie und Freunden feiern möchten. Für die Polizei Duisburg bedeutet Silvester zugleich eine besondere Einsatzlage. Um für Sicherheit …",
+   "source": "Polizei Duisburg",
+   "published": "2026-12-29T13:49:19Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/50510/6417957"
   },
   {
-   "title": "Passantin bemerkt Einbrecher",
-   "prefix": "POL-GM",
-   "place": "Engelskirchen",
-   "teaser": "Am 28. Dezember (Montag) hat ein Mann versucht, in einen Baucontainer in der Rauscheider Straße in Ründeroth einzubrechen. Gegen 19:15 Uhr beobachtete eine Passantin, wie sich eine Person an einem Baucontainer zu schaffen …",
-   "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-29T07:35:06Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6417547"
+   "title": "Polizei bittet um Hinweise nach PKW-Brand - #polsiwi",
+   "prefix": "POL-SI",
+   "place": "Siegen",
+   "teaser": "Bereits in der Nacht von Dienstag auf Mittwoch (23.12.2026) ist ein BMW in Brand geraten. Die Polizei sucht nun Zeugen, die Hinweise geben können. Gegen 02:40 Uhr erhielt die Polizei in Siegen Kenntnis von einem brennenden schwarzen …",
+   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
+   "published": "2026-12-29T13:47:48Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65854/6417956"
   },
   {
-   "title": "Koffer vor Wohnhaus gestohlen",
-   "prefix": "POL-GM",
-   "place": "Nümbrecht",
-   "teaser": "Zwischen 21 Uhr und 23 Uhr am zweiten Weihnachtsfeiertag (26. Dezember) haben Unbekannte im Goldnesselweg in Nümbrecht einen Reisekoffer gestohlen. Eine Anwohnerin hatte ihren Koffer zuvor vor ihrem Wohnhaus abgestellt und dort …",
-   "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-29T07:35:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6417546"
+   "title": "Nach Explosion in Jülich - Maßnahmen dauern an (Update vom 29.12.2026)",
+   "prefix": "POL-DN",
+   "place": "Jülich",
+   "teaser": "Auch fünf Tage nach der verheerenden Explosion in einem Wohnhaus im Ginsterweg (wir berichteten: https://www.presseportal.de/blaulicht/pm/8/6416658) sind die polizeilichen Maßnahmen vor Ort nicht abgeschlossen. Es werden weiterhin …",
+   "source": "Polizei Düren",
+   "published": "2026-12-29T13:45:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/8/6417953"
   },
   {
-   "title": "Auseinandersetzung am Busbahnhof",
-   "prefix": "POL-GM",
-   "place": "Waldbröl",
-   "teaser": "Am Montagabend (28. Dezember) ist ein 37-jähriger Waldbröler am Busbahnhof in der Brölbahnstraße von einem Mann leicht verletzt worden. Der Waldbröler hielt sich gegen 20:50 Uhr am Busbahnhof auf, als ein Bus eintraf und …",
-   "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-29T07:35:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6417545"
+   "title": "Brand in Mehrfamilienhaus in Bad Berleburg - #polsiwi",
+   "prefix": "POL-SI",
+   "place": "Bad Berleburg",
+   "teaser": "Am heutigen Dienstag (29.12.2026) ist es gegen 10:40 Uhr in der Ederstraße zu einem Wohnungsbrand in einem Mehrfamilienhaus gekommen. Einsatzkräfte waren schnell vor Ort. Die Feuerwehr löschte den Brand. Polizeibeamte …",
+   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
+   "published": "2026-12-29T13:44:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65854/6417952"
   },
   {
-   "title": "Versuchter Pkw-Diebstahl: Bewohner schlagen Täter über Kamera-Lautsprecher in die Flucht",
-   "prefix": "POL-SO",
-   "place": "Lippstadt",
-   "teaser": "Am frühen Dienstagmorgen (29. Dezember 2026) versuchten zwei bislang unbekannte Täter im Ortsteil Cappel, einen geparkten Pkw zu entwenden. Dank einer aufmerksamen Überwachungskamera und der schnellen Reaktion der Bewohner blieb …",
-   "source": "Kreispolizeibehörde Soest",
-   "published": "2026-12-29T07:30:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65855/6417543"
-  },
-  {
-   "title": "Unbekannter beschädigt Opel Astra in der Karl-Marx-Straße und flüchtet",
-   "prefix": "POL-HAM",
-   "place": "Hamm-Herringen",
-   "teaser": "Ein bislang unbekannter Unfallverursacher beschädigte zwischen Sonntag 27. Dezember, 16.30 Uhr, und Montag, 28. Dezember, 16.30 Uhr, einen geparkten Opel Astra in der Karl-Marx-Straße. Das an der Straße geparkte, weiße …",
-   "source": "Polizeipräsidium Hamm",
-   "published": "2026-12-29T07:26:24Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65844/6417542"
-  },
-  {
-   "title": "Drei Verletze nach Verkehrsunfall",
-   "prefix": "POL-HAM",
-   "place": "Hamm-Heessen",
-   "teaser": "Mit leichten Verletzungen kamen drei Personen am Montag, 28. Dezember, nach ei-nem Verkehrsunfall im Kreuzungsbereich Dasbecker Weg/ Im Landwehrwinkel in Hammer Krankenhäuser. Gegen 12.55 Uhr befuhr ein 39-jähriger Mann aus …",
-   "source": "Polizeipräsidium Hamm",
-   "published": "2026-12-29T07:17:33Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65844/6417538"
-  },
-  {
-   "title": "Wesel - Zwei Tatverdächtige nach Diebstahl aus Pkw festgenommen",
+   "title": "Moers - Unbekannte brechen in Kirche ein / Polizei sucht Zeugen",
    "prefix": "POL-WES",
-   "place": "Wesel",
-   "teaser": "Heute Nacht gegen 01:40 Uhr beobachtete ein Zeuge zwei Männer, die sich an einem Transporter an der Scharnhorststraße in Wesel zu schaffen machten. Die hinzugerufene Polizei konnte die beiden Männer auf frischer Tat antreffen. Bei …",
+   "place": "Moers",
+   "teaser": "Unbekannte Täter sind zwischen Montag (12:30 Uhr) und Dienstag (10:30 Uhr) in eine Kirche an der Donaustraße eingebrochen. Sie hebelten eine Seitentür auf und erlangten so Zutritt zum Gebäude. Dort durchsuchten sie Schränke und …",
    "source": "Kreispolizeibehörde Wesel",
-   "published": "2026-12-29T07:01:57Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65858/6417528"
+   "published": "2026-12-29T13:36:13Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65858/6417949"
   },
   {
-   "title": "Betrug über gehackten Messenger-Account: Mutter überweist dreistelligen Betrag",
-   "prefix": "POL-SO",
-   "place": "Warstein",
-   "teaser": "Am Montag, dem 28. Dezember 2026, wurde eine Mutter aus Warstein Opfer eines Betrugs über den Messenger-Dienst WhatsApp. Bislang unbekannte Täter hatten offenbar Zugriff auf das Smartphone beziehungsweise den WhatsApp-Account …",
-   "source": "Kreispolizeibehörde Soest",
-   "published": "2026-12-29T06:57:10Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65855/6417524"
-  },
-  {
-   "title": "-W- Unbekannte Substanz in Fitnessstudio versprüht - Zwei Personen leicht verletzt",
-   "prefix": "POL-W",
-   "place": "Wuppertal",
-   "teaser": "Am Montag, 28. Dezember 2026, kam es gegen 18:00 Uhr in einem Fitnessstudio am Neumarkt in Elberfeld zu einem Einsatz von Polizei und Feuerwehr. Nach bisherigen Erkenntnissen berichteten mehrere Kunden und Mitarbeiter des …",
-   "source": "Polizei Wuppertal",
-   "published": "2026-12-29T06:52:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11811/6417523"
+   "title": "Rezeptbetrüger fällt auf und flüchtet",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "FR / Bielefeld / Hillegossen - Am Mittwoch, 23.12.2026, versuchte ein unbekannter Mann mit einem gefälschten Rezept an hochpreisige Krebsmedikamente zu gelangen. Die Polizei sucht Zeugen. Gegen 15:00 Uhr betrat der vermeintliche …",
+   "source": "Polizei Bielefeld",
+   "published": "2026-12-29T13:29:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6417939"
   }
  ]
 }
