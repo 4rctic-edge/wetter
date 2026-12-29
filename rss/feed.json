@@ -1,8 +1,71 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-29T16:46:16Z",
+ "checked": "2026-12-29T22:29:35Z",
  "items": [
+  {
+   "title": "Öffentlichkeitsfahndung nach 23-jähriger Bielefelderin",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "LR / Bielefeld / Mitte - Die Polizei Bielefeld bittet die Öffentlichkeit um Mithilfe bei der Suche nach einer vermissten 23-jährigen Bielefelderin. Die bisherige Suche nach ihr verlief ergebnislos. Seit heute Nachmittag, …",
+   "source": "Polizei Bielefeld",
+   "published": "2026-12-29T20:52:26Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6418039"
+  },
+  {
+   "title": "Pkw und Hausfassade in Brand gesetzt",
+   "prefix": "POL-HS",
+   "place": "Gangelt",
+   "teaser": "Am Dienstag, 29. Dezember, wurde durch Zeugen der Brand eines Pkw sowie einer Haustür an der Straße Am Bongert festgestellt. Vor dem Eintreffen der hinzu gerufenen Feuerwehr waren die Flammen bereits erloschen. Durch die Zeugen …",
+   "source": "Kreispolizeibehörde Heinsberg",
+   "published": "2026-12-29T20:39:37Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65845/6418037"
+  },
+  {
+   "title": "Feuer in leerstehender Problemimmobilie",
+   "prefix": "FW-GLA",
+   "place": "Gladbeck",
+   "teaser": "Am 29. Dezember 2026 wurde die Feuerwehr Gladbeck um 19:06 Uhr zu einem gemeldeten Wohnungsbrand in den Gladbecker Süden alarmiert. Mehrere Anrufer hatten der Kreisleitstelle ein Feuer sowie eine deutliche Rauchentwicklung aus …",
+   "source": "Feuerwehr Gladbeck",
+   "published": "2026-12-29T20:15:55Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/117806/6418034"
+  },
+  {
+   "title": "FW Gangelt: Brand eines Pkw und Eingangsbereich eines Wohnhauses",
+   "prefix": "",
+   "place": "Gangelt",
+   "teaser": "Die Feuerwehr Gangelt wurde heute Nachmittag um 16:58 Uhr zu einem Brandeinsatz in Gangelt alarmiert. Nach ersten Meldungen sollte an einem Einfamilienhaus am Bongert ein Pkw gebrannt haben und die Flammen auf ein Wohnhaus …",
+   "source": "Freiwillige Feuerwehr Gangelt",
+   "published": "2026-12-29T20:02:51Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/130424/6418033"
+  },
+  {
+   "title": "Wohnungsbrand in Essen-Freisenbruch - sieben Menschen verletzt, darunter ein Feuerwehrmann",
+   "prefix": "FW-E",
+   "place": "Essen 29.12.2026",
+   "teaser": "Gegen 17:40 Uhr wurde die Feuerwehr Essen zu einem Brand am Philosophenweg in Essen-Freisenbruch alarmiert. Beim Eintreffen der ersten Einsatzkräfte brannte es in einer Erdgeschosswohnung sowie auf dem dazugehörigen …",
+   "source": "Feuerwehr Essen",
+   "published": "2026-12-29T19:57:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/56893/6418032"
+  },
+  {
+   "title": "FW Sonsbeck: Verkehrsunfall in Hamb",
+   "prefix": "",
+   "place": "Sonsbeck",
+   "teaser": "Dienstag, 29.12.2026, 14:23 Uhr, Einsatz 099/2026 - Auf einer Kreuzung in Hamb waren zwei Fahrzeuge kollidiert, es liefen Betriebsmittel aus. Ein Person wurde bei dem Unfall verletzt. Am Dienstag wurden die Einheiten Hamb und …",
+   "source": "Freiwillige Feuerwehr der Gemeinde Sonsbeck",
+   "published": "2026-12-29T18:51:31Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/140447/6418029"
+  },
+  {
+   "title": "Brand auf Balkon in Wuppertal-Vohwinkel",
+   "prefix": "FW-W",
+   "place": "Wuppertal",
+   "teaser": "Die Feuerwehr Wuppertal wurde am Dienstag um 15:19 Uhr zu einer Rauchentwicklung im Stadtteil Vohwinkel in der Straße Am Stationsgarten alarmiert. Am betroffenen Gebäude sollte es auf einen Balkon brennen. Bei Eintreffen der …",
+   "source": "Feuerwehr Wuppertal",
+   "published": "2026-12-29T17:21:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6418027"
+  },
   {
    "title": "Öffentlichkeitsfahndung: Vermisste 13-Jährige",
    "prefix": "POL-EU",
@@ -74,69 +137,6 @@
    "source": "Polizei Mettmann",
    "published": "2026-12-29T14:33:16Z",
    "link": "https://www.presseportal.de/blaulicht/pm/43777/6417983"
-  },
-  {
-   "title": "Schwere Handverletzung: Feuerwerkskörper verletzt Jugendlichen",
-   "prefix": "POL-AC",
-   "place": "Aachen",
-   "teaser": "Der unsachgemäße Umgang mit Feuerwerkskörpern hat am Montagnachmittag (28.12.26) im Stadtteil Richterich zu einer erheblichen Verletzung geführt. Ein 14-jähriger Jugendlicher hatte gegen 16:30 Uhr auf einem Spielplatz an der …",
-   "source": "Polizei Aachen",
-   "published": "2026-12-29T14:00:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11559/6417961"
-  },
-  {
-   "title": "Stadtgebiet: Polizei Duisburg bereitet sich auf die Silvesternacht vor - verstärkte Kräfte im Einsatz, Videobeobachtung in Hochfeld",
-   "prefix": "POL-DU",
-   "place": "Duisburg",
-   "teaser": "Der Jahreswechsel steht bevor und damit für viele Menschen eine Nacht, die sie gemeinsam mit Familie und Freunden feiern möchten. Für die Polizei Duisburg bedeutet Silvester zugleich eine besondere Einsatzlage. Um für Sicherheit …",
-   "source": "Polizei Duisburg",
-   "published": "2026-12-29T13:49:19Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/50510/6417957"
-  },
-  {
-   "title": "Polizei bittet um Hinweise nach PKW-Brand - #polsiwi",
-   "prefix": "POL-SI",
-   "place": "Siegen",
-   "teaser": "Bereits in der Nacht von Dienstag auf Mittwoch (23.12.2026) ist ein BMW in Brand geraten. Die Polizei sucht nun Zeugen, die Hinweise geben können. Gegen 02:40 Uhr erhielt die Polizei in Siegen Kenntnis von einem brennenden schwarzen …",
-   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
-   "published": "2026-12-29T13:47:48Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65854/6417956"
-  },
-  {
-   "title": "Nach Explosion in Jülich - Maßnahmen dauern an (Update vom 29.12.2026)",
-   "prefix": "POL-DN",
-   "place": "Jülich",
-   "teaser": "Auch fünf Tage nach der verheerenden Explosion in einem Wohnhaus im Ginsterweg (wir berichteten: https://www.presseportal.de/blaulicht/pm/8/6416658) sind die polizeilichen Maßnahmen vor Ort nicht abgeschlossen. Es werden weiterhin …",
-   "source": "Polizei Düren",
-   "published": "2026-12-29T13:45:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/8/6417953"
-  },
-  {
-   "title": "Brand in Mehrfamilienhaus in Bad Berleburg - #polsiwi",
-   "prefix": "POL-SI",
-   "place": "Bad Berleburg",
-   "teaser": "Am heutigen Dienstag (29.12.2026) ist es gegen 10:40 Uhr in der Ederstraße zu einem Wohnungsbrand in einem Mehrfamilienhaus gekommen. Einsatzkräfte waren schnell vor Ort. Die Feuerwehr löschte den Brand. Polizeibeamte …",
-   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
-   "published": "2026-12-29T13:44:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65854/6417952"
-  },
-  {
-   "title": "Moers - Unbekannte brechen in Kirche ein / Polizei sucht Zeugen",
-   "prefix": "POL-WES",
-   "place": "Moers",
-   "teaser": "Unbekannte Täter sind zwischen Montag (12:30 Uhr) und Dienstag (10:30 Uhr) in eine Kirche an der Donaustraße eingebrochen. Sie hebelten eine Seitentür auf und erlangten so Zutritt zum Gebäude. Dort durchsuchten sie Schränke und …",
-   "source": "Kreispolizeibehörde Wesel",
-   "published": "2026-12-29T13:36:13Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65858/6417949"
-  },
-  {
-   "title": "Rezeptbetrüger fällt auf und flüchtet",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "FR / Bielefeld / Hillegossen - Am Mittwoch, 23.12.2026, versuchte ein unbekannter Mann mit einem gefälschten Rezept an hochpreisige Krebsmedikamente zu gelangen. Die Polizei sucht Zeugen. Gegen 15:00 Uhr betrat der vermeintliche …",
-   "source": "Polizei Bielefeld",
-   "published": "2026-12-29T13:29:29Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6417939"
   }
  ]
 }
