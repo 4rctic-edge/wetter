@@ -1,8 +1,44 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-28T17:58:17Z",
+ "checked": "2026-12-29T01:26:05Z",
  "items": [
+  {
+   "title": "Sprengung eines Zigarettenautomaten im Stadtteil Giesenkirchen",
+   "prefix": "POL-MG",
+   "place": "Mönchengladbach",
+   "teaser": "Bislang unbekannte Täter haben in Mönchengladbach - Stadtteil Giesenkirchen einen Zigarettenautomaten gesprengt und dabei erheblichen Sachschaden verursacht. Nach bisherigen Erkenntnissen beobachteten Zeugen zwei Personen, …",
+   "source": "Polizei Mönchengladbach",
+   "published": "2026-12-28T23:39:22Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30127/6417476"
+  },
+  {
+   "title": "261228-2-K Hauseinsturz in Leverkusen - Polizei leitet Todesermittlungsverfahren ein",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Staatsanwaltschaft Köln und Polizei Köln geben bekannt: Nach dem Einsturz eines Mehrfamilienhauses mit mindestens zwei Toten am Montag (28. Dezember) in Leverkusen hat die Polizei Köln ein Todesermittlungsverfahren eingeleitet. Die …",
+   "source": "Polizei Köln",
+   "published": "2026-12-28T21:34:26Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6417474"
+  },
+  {
+   "title": "ECMO-Team des Klinikums Hochsauerland verfolgt Ziel nach eigenem ECMO-Mobil",
+   "prefix": "FW-AR",
+   "place": "Arnsberg",
+   "teaser": "Bei einer Informationsveranstaltung hat das Klinikum Hochsauerland das Projekt für ein eigenes ECMO-Mobil genauer vorgestellt und Einblicke in die praktische Anwendung der Technik gegeben. PD Dr. med. Kevin Pilarczyk, Chefarzt der …",
+   "source": "Feuerwehr der Stadt Arnsberg",
+   "published": "2026-12-28T21:01:35Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116297/6417473"
+  },
+  {
+   "title": "Verkehrsunfall mit zwei Verletzten",
+   "prefix": "FW-BN",
+   "place": "Bonn",
+   "teaser": "Bonn Buschdorf, Kölnstraße; 28.12.2026 16:12 Uhr Am Nachmittag stießen zwei PKW an der Kreuzung von Kölnstraße und Engländerweg in Bonn-Buschdorf zusammen. Zwei unfallbeteiligte Personen aus einem Fahrzeug konnten dieses …",
+   "source": "Feuerwehr und Rettungsdienst Bonn",
+   "published": "2026-12-28T18:08:35Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115888/6417464"
+  },
   {
    "title": "Streit vor Obdachlosenunterkunft: Polizei sucht Zeugen",
    "prefix": "POL-MK",
@@ -101,42 +137,6 @@
    "source": "Kreispolizeibehörde Viersen",
    "published": "2026-12-28T14:17:41Z",
    "link": "https://www.presseportal.de/blaulicht/pm/65857/6417399"
-  },
-  {
-   "title": "Nettetal-Breyell: Unbekannte stehlen grauen Mercedes",
-   "prefix": "POL-VIE",
-   "place": "Nettetal-Breyell",
-   "teaser": "Am 23. Dezember wurde der Polizei der Diebstahl eines grauen Mercedes S 580 angezeigt. Das Fahrzeug mit KK-Kennzeichen wurde vermutlich am 22. Dezember zwischen 18 und 18.30 Uhr auf dem Lötscher-Weg in Nettetal-Breyell …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-28T14:16:18Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6417398"
-  },
-  {
-   "title": "Nettetal-Hinsbeck: Unfall am Heiligabend - Zeuginnen und Zeugen gesucht",
-   "prefix": "POL-VIE",
-   "place": "Nettetal-Hinsbeck",
-   "teaser": "Am Nachmittag des Heiligen Abends sind gegen 16.15 Uhr ein Fahrrad und ein Auto, das gerade ausparkte, zusammengestoßen. Ein 69-jähriger Nettetaler war mit seinem Fahrrad auf der Straße Büschen unterwegs gewesen. Kurz …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-28T14:15:18Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6417396"
-  },
-  {
-   "title": "Willich: Unbekannte blenden mit Laserpointer - Zeuginnen, Zeugen und mögliche Geschädigte gesucht",
-   "prefix": "POL-VIE",
-   "place": "Willich",
-   "teaser": "Am Sonntagabend ist eine 22-jährige Frau aus Münster in ihrem Auto in Willich von einem grünen Laserpointer geblendet worden. Einen Unfall konnte sie zum Glück vermeiden. Die junge Frau war mit ihrem Beifahrer auf der St. …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-28T14:13:45Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6417393"
-  },
-  {
-   "title": "Senden, Siebenstücken/Einbruch in Einfamilienhaus",
-   "prefix": "POL-COE",
-   "place": "Coesfeld",
-   "teaser": "Unbekannte Täter verschafften sich am Samstag (26.12.) zwischen 14:40 Uhr und 19:30 Uhr Zutritt zu einem Einfamilienhaus an der Straße Siebenstücken, indem sie die Terrassentür aufhebelten. Anschließend durchsuchten sie …",
-   "source": "Polizei Coesfeld",
-   "published": "2026-12-28T14:05:58Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/6006/6417387"
   }
  ]
 }
