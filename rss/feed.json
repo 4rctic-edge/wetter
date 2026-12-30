@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-30T02:53:32Z",
+ "checked": "2026-12-30T10:00:04Z",
  "items": [
   {
-   "title": "Silvester 2026/27: Feuerwehr Bergisch Gladbach verstärkt Einsatzbereitschaft und appelliert an die Feiernden",
-   "prefix": "FW-GL",
-   "place": "Bergisch Gladbach",
-   "teaser": "Während sich die Menschen auf die Feierlichkeiten zum Jahreswechsel vorbereiten, stellt sich die Feuerwehr Bergisch Gladbach auf ein erhöhtes Einsatzaufkommen ein. Brände durch Feuerwerkskörper, Verletzungen und …",
-   "source": "Feuerwehr Bergisch Gladbach",
-   "published": "2026-12-29T23:17:30Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116240/6418046"
-  },
-  {
-   "title": "Öffentlichkeitsfahndung nach 23-jähriger Bielefelderin",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "LR / Bielefeld / Mitte - Die Polizei Bielefeld bittet die Öffentlichkeit um Mithilfe bei der Suche nach einer vermissten 23-jährigen Bielefelderin. Die bisherige Suche nach ihr verlief ergebnislos. Seit heute Nachmittag, …",
-   "source": "Polizei Bielefeld",
-   "published": "2026-12-29T20:52:26Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6418039"
-  },
-  {
-   "title": "Pkw und Hausfassade in Brand gesetzt",
-   "prefix": "POL-HS",
-   "place": "Gangelt",
-   "teaser": "Am Dienstag, 29. Dezember, wurde durch Zeugen der Brand eines Pkw sowie einer Haustür an der Straße Am Bongert festgestellt. Vor dem Eintreffen der hinzu gerufenen Feuerwehr waren die Flammen bereits erloschen. Durch die Zeugen …",
-   "source": "Kreispolizeibehörde Heinsberg",
-   "published": "2026-12-29T20:39:37Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65845/6418037"
-  },
-  {
-   "title": "Feuer in leerstehender Problemimmobilie",
-   "prefix": "FW-GLA",
-   "place": "Gladbeck",
-   "teaser": "Am 29. Dezember 2026 wurde die Feuerwehr Gladbeck um 19:06 Uhr zu einem gemeldeten Wohnungsbrand in den Gladbecker Süden alarmiert. Mehrere Anrufer hatten der Kreisleitstelle ein Feuer sowie eine deutliche Rauchentwicklung aus …",
-   "source": "Feuerwehr Gladbeck",
-   "published": "2026-12-29T20:15:55Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/117806/6418034"
-  },
-  {
-   "title": "FW Gangelt: Brand eines Pkw und Eingangsbereich eines Wohnhauses",
+   "title": "BPOL NRW: Sicher ins neue Jahr - Polizei informiert über Feuerwerksverbote in Köln",
    "prefix": "",
-   "place": "Gangelt",
-   "teaser": "Die Feuerwehr Gangelt wurde heute Nachmittag um 16:58 Uhr zu einem Brandeinsatz in Gangelt alarmiert. Nach ersten Meldungen sollte an einem Einfamilienhaus am Bongert ein Pkw gebrannt haben und die Flammen auf ein Wohnhaus …",
-   "source": "Freiwillige Feuerwehr Gangelt",
-   "published": "2026-12-29T20:02:51Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/130424/6418033"
-  },
-  {
-   "title": "Wohnungsbrand in Essen-Freisenbruch - sieben Menschen verletzt, darunter ein Feuerwehrmann",
-   "prefix": "FW-E",
-   "place": "Essen 29.12.2026",
-   "teaser": "Gegen 17:40 Uhr wurde die Feuerwehr Essen zu einem Brand am Philosophenweg in Essen-Freisenbruch alarmiert. Beim Eintreffen der ersten Einsatzkräfte brannte es in einer Erdgeschosswohnung sowie auf dem dazugehörigen …",
-   "source": "Feuerwehr Essen",
-   "published": "2026-12-29T19:57:29Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/56893/6418032"
-  },
-  {
-   "title": "FW Sonsbeck: Verkehrsunfall in Hamb",
-   "prefix": "",
-   "place": "Sonsbeck",
-   "teaser": "Dienstag, 29.12.2026, 14:23 Uhr, Einsatz 099/2026 - Auf einer Kreuzung in Hamb waren zwei Fahrzeuge kollidiert, es liefen Betriebsmittel aus. Ein Person wurde bei dem Unfall verletzt. Am Dienstag wurden die Einheiten Hamb und …",
-   "source": "Freiwillige Feuerwehr der Gemeinde Sonsbeck",
-   "published": "2026-12-29T18:51:31Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/140447/6418029"
-  },
-  {
-   "title": "Brand auf Balkon in Wuppertal-Vohwinkel",
-   "prefix": "FW-W",
-   "place": "Wuppertal",
-   "teaser": "Die Feuerwehr Wuppertal wurde am Dienstag um 15:19 Uhr zu einer Rauchentwicklung im Stadtteil Vohwinkel in der Straße Am Stationsgarten alarmiert. Am betroffenen Gebäude sollte es auf einen Balkon brennen. Bei Eintreffen der …",
-   "source": "Feuerwehr Wuppertal",
-   "published": "2026-12-29T17:21:25Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115885/6418027"
-  },
-  {
-   "title": "Öffentlichkeitsfahndung: Vermisste 13-Jährige",
-   "prefix": "POL-EU",
-   "place": "Schleiden",
-   "teaser": "Die 13-Jährige ist seit dem 27.12.2026 um 14:30 Uhr von ihrer Wohnanschrift abgängig. Nach hier vorliegenden Erkenntnissen lässt sie ihr Handy ausgeschaltet, da sie beim letzten Mal darüber gefunden werden konnte. Ermittlungen …",
-   "source": "Kreispolizeibehörde Euskirchen",
-   "published": "2026-12-29T16:15:50Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65841/6418018"
-  },
-  {
-   "title": "261229-2-K Polizei bereitet sich auf Jahreswechsel vor - zahlreiche Einsatzkräfte in Köln und Leverkusen",
-   "prefix": "POL-K",
    "place": "Köln",
-   "teaser": "Die Polizei wird in der Silvesternacht mit zahlreichen Beamtinnen und Beamten in Köln und Leverkusen im Einsatz sein, um für einen friedlichen Jahreswechsel zu sorgen. Neben der Unterstützung durch die Bereitschaftspolizei wird auch …",
-   "source": "Polizei Köln",
-   "published": "2026-12-29T15:37:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6418013"
+   "teaser": "Der Jahreswechsel steht bevor und viele Menschen werden die Silvesternacht nutzen, um gemeinsam zu feiern und das neue Jahr zu begrüßen. Damit der Jahreswechsel für alle möglichst sicher und friedlich verläuft, weist die Polizei …",
+   "source": "Bundespolizeidirektion Sankt Augustin",
+   "published": "2026-12-30T09:27:17Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/70116/6418238"
   },
   {
-   "title": "Dülmen, Kapellenweg/Einbruch in Werkstatt",
-   "prefix": "POL-COE",
-   "place": "Coesfeld",
-   "teaser": "In eine Werkstatt am Kapellenweg brachen unbekannte Täter im Zeitraum zwischen Dienstag (22.12.), 16:00 Uhr und Dienstag (29.12.), 10:45 Uhr ein. Sie schlugen eine Fensterscheibe ein und durchsuchten die Räumlichkeiten offenbar …",
-   "source": "Polizei Coesfeld",
-   "published": "2026-12-29T15:11:02Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/6006/6418003"
+   "title": "Rheinhausen: Zigarettenautomat gesprengt - Zeugen gesucht",
+   "prefix": "POL-DU",
+   "place": "Duisburg",
+   "teaser": "Unbekannte sprengten gegen Mitternacht in der Nacht zu Mittwoch (30. Dezember) an der Händelstraße einen Zigarettenautomaten. Sie stahlen daraus Zigarettenschachteln und die Geldkassette. Durch die Explosion und umherfliegende …",
+   "source": "Polizei Duisburg",
+   "published": "2026-12-30T09:24:14Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/50510/6418235"
   },
   {
-   "title": "261229-1-K Hauseinsturz in Leverkusen - Ermittlungen wegen Herbeiführens eines Sprengstoffexplosion mit Todesfolge",
-   "prefix": "POL-K",
-   "place": "Köln",
-   "teaser": "Staatsanwaltschaft Köln und Polizei Köln geben bekannt: Nach dem Hauseinsturz in Leverkusen-Alkenrath am Montag (28. Dezember) ermitteln Staatsanwaltschaft und Polizei nunmehr wegen des Anfangsverdachts des Herbeiführens einer …",
-   "source": "Polizei Köln",
-   "published": "2026-12-29T15:09:17Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6418002"
+   "title": "Gefährlichen Böller dabei - 14-Jährigen erwartet Strafverfahren",
+   "prefix": "POL-HA",
+   "place": "Hagen-Wehringhausen",
+   "teaser": "Das Zünden von Pyrotechnik löste bereits vor dem Jahreswechsel mehrere Polizeieinsätze im Hagener Stadtgebiet aus. Illegales Feuerwerk sowie eine unsachgemäße Handhabung führen dabei immer wieder zu schweren …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-30T09:20:43Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6418232"
   },
   {
-   "title": "Kollision bei Abbiegevorgang",
+   "title": "Kreis Recklinghausen/ Bottrop: \"PräsenzPlus\" mit der Mobilen Wache",
+   "prefix": "POL-RE",
+   "place": "Recklinghausen",
+   "teaser": "Die Mobile Wache der Polizei Recklinghausen kommt in der Neujahrswoche nach Recklinghausen, Bottrop und Marl. Die Polizistinnen und Polizisten stehen an der MoWa als Ansprechpartner bereit - ob für persönliche Anliegen, …",
+   "source": "Polizeipräsidium Recklinghausen",
+   "published": "2026-12-30T09:19:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/42900/6418230"
+  },
+  {
+   "title": "Erhöhte Kohlenmonoxid-Werte in Mehrfamilienhaus: Gebäude vorübergehend geräumt",
+   "prefix": "FW-EN",
+   "place": "Breckerfeld",
+   "teaser": "Datum: 29.12.2026/ Uhrzeit: 20:20 Uhr/ Dauer: ca. 2 Stunden/ Einsatzstelle: Bonkampstraße/ Einheiten: Löschzug Breckerfeld, Löschgruppe Delle/ Rettungsdienst/ Ordnungsamt, Polizei/ Bericht (hb): Am Dienstagabend ist die …",
+   "source": "Freiwillige Feuerwehr Breckerfeld",
+   "published": "2026-12-30T09:13:50Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69791/6418227"
+  },
+  {
+   "title": "Senior nach Alleinunfall im Pflegeheim verstorben",
+   "prefix": "POL-KR",
+   "place": "Krefeld",
+   "teaser": "Bereits am 2. Dezember 2026 war ein 90-Jähriger auf der Kochstraße mit seinem Krankenfahrstuhl an einer Bodenkante zu Fall gekommen und zunächst ins Krankenhaus und anschließend zur weiteren palliativen Behandlung in ein …",
+   "source": "Polizeipräsidium Krefeld",
+   "published": "2026-12-30T09:09:55Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/50667/6418223"
+  },
+  {
+   "title": "Explosion in der Westerbleichstraße entglast Gebäudefront",
+   "prefix": "POL-DO",
+   "place": "Dortmund",
+   "teaser": "Am frühen Mittwochmorgen (30. Dezember) meldeten Zeugen über den Notruf der Polizei ein explosionsartiges Geräusch in der nördlichen Innenstadt. Gegen 5:00 Uhr zündete vermutlich eine unbekannte Person einen …",
+   "source": "Polizei Dortmund",
+   "published": "2026-12-30T09:02:41Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/4971/6418220"
+  },
+  {
+   "title": "Versuchte Brandstiftung an Gymnasium in Lohmar - Polizei sucht Zeugen",
+   "prefix": "POL-SU",
+   "place": "Lohmar",
+   "teaser": "In der Nacht zu Mittwoch (30. Dezember) wurde die Polizei gegen 03:25 Uhr wegen eines ausgelösten Brandmelders zum Gymnasium am Donrather Dreieck in Lohmar gerufen. Die Feuerwehr rückte ebenfalls aus. Vor Ort stellten die …",
+   "source": "Kreispolizeibehörde Rhein-Sieg-Kreis",
+   "published": "2026-12-30T09:02:11Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65853/6418219"
+  },
+  {
+   "title": "Einbrecher scheitern an Eingangstür",
+   "prefix": "POL-GM",
+   "place": "Gummersbach",
+   "teaser": "In der Zeit von Donnerstag (24. Dezember) bis Dienstag versuchten Unbekannte, die Eingangstür eines Wohnhauses in der Homertstraße aufzuhebeln. Es gelang den Einbrechern nicht, die Tür zu öffnen und in das Innere des …",
+   "source": "Kreispolizeibehörde Oberbergischer Kreis",
+   "published": "2026-12-30T09:00:31Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65843/6418213"
+  },
+  {
+   "title": "Kind stürzt aus Fenster",
    "prefix": "POL-GM",
    "place": "Radevormwald",
-   "teaser": "Ein 82-Jähriger aus Radevormwald beabsichtigte am Dienstag (29. Dezember) um kurz nach 15 Uhr in Höhe der Ortschaft Obernhof auf die B483 in Richtung Radevormwald abzubiegen. Dabei kam es zur Kollision mit dem Auto eines …",
+   "teaser": "Einen Schutzengel hatte offenbar am Dienstag (29. Dezember) ein 5-jähriges Kind aus Radevormwald. Nach derzeitigen Erkenntnissen stürzte das Kind beim Spielen gegen 18:30 Uhr aus dem zweiten Obergeschoss eines …",
    "source": "Kreispolizeibehörde Oberbergischer Kreis",
-   "published": "2026-12-29T15:03:38Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65843/6417997"
+   "published": "2026-12-30T09:00:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65843/6418212"
   },
   {
-   "title": "Kevelaer - Öffentlichkeitsfahndung nach Betrug: Wer kennt die Tatverdächtigen?",
-   "prefix": "POL-KLE",
-   "place": "Kevelaer",
-   "teaser": "Am Dienstag (27. Oktober 2026) suchten zwei unbekannte männliche Tatverdächtige, in der Zeit zwischen 12:00 Uhr und 14:00 Uhr, die Wohnanschrift einer lebensälteren Person am Ortsrand von Kevelaer auf. Die Tatverdächtigen gaben …",
-   "source": "Kreispolizeibehörde Kleve",
-   "published": "2026-12-29T14:49:51Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65849/6417993"
+   "title": "Kriminelle hatten es auf Diesel abgesehen",
+   "prefix": "POL-GM",
+   "place": "Gummersbach",
+   "teaser": "Während der 26-jährige LKW-Fahrer in seinem Führerhaus schlief, öffneten Unbekannte in der Nacht von Montag (28. Dezember) auf Dienstag den Treibstofftank seines LKWs, der auf dem Rastplatz \"Neuenschmiede\" an der BAB 45 …",
+   "source": "Kreispolizeibehörde Oberbergischer Kreis",
+   "published": "2026-12-30T09:00:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65843/6418211"
   },
   {
-   "title": "Kleinbrand in Imbiss in Oberhausen-Alsfeld",
-   "prefix": "FW-OB",
-   "place": "Oberhausen",
-   "teaser": "Am heutigen Mittag, Dienstag 29.12.2026 kam es in einem Imbiss an der Weierstraße in Oberhausen-Alsfeld zu einem Kleinbrand. Um 12:13 Uhr wurde die Feuerwehr über den Notruf alarmiert. Beim Eintreffen der Einsatzkräfte hatten …",
-   "source": "Feuerwehr Oberhausen",
-   "published": "2026-12-29T14:34:37Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115881/6417985"
+   "title": "Einbruch in Bäckerei scheitert",
+   "prefix": "POL-GM",
+   "place": "Waldbröl",
+   "teaser": "In der Nacht zum Dienstag (29. Dezember) versuchten Unbekannte zwischen 20 Uhr und 5:20 Uhr vergeblich, die Eingangstür einer Bäckerei in der Waldstraße aufzuhebeln. Nachdem ihnen nicht gelungen war, in den Verkaufsraum zu …",
+   "source": "Kreispolizeibehörde Oberbergischer Kreis",
+   "published": "2026-12-30T09:00:22Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65843/6418210"
+  },
+  {
+   "title": "Einbrecher auf Campingplatz unterwegs",
+   "prefix": "POL-GM",
+   "place": "Wiehl",
+   "teaser": "In der Zeit von Donnerstag (24. Dezember) bis Dienstag war ein Campingplatz in Bielstein das Ziel von Einbrechern. Die Kriminellen verschafften sich Zugang zu dem Duschbereich und öffneten gewaltsam den dortigen Münzautomaten. Die …",
+   "source": "Kreispolizeibehörde Oberbergischer Kreis",
+   "published": "2026-12-30T09:00:19Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65843/6418209"
+  },
+  {
+   "title": "Fußgänger von Lieferwagen verletzt - Fahrer flüchtet",
+   "prefix": "POL-GM",
+   "place": "Nümbrecht",
+   "teaser": "Bei einem Verkehrsunfall in Huppichteroth wurde am Dienstag (29. Dezember) ein Fußgänger leicht verletzt. Der 39-jährige Nümbrechter befand sich am Straßenrand der Straße \"Buchholz\", als er gegen 18 Uhr von dem Außenspiegel …",
+   "source": "Kreispolizeibehörde Oberbergischer Kreis",
+   "published": "2026-12-30T09:00:17Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65843/6418208"
+  },
+  {
+   "title": "Zwei Leichtverletzte nach Verkehrsunfall im Kreuzungsbereich",
+   "prefix": "POL-SU",
+   "place": "Sankt Augustin",
+   "teaser": "Am Dienstag (29. Dezember) kam es gegen 17:30 Uhr an der Kreuzung Hauptstraße/Im Mittelfeld in Sankt Augustin-Buisdorf zu einem Verkehrsunfall, bei dem zwei Autofahrerinnen leicht verletzt wurden. Eine 46-jährige …",
+   "source": "Kreispolizeibehörde Rhein-Sieg-Kreis",
+   "published": "2026-12-30T08:59:16Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65853/6418202"
   }
  ]
 }
