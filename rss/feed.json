@@ -1,8 +1,17 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-29T22:29:35Z",
+ "checked": "2026-12-30T02:53:32Z",
  "items": [
+  {
+   "title": "Silvester 2026/27: Feuerwehr Bergisch Gladbach verstärkt Einsatzbereitschaft und appelliert an die Feiernden",
+   "prefix": "FW-GL",
+   "place": "Bergisch Gladbach",
+   "teaser": "Während sich die Menschen auf die Feierlichkeiten zum Jahreswechsel vorbereiten, stellt sich die Feuerwehr Bergisch Gladbach auf ein erhöhtes Einsatzaufkommen ein. Brände durch Feuerwerkskörper, Verletzungen und …",
+   "source": "Feuerwehr Bergisch Gladbach",
+   "published": "2026-12-29T23:17:30Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116240/6418046"
+  },
   {
    "title": "Öffentlichkeitsfahndung nach 23-jähriger Bielefelderin",
    "prefix": "POL-BI",
@@ -128,15 +137,6 @@
    "source": "Feuerwehr Oberhausen",
    "published": "2026-12-29T14:34:37Z",
    "link": "https://www.presseportal.de/blaulicht/pm/115881/6417985"
-  },
-  {
-   "title": "Gemeinsam friedlich und sicher ins neue Jahr - Polizei kündigt verschärfte Kontrollen und erhöhte Präsenz an Silvester an",
-   "prefix": "POL-ME",
-   "place": "Kreis Mettmann",
-   "teaser": "Mit Blick auf die bevorstehende Silvesternacht ist die Polizei im Kreis Mettmann auch in diesem Jahr gut aufgestellt. Wie bereits in den Vorjahren setzt sie hierbei erneut auf eine erhöhte Präsenz in allen Städten des …",
-   "source": "Polizei Mettmann",
-   "published": "2026-12-29T14:33:16Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6417983"
   }
  ]
 }
