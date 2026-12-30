@@ -1,8 +1,17 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-30T17:27:58Z",
+ "checked": "2026-12-30T22:52:13Z",
  "items": [
+  {
+   "title": "FW Leichlingen: 404 Einsätze - Die Feuerwehr Leichlingen blickt auf das Jahr 2026 zurück",
+   "prefix": "",
+   "place": "Leichlingen",
+   "teaser": "404-mal wurden wir im vergangenen Jahr, mit Stand 30.12.2026, alarmiert. Das sind 86 Einsätze mehr als noch im Jahr 2025, in dem wir zu insgesamt 318 Einsätzen ausgerückt sind. Im Durchschnitt waren wir damit etwas mehr als …",
+   "source": "Feuerwehr Leichlingen",
+   "published": "2026-12-30T19:40:58Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/175364/6418573"
+  },
   {
    "title": "FW Bocholt: Rauchentwicklung in Wohngebäude - Bewohner ins Krankenhaus gebracht",
    "prefix": "",
@@ -128,15 +137,6 @@
    "source": "Kreispolizeibehörde Soest",
    "published": "2026-12-30T13:48:42Z",
    "link": "https://www.presseportal.de/blaulicht/pm/65855/6418502"
-  },
-  {
-   "title": "Bruckhausen: Zeuginnen und Zeugen eines Unfalls von Heiligabend gesucht",
-   "prefix": "POL-DU",
-   "place": "Duisburg",
-   "teaser": "Die Polizei sucht nach einem Unfall an Heiligabend (Donnerstag, 24. Dezember) weitere Zeuginnen und Zeugen. Zum Unfallhergang: Gegen 15:35 Uhr kam es im Bereich Kaiser-Wilhelm-Straße und Franz-Lenze-Straße zu einem Zusammenstoß …",
-   "source": "Polizei Duisburg",
-   "published": "2026-12-30T13:37:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/50510/6418499"
   }
  ]
 }
