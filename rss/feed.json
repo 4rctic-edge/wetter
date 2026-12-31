@@ -1,8 +1,98 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-31T03:12:07Z",
+ "checked": "2026-12-31T10:42:54Z",
  "items": [
+  {
+   "title": "Brand eines Wohnhauses",
+   "prefix": "POL-OE",
+   "place": "Lennestadt",
+   "teaser": "Lennestadt. Am 31.12.2026 um 07:12 Uhr erhielt die Polizei Kenntnis von einem Brand in Lennestadt-Kirchveischede. Der Brand ereignete sich im rückwärtigen Bereich eines Doppelhauses. Das Feuer konnte durch Löschmaßnahmen der …",
+   "source": "Kreispolizeibehörde Olpe",
+   "published": "2026-12-31T09:58:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65852/6418667"
+  },
+  {
+   "title": "FW Ratingen: Dank für Einsatz an Silvester",
+   "prefix": "",
+   "place": "Ratingen",
+   "teaser": "Am Silvestervormittag besuchten Markus Feier, Leiter der Feuerwehr Ratingen, und Harald Filip, zuständiger Dezernent der Stadtverwaltung, alle Feuer- und Rettungswachen im Einsatzgebiet. Bei ihrem Rundgang nahmen sie sich Zeit für …",
+   "source": "Feuerwehr Ratingen",
+   "published": "2026-12-31T09:52:40Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/70701/6418666"
+  },
+  {
+   "title": "FW-Erkelenz: Unruhige Nacht für die Feuerwehr: Drei Verletzte auf der L19, kurz darauf erneuter Alarm auf der A46",
+   "prefix": "",
+   "place": "Erkelenz",
+   "teaser": "Alarmierte Kräfte (1. Einsatz, L19): Einsatzführungsdienst (E-Dienst), Leitungsdienst (A-Dienst), LE Kückhoven, LE Erkelenz, LE Katzem Feuerwehrkräfte gesamt: 22 Einsatzkräfte Alarmierte Kräfte (2. Einsatz, A46): …",
+   "source": "Feuerwehr Erkelenz",
+   "published": "2026-12-31T09:41:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/182714/6418663"
+  },
+  {
+   "title": "Informationen zu Einsätzen von Feuerwehr und Rettungsdienst in der Silvesternacht 26/27",
+   "prefix": "FW-SG",
+   "place": "Solingen",
+   "teaser": "Die Feuerwehr Solingen informiert über die Silvester Nacht 26/27: Um dem zu erwartenden Einsatzaufkommen in der Silvesternacht gerecht zu werden, wurde der Grundschutz sowohl im Brandschutz, als auch im Rettungsdienst erhöht. …",
+   "source": "Feuerwehr Solingen",
+   "published": "2026-12-31T09:17:33Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115884/6418654"
+  },
+  {
+   "title": "Folgemeldung - Brand in einer Lagerhalle",
+   "prefix": "FW-MH",
+   "place": "Mülheim an der Ruhr",
+   "teaser": "Am Mittwochnachmittag, 30. Dezember 2026, wurde die Feuerwehr Mülheim an der Ruhr gegen 14:45 Uhr zu einem Brand auf der Geitlingstraße im Stadtteil Heißen alarmiert. ### Lagefortschreibung vom 31.12.2026 ### Die …",
+   "source": "Feuerwehr Mülheim an der Ruhr",
+   "published": "2026-12-31T09:11:14Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115880/6418651"
+  },
+  {
+   "title": "Gemeinsam für ein sicheres Hamm: Sicherheitskooperation zieht positive SiKo-Jahresbilanz",
+   "prefix": "POL-HAM",
+   "place": "Hamm",
+   "teaser": "Gut 2.000 gemeinsame Personalstunden, mehr als 1.000 Bürgergespräche und deutlich mehr Kontrollen: Die Sicherheitskooperation von Stadt, Polizei und weiteren Sicherheitsakteuren hat 2026 mit Präsenz, gezielten Einsätzen und …",
+   "source": "Polizeipräsidium Hamm",
+   "published": "2026-12-31T08:00:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65844/6418639"
+  },
+  {
+   "title": "Schwerer Raub eines Handys nach Verkaufsinserat",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Gegen 22:00 Uhr des gestrigen Tages wollte die Geschädigte ihr hochwertiges iPhone, welches sie zuvor über Kleinanzeigen zum Verkauf angeboten habe, verkaufen. Hierzu erschienen zwei Personen an ihrer Wohnanschrift in der …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-31T07:15:41Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6418622"
+  },
+  {
+   "title": "Lauter Knall in der Hagener Innenstadt - Polizei stellt gefährliches Großfeuerwerk sicher",
+   "prefix": "POL-HA",
+   "place": "Hagen",
+   "teaser": "Am Mittwoch (30.12.2026, 22:30 Uhr) stellte die Hagener Polizei in der Innenstadt bei einer Personenkontrolle erlaubnispflichtiges Großfeuerwerk sicher. Eine Streifenwagenbesatzung wurde im Bereich des Graf-von-Galen-Rings und der …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-31T06:41:02Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6418614"
+  },
+  {
+   "title": "Schwerer Verkehrsunfall",
+   "prefix": "FW-EN",
+   "place": "Sprockhövel",
+   "teaser": "Am späten Mittwochabend ereignete sich gegen 23:30 Uhr ein schwerer Verkehrsunfall im Kreuzungsbereich der Schwelmer Straße mit dem Eichenhofer Weg. Zwei Fahrzeuge waren hier beteiligt und stark beschädigt. Nach aktuellen …",
+   "source": "Feuerwehr Sprockhövel",
+   "published": "2026-12-31T05:45:02Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69788/6418604"
+  },
+  {
+   "title": "Nach 30 Jahren Ehe - Mann soll seine Frau mit Faustschlägen attackiert haben",
+   "prefix": "POL-HA",
+   "place": "Hagen",
+   "teaser": "Am 30.12.2026 wurde die Polizei um 15:00 Uhr wegen eines Streits in den Hagener Stadtteil Mittelstadt gerufen. Vor Ort trafen die Einsatzkräfte auf eine 50-jährige Frau. Diese berichtete, seit 30 Jahre mit ihrem Ehemann verheiratet …",
+   "source": "Polizei Hagen",
+   "published": "2026-12-31T05:38:59Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6418603"
+  },
   {
    "title": "Fußgänger nach Kollision mit PKW schwer verletzt",
    "prefix": "POL-GT",
@@ -47,96 +137,6 @@
    "source": "Feuerwehr Mülheim an der Ruhr",
    "published": "2026-12-30T15:40:01Z",
    "link": "https://www.presseportal.de/blaulicht/pm/115880/6418553"
-  },
-  {
-   "title": "261230-3-K Hauseinsturz in Leverkusen - Ermittlungen nunmehr erweitert u.a. auf 8-fachen Mord - Haftbefehl gegen den Beschuldigten erlassen",
-   "prefix": "POL-K",
-   "place": "Köln",
-   "teaser": "Nachtrag zur Pressemeldung vom 29.12.2026 https://www.presseportal.de/blaulicht/pm/12415/6418002 Staatsanwaltschaft Köln und Polizei Köln geben bekannt: Nach dem Hauseinsturz in Leverkusen-Alkenrath am Montag (28. Dezember) ermitteln …",
-   "source": "Polizei Köln",
-   "published": "2026-12-30T15:27:46Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6418551"
-  },
-  {
-   "title": "Kreis Viersen: Falsche Polizeibeamte rufen an - Legen Sie auf!",
-   "prefix": "POL-VIE",
-   "place": "Kreis Viersen",
-   "teaser": "In den Tagen nach Weihnachten haben Betrüger, die sich als Polizeibeamte ausgeben, im Kreis Viersen leider wieder Hochkonjunktur. Aus allen Kommunen haben sich verunsicherte Menschen in der Leitstelle der Polizei gemeldet, um …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-30T15:11:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6418543"
-  },
-  {
-   "title": "Willich-Schiefbahn: Silvesterraketen verfehlen Autos auf A52 nur knapp",
-   "prefix": "POL-VIE",
-   "place": "Willich-Schiefbahn",
-   "teaser": "Gleich zweimal haben am Dienstag Silvesterraketen, die auf die A52 geschossen wurden, nur knapp ein Auto verfehlt. Beide Vorfälle ereigneten sich zwischen der Raststätte Cloerbruch und dem Autobahnkreuz Neersen. In …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-30T15:09:29Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6418542"
-  },
-  {
-   "title": "Nettetal-Lobberich: Brennende Altkleidercontainer auf dem Gelände eines Geschäfts",
-   "prefix": "POL-VIE",
-   "place": "Nettetal-Lobberich",
-   "teaser": "Um kurz nach 1 Uhr in der Nacht von Dienstag auf Mittwoch haben aufmerksame Zeugen bemerkt, dass auf dem Gelände eines Geschäfts an der Niedieckstraße zwei Altkleidercontainer brannten. Die Feuerwehr musste die …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-30T15:07:50Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6418541"
-  },
-  {
-   "title": "Kempen: Gartenlaube bei Brand schwer beschädigt",
-   "prefix": "POL-VIE",
-   "place": "Kempen",
-   "teaser": "Am späten Dienstagabend ist eine Gartenlaube in der Kleingartenanlage am Hausheckweg durch ein Feuer schwer beschädigt worden. Gegen 22 Uhr waren Feuerwehr und Polizei durch aufmerksame Zeugen zu der Kleingartenanlage gerufen …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-30T15:07:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6418540"
-  },
-  {
-   "title": "Brüggen: Brand in der Lokomotive vor dem ehemaligen Hotel",
-   "prefix": "POL-VIE",
-   "place": "Brüggen",
-   "teaser": "Um kurz vor 12 Uhr am Dienstagmittag haben Passanten festgestellt, dass aus der Dampflokomotive, die vor dem ehemaligen Hotel am Burgwall in Brüggen steht, Rauch kam. Die herbeigerufene Feuerwehr konnte den Brand schnell löschen. …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-30T15:06:15Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6418539"
-  },
-  {
-   "title": "Feuerwerkskörper von Autobahnbrücke geworfen - Polizei sucht Zeugen",
-   "prefix": "POL-MG",
-   "place": "Mönchengladbach",
-   "teaser": "Am Dienstag, 29. Dezember gegen 16.40 Uhr, soll eine bislang unbekannte Person auf der Autobahnbrücke \"Zum Venner Busch\" in Mönchengladbach-Venn Feuerwerkskörper angezündet und anschließend auf die Fahrbahn der Autobahn …",
-   "source": "Polizei Mönchengladbach",
-   "published": "2026-12-30T14:51:55Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30127/6418535"
-  },
-  {
-   "title": "Nachtrag zu: Unbekannte stehlen Feuerwerkskörper",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "FR / Bielefeld / Sennestadt - Wie berichtet, stahlen unbekannte Täter eine größere Menge Pyrotechnik aus einem Verbrauchermarkt. Eine verdächtige Person auf einem orange-roten Motorrad machte vor der Tat Fotos. Die Polizei …",
-   "source": "Polizei Bielefeld",
-   "published": "2026-12-30T14:42:23Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6418532"
-  },
-  {
-   "title": "Einsatz von Ordnungsamt und Polizei aufgrund von Pyrotechnik - Polizei sensibilisiert",
-   "prefix": "POL-MS",
-   "place": "Münster",
-   "teaser": "Am Dienstagabend (29.12., 21:14 Uhr) ist es aufgrund des Abbrennens von Pyrotechnik zu einem Einsatz des Kommunalen Ordnungsdienstes (KOD) und der Polizei am Middelkamp in Münster-Amelsbüren gekommen. Bisherigen Erkenntnissen …",
-   "source": "Polizei Münster",
-   "published": "2026-12-30T14:39:44Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11187/6418530"
-  },
-  {
-   "title": "Rücknahme der Öffentlichkeitsfahndung nach 23-jähriger Bielefelderin",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "SR/Bielefeld - Die vermisste 23-jährige Bielefelderin ist selbstständig nach Hause zurückgekehrt. Die Polizei Bielefeld bedankt sich bei der Öffentlichkeit für die Mithilfe bei der Suche und bittet darum, das veröffentlichte …",
-   "source": "Polizei Bielefeld",
-   "published": "2026-12-30T14:31:24Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6418523"
   }
  ]
 }
