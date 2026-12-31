@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-31T10:42:54Z",
+ "checked": "2026-12-31T18:12:19Z",
  "items": [
   {
-   "title": "Brand eines Wohnhauses",
-   "prefix": "POL-OE",
-   "place": "Lennestadt",
-   "teaser": "Lennestadt. Am 31.12.2026 um 07:12 Uhr erhielt die Polizei Kenntnis von einem Brand in Lennestadt-Kirchveischede. Der Brand ereignete sich im rückwärtigen Bereich eines Doppelhauses. Das Feuer konnte durch Löschmaßnahmen der …",
-   "source": "Kreispolizeibehörde Olpe",
-   "published": "2026-12-31T09:58:29Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65852/6418667"
-  },
-  {
-   "title": "FW Ratingen: Dank für Einsatz an Silvester",
+   "title": "FFW Schwalmtal: Medizinischer Notfall auf einem Wanderweg entlang der Schwalm",
    "prefix": "",
-   "place": "Ratingen",
-   "teaser": "Am Silvestervormittag besuchten Markus Feier, Leiter der Feuerwehr Ratingen, und Harald Filip, zuständiger Dezernent der Stadtverwaltung, alle Feuer- und Rettungswachen im Einsatzgebiet. Bei ihrem Rundgang nahmen sie sich Zeit für …",
-   "source": "Feuerwehr Ratingen",
-   "published": "2026-12-31T09:52:40Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/70701/6418666"
+   "place": "Schwalmtal",
+   "teaser": "Am heutigen Donnerstagvormittag, dem 31. Dezember 2026, wurden der Löschzug Waldniel und der Leitungsdienst der Feuerwehr Schwalmtal um 10:05 Uhr mit dem Einsatzstichwort \"TH1 - Person in Notlage\" in den Ortsteil Lüttelforst …",
+   "source": "FFW Gemeinde Schwalmtal",
+   "published": "2026-12-31T16:16:50Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/170081/6418720"
   },
   {
-   "title": "FW-Erkelenz: Unruhige Nacht für die Feuerwehr: Drei Verletzte auf der L19, kurz darauf erneuter Alarm auf der A46",
-   "prefix": "",
-   "place": "Erkelenz",
-   "teaser": "Alarmierte Kräfte (1. Einsatz, L19): Einsatzführungsdienst (E-Dienst), Leitungsdienst (A-Dienst), LE Kückhoven, LE Erkelenz, LE Katzem Feuerwehrkräfte gesamt: 22 Einsatzkräfte Alarmierte Kräfte (2. Einsatz, A46): …",
-   "source": "Feuerwehr Erkelenz",
-   "published": "2026-12-31T09:41:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/182714/6418663"
-  },
-  {
-   "title": "Informationen zu Einsätzen von Feuerwehr und Rettungsdienst in der Silvesternacht 26/27",
-   "prefix": "FW-SG",
-   "place": "Solingen",
-   "teaser": "Die Feuerwehr Solingen informiert über die Silvester Nacht 26/27: Um dem zu erwartenden Einsatzaufkommen in der Silvesternacht gerecht zu werden, wurde der Grundschutz sowohl im Brandschutz, als auch im Rettungsdienst erhöht. …",
-   "source": "Feuerwehr Solingen",
-   "published": "2026-12-31T09:17:33Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115884/6418654"
-  },
-  {
-   "title": "Folgemeldung - Brand in einer Lagerhalle",
-   "prefix": "FW-MH",
-   "place": "Mülheim an der Ruhr",
-   "teaser": "Am Mittwochnachmittag, 30. Dezember 2026, wurde die Feuerwehr Mülheim an der Ruhr gegen 14:45 Uhr zu einem Brand auf der Geitlingstraße im Stadtteil Heißen alarmiert. ### Lagefortschreibung vom 31.12.2026 ### Die …",
-   "source": "Feuerwehr Mülheim an der Ruhr",
-   "published": "2026-12-31T09:11:14Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115880/6418651"
-  },
-  {
-   "title": "Gemeinsam für ein sicheres Hamm: Sicherheitskooperation zieht positive SiKo-Jahresbilanz",
-   "prefix": "POL-HAM",
-   "place": "Hamm",
-   "teaser": "Gut 2.000 gemeinsame Personalstunden, mehr als 1.000 Bürgergespräche und deutlich mehr Kontrollen: Die Sicherheitskooperation von Stadt, Polizei und weiteren Sicherheitsakteuren hat 2026 mit Präsenz, gezielten Einsätzen und …",
-   "source": "Polizeipräsidium Hamm",
-   "published": "2026-12-31T08:00:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65844/6418639"
-  },
-  {
-   "title": "Schwerer Raub eines Handys nach Verkaufsinserat",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Gegen 22:00 Uhr des gestrigen Tages wollte die Geschädigte ihr hochwertiges iPhone, welches sie zuvor über Kleinanzeigen zum Verkauf angeboten habe, verkaufen. Hierzu erschienen zwei Personen an ihrer Wohnanschrift in der …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-31T07:15:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6418622"
-  },
-  {
-   "title": "Lauter Knall in der Hagener Innenstadt - Polizei stellt gefährliches Großfeuerwerk sicher",
-   "prefix": "POL-HA",
-   "place": "Hagen",
-   "teaser": "Am Mittwoch (30.12.2026, 22:30 Uhr) stellte die Hagener Polizei in der Innenstadt bei einer Personenkontrolle erlaubnispflichtiges Großfeuerwerk sicher. Eine Streifenwagenbesatzung wurde im Bereich des Graf-von-Galen-Rings und der …",
-   "source": "Polizei Hagen",
-   "published": "2026-12-31T06:41:02Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6418614"
-  },
-  {
-   "title": "Schwerer Verkehrsunfall",
+   "title": "Wetter - Bäume beschäftigen die Feuerwehr vor Silvester",
    "prefix": "FW-EN",
-   "place": "Sprockhövel",
-   "teaser": "Am späten Mittwochabend ereignete sich gegen 23:30 Uhr ein schwerer Verkehrsunfall im Kreuzungsbereich der Schwelmer Straße mit dem Eichenhofer Weg. Zwei Fahrzeuge waren hier beteiligt und stark beschädigt. Nach aktuellen …",
-   "source": "Feuerwehr Sprockhövel",
-   "published": "2026-12-31T05:45:02Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/69788/6418604"
+   "place": "Wetter (Ruhr)",
+   "teaser": "Die Löscheinheit Grundschöttel wurde am Mittwoch, 30.12.2026, um 05:59 Uhr zu einem umgestürzten Baum auf einer Telefonleitung in der Straße Horstbecke alarmiert. Durch die ehrenamtlichen Einsatzkräfte wurde zunächst die …",
+   "source": "Feuerwehr Wetter (Ruhr)",
+   "published": "2026-12-31T16:09:47Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69783/6418719"
   },
   {
-   "title": "Nach 30 Jahren Ehe - Mann soll seine Frau mit Faustschlägen attackiert haben",
-   "prefix": "POL-HA",
-   "place": "Hagen",
-   "teaser": "Am 30.12.2026 wurde die Polizei um 15:00 Uhr wegen eines Streits in den Hagener Stadtteil Mittelstadt gerufen. Vor Ort trafen die Einsatzkräfte auf eine 50-jährige Frau. Diese berichtete, seit 30 Jahre mit ihrem Ehemann verheiratet …",
-   "source": "Polizei Hagen",
-   "published": "2026-12-31T05:38:59Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6418603"
+   "title": "2. Nachtrag zu: Gemeinsame Presseerklärung der Staatsanwaltschaft Bielefeld und der Polizei Bielefeld zu einem versuchten Tötungsdelikt in Stieghorst",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "KK / Bielefeld / Stieghorst - Nach einem erneuten Zeugenaufruf am 29.12.2026 zu der bestehenden Öffentlichkeitsfahndung wegen einem versuchten Tötungsdelikt in Bielefeld Stieghorst führte ein Hinweis am gestrigen Tag, …",
+   "source": "Polizei Bielefeld",
+   "published": "2026-12-31T15:04:23Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6418710"
   },
   {
-   "title": "Fußgänger nach Kollision mit PKW schwer verletzt",
+   "title": "FFW Bornheim: Wohnungsbrand in Bornheim-Brenig - Person und Katze aus Gebäude gerettet",
+   "prefix": "",
+   "place": "Bornheim",
+   "teaser": "Am Silvestermorgen, dem 31. Dezember 2026, wurde die Feuerwehr Bornheim um 10:03 Uhr mit dem Einsatzstichwort \"B3-M - Gebäudebrand, Menschenleben in Gefahr\" zu einem Wohngebäude auf der Breite Straße in Bornheim-Brenig alarmiert. …",
+   "source": "Freiwillige Feuerwehr Bornheim",
+   "published": "2026-12-31T14:55:49Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/183214/6418708"
+  },
+  {
+   "title": "Öffentlichkeitsfahndung nach vermisster 15-jähriger Jugendlicher aus Wohngruppe in Versmold",
    "prefix": "POL-GT",
    "place": "Gütersloh",
-   "teaser": "Steinhagen (FN) Auf der Woerdener Strasse in Steinhagen kam es am 30.12.2026 um 17:15 Uhr zu einem Zusammenstoß zwischen einem PKW und einem Fußgänger. Nach ersten Erkenntnissen befuhr der 53- jährige PKW- Fahrer aus …",
+   "teaser": "Versmold (HL) - Seit den Abendstunden des 30.12.2026 wird eine 15-jährige Jugendliche aus einer Wohngruppe in Versmold vermisst. Die Vermisste hat ebenfalls Bezüge nach Höxter, aber auch nach Niedersachsen und Hessen. Weitere …",
    "source": "Polizei Gütersloh",
-   "published": "2026-12-30T22:45:59Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/23127/6418582"
+   "published": "2026-12-31T14:33:13Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/23127/6418707"
   },
   {
-   "title": "Sicher ins neue Jahr - Feuerwehr Werne gibt Tipps für die Silvesternacht",
-   "prefix": "FW-WRN",
-   "place": "Werne",
-   "teaser": "Der Jahreswechsel steht bevor und vielerorts wird das neue Jahr traditionell mit Raketen und Böllern begrüßt. Damit die Feierlichkeiten möglichst unfall- und einsatzfrei verlaufen, möchte die Freiwillige Feuerwehr Werne den …",
-   "source": "Freiwillige Feuerwehr Werne",
-   "published": "2026-12-30T22:23:27Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116730/6418581"
+   "title": "Gemeinsame Pressemitteilung von Staatsanwaltschaft Aachen und Polizei Aachen nach versuchtem Tötungsdelikt in Geilenkirchen",
+   "prefix": "POL-AC",
+   "place": "Kreis Heinsberg/ Geilenkirchen/ Aachen",
+   "teaser": "In der Nacht zum 31.12.26 ist es in Geilenkirchen gegen 01:15 Uhr zu zwei Bränden an Gebäuden in der Straße \"Am Forsthaus\" gekommen. Betroffen waren ein Lagergebäude und ein Einfamilienhaus. Bei den …",
+   "source": "Polizei Aachen",
+   "published": "2026-12-31T14:16:48Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11559/6418705"
   },
   {
-   "title": "FW Leichlingen: 404 Einsätze - Die Feuerwehr Leichlingen blickt auf das Jahr 2026 zurück",
+   "title": "FW Meerbusch: Feuerwehr Meerbusch gut vorbereitet für Silvesternacht",
    "prefix": "",
-   "place": "Leichlingen",
-   "teaser": "404-mal wurden wir im vergangenen Jahr, mit Stand 30.12.2026, alarmiert. Das sind 86 Einsätze mehr als noch im Jahr 2025, in dem wir zu insgesamt 318 Einsätzen ausgerückt sind. Im Durchschnitt waren wir damit etwas mehr als …",
-   "source": "Feuerwehr Leichlingen",
-   "published": "2026-12-30T19:40:58Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/175364/6418573"
+   "place": "Meerbusch",
+   "teaser": "Während zahlreiche Bürgerinnen und Bürger in Meerbusch den Jahreswechsel feiern, bereitet sich die Feuerwehr Meerbusch auf die Silvesternacht vor. Neben der hauptamtlichen Wache stellen auch alle sieben ehrenamtlichen Einheiten …",
+   "source": "Feuerwehr Meerbusch",
+   "published": "2026-12-31T12:33:27Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116674/6418693"
   },
   {
-   "title": "FW Bocholt: Rauchentwicklung in Wohngebäude - Bewohner ins Krankenhaus gebracht",
+   "title": "Gartenhüttenbrand greift auf Wohnhaus über - Feuerwehr verhindert größere Brandausbreitung",
+   "prefix": "FW-OE",
+   "place": "Lennestadt",
+   "teaser": "Am Silvestermorgen wurde die Feuerwehr Lennestadt zu einem gemeldeten Gartenhüttenbrand in die Ortschaft Kirchveischede alarmiert. Die Bewohner waren durch laute, vom Brand verursachte Geräusche aus dem Schlaf gerissen worden …",
+   "source": "Feuerwehr Lennestadt",
+   "published": "2026-12-31T12:20:35Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/118009/6418691"
+  },
+  {
+   "title": "Brennt Transportanlage bei der Avangard Malz AG",
+   "prefix": "FW-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Die Feuerwehr und der Rettungsdienst der Stadt Gelsenkirchen sind gegen 09:13 Uhr wegen einem bestätigten Feuer zu der Firma Avangard Malz AG ausgerückt. Schon während der Anfahrt wurde durch die anrückenden Einsatzkräfte, …",
+   "source": "Feuerwehr Gelsenkirchen",
+   "published": "2026-12-31T12:00:21Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116260/6418690"
+  },
+  {
+   "title": "FW-Erkelenz: Schwelbrand im Sicherungskasten",
    "prefix": "",
-   "place": "Bocholt",
-   "teaser": "Am Vormittag des 30. Dezember wurde die Feuerwehr zu einer gemeldeten Rauchentwicklung aus einem Wohngebäude alarmiert. Bei der Alarmierung war zunächst unklar, ob sich noch Personen im Gebäude aufhielten. Im Rahmen der Erkundung …",
-   "source": "Feuerwehr Bocholt",
-   "published": "2026-12-30T16:39:44Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/146407/6418565"
+   "place": "Erkelenz",
+   "teaser": "eingesetzte Einheiten: Leitungsdienst (A-Dienst), Einsatzführungsdienst (E-Dienst), Hauptamtliche Wache, LE Erkelenz-Mitte, LE Borschemich-Keyenberg-Kuckum, LE Venrath, LE Golkrath-Matzerath, LE Schwanenberg Feuerwehrkräfte …",
+   "source": "Feuerwehr Erkelenz",
+   "published": "2026-12-31T11:55:20Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/182714/6418688"
   },
   {
-   "title": "Erstmeldung - Brand in einer Lagerhalle in Heißen",
-   "prefix": "FW-MH",
-   "place": "Mülheim an der Ruhr",
-   "teaser": "Am Mittwochnachmittag, 30. Dezember 2026, wurde die Feuerwehr Mülheim an der Ruhr gegen 14:45 Uhr zu einem Brand auf der Geitlingstraße im Stadtteil Heißen alarmiert. Beim Eintreffen der ersten Einsatzkräfte stand …",
-   "source": "Feuerwehr Mülheim an der Ruhr",
-   "published": "2026-12-30T15:40:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115880/6418553"
+   "title": "Beckum. Einbruch in Schule",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Unbekannte Personen brachen zwischen Dienstag, 29.12.2026, 15.15 Uhr und Mittwoch, 30.12.2026, 10.00 Uhr in eine Schule in der Windmühlenstraße in Beckum ein. Der oder die Täter durchsuchten den Verwaltungstrakt nach Beute. Wer …",
+   "source": "Polizei Warendorf",
+   "published": "2026-12-31T11:21:33Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6418685"
+  },
+  {
+   "title": "Ahlen. Mit Fatbike unterwegs - allerdings unversichert",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Mittwoch, 30.21.2026 kontrollierten Polizisten gegen 8.25 Uhr eine Frau auf der Weststraße in Ahlen, die mit einem sogenannten Fatbike fuhr, ohne selbst zu treten. Dieses Zweirad fährt eigenständig bis 25 km/h und wird damit …",
+   "source": "Polizei Warendorf",
+   "published": "2026-12-31T11:20:51Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6418684"
+  },
+  {
+   "title": "Warendorf-Freckenhorst. Unfallbeteiligte war absolut fahruntüchtig",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Mittwoch, 30.12.2026 ereignete sich gegen 20.10 Uhr ein Verkehrsunfall auf der Westkirchener Straße in Freckenhorst. Eine 36-jährige Freckenhorsterin befuhr mit ihrem Pkw die Westkirchner Straße in Richtung Everswinkel. In …",
+   "source": "Polizei Warendorf",
+   "published": "2026-12-31T11:20:03Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6418683"
+  },
+  {
+   "title": "Beckum. Schwarzen VW Golf beschädigt und geflüchtet",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Mittwoch, 30.12.2026, zwischen 10.30 Uhr und 11.45 Uhr fuhr ein flüchtiger Fahrzeugführer gegen die Beifahrerseite eines schwarzen VW Golfs, der auf dem Parkplatz einer Genossenschaftsbank in der Südstraße in Beckum stand. …",
+   "source": "Polizei Warendorf",
+   "published": "2026-12-31T11:18:58Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6418682"
+  },
+  {
+   "title": "Oelde. An grauem Opel Zafira entlang gefahren und geflüchtet",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Ein unbekannter Fahrzeugführer fuhr zwischen Dienstag, 29.12.2026, 22.30 Uhr und Mittwoch, 30.12.2026, 7.30 Uhr an einem grauen Opel Zafira entlang, der auf einem Parkstreifen in der Ennigerloher Straße in Oelde stand. Hierbei …",
+   "source": "Polizei Warendorf",
+   "published": "2026-12-31T11:18:13Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6418680"
   }
  ]
 }
