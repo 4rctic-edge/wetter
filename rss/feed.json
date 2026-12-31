@@ -1,8 +1,26 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-30T22:52:13Z",
+ "checked": "2026-12-31T03:12:07Z",
  "items": [
+  {
+   "title": "Fußgänger nach Kollision mit PKW schwer verletzt",
+   "prefix": "POL-GT",
+   "place": "Gütersloh",
+   "teaser": "Steinhagen (FN) Auf der Woerdener Strasse in Steinhagen kam es am 30.12.2026 um 17:15 Uhr zu einem Zusammenstoß zwischen einem PKW und einem Fußgänger. Nach ersten Erkenntnissen befuhr der 53- jährige PKW- Fahrer aus …",
+   "source": "Polizei Gütersloh",
+   "published": "2026-12-30T22:45:59Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/23127/6418582"
+  },
+  {
+   "title": "Sicher ins neue Jahr - Feuerwehr Werne gibt Tipps für die Silvesternacht",
+   "prefix": "FW-WRN",
+   "place": "Werne",
+   "teaser": "Der Jahreswechsel steht bevor und vielerorts wird das neue Jahr traditionell mit Raketen und Böllern begrüßt. Damit die Feierlichkeiten möglichst unfall- und einsatzfrei verlaufen, möchte die Freiwillige Feuerwehr Werne den …",
+   "source": "Freiwillige Feuerwehr Werne",
+   "published": "2026-12-30T22:23:27Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116730/6418581"
+  },
   {
    "title": "FW Leichlingen: 404 Einsätze - Die Feuerwehr Leichlingen blickt auf das Jahr 2026 zurück",
    "prefix": "",
@@ -119,24 +137,6 @@
    "source": "Polizei Bielefeld",
    "published": "2026-12-30T14:31:24Z",
    "link": "https://www.presseportal.de/blaulicht/pm/12522/6418523"
-  },
-  {
-   "title": "Senden, Münsterstraße/Geschädigter flieht aus Auto - Zeugenhinweise gesucht",
-   "prefix": "POL-COE",
-   "place": "Coesfeld",
-   "teaser": "Unbekannte bedrohten in Senden einen 21-jährigen Mann und zwangen ihn in ihr Fahrzeug. Aus diesem konnte der junge Mann später unverletzt fliehen. Die Polizei sucht nun nach Zeugen, die Tat ereignete sich bereits am Samstag …",
-   "source": "Polizei Coesfeld",
-   "published": "2026-12-30T14:29:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/6006/6418521"
-  },
-  {
-   "title": "Schwerpunkteinsatz zur Bekämpfung der Hauptunfallursachen auf der B1 / B55 - Polizei und THW kontrollieren über 160 Fahrzeuge",
-   "prefix": "POL-SO",
-   "place": "Erwitte/Anröchte",
-   "teaser": "Am heutigen Mittwoch (30. Dezember 2026) führte die Polizei einen großangelegten Schwerpunkteinsatz auf der B1 im Bereich des Autobahnzubringers B55 durch. Ziel der Kontrollaktion war die konsequente Bekämpfung der …",
-   "source": "Kreispolizeibehörde Soest",
-   "published": "2026-12-30T13:48:42Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65855/6418502"
   }
  ]
 }
