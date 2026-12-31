@@ -1,8 +1,53 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-31T18:12:19Z",
+ "checked": "2026-12-31T23:30:20Z",
  "items": [
+  {
+   "title": "261231-2-K/DN/BAB Aktueller Einsatz - Tödlicher Verkehrsunfall bei Titz",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Bei einem schweren Verkehrsunfall am Donnerstagabend (31. Dezember) auf der Bundesautobahn 44 bei Titz ist ein 58 Jahre alter Mann tödlich verletzt worden. Trotz sofort eingeleiteter Reanimationsmaßnahmen starb der Mann noch am …",
+   "source": "Polizei Köln",
+   "published": "2026-12-31T21:53:11Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6418736"
+  },
+  {
+   "title": "Tönisvorst: Raub mit Schusswaffen in Tönisvorst: Zwei Täter flüchtig - Zeugen gesucht",
+   "prefix": "POL-VIE",
+   "place": "Tönisvorst",
+   "teaser": "Am Donnerstag, 31.12.2026 (Silvester) betraten gegen 18:30 Uhr zwei Täter die Innenräume des Spielsalons auf der Vorster Straße in Tönisvorst-St. Tönis. Sie bedrohten den Angestellten mit silbernen Schusswaffen und forderten …",
+   "source": "Kreispolizeibehörde Viersen",
+   "published": "2026-12-31T21:35:47Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65857/6418735"
+  },
+  {
+   "title": "Auto von Straßenbahn erfasst: Pkw-Fahrerin (86) schwer verletzt",
+   "prefix": "POL-BO",
+   "place": "Bochum",
+   "teaser": "Am Donnerstagvormittag (31. Dezember) ist es in Bochum zu einem Verkehrsunfall unter Beteiligung einer Straßenbahn gekommen. Eine Autofahrerin (86, aus Bochum) wurde schwer verletzt. Nach bisherigen Erkenntnissen befuhr die …",
+   "source": "Polizei Bochum",
+   "published": "2026-12-31T21:10:27Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11530/6418733"
+  },
+  {
+   "title": "261231-1-K/LEV Schwere Verkehrsunfälle in Köln und Leverkusen - VU-Team an beiden Unfallorten im Einsatz",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Bei zwei Verkehrsunfällen in Köln und Leverkusen sind in der Nacht zu Donnerstag (31. Dezember) ein 18-jährigerFußgänger aus Köln sowie eine 19-jährige Autofahrerin aus Leverkusen schwer verletzt in Krankenhäuser eingeliefert …",
+   "source": "Polizei Köln",
+   "published": "2026-12-31T19:03:31Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6418728"
+  },
+  {
+   "title": "Silvesterrakete beschädigt Propsteikirche",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Am frühen Silvesterabend gegen 17:30 Uhr haben unbekannte Personen eine Silvesterrakete auf ein Fenster der Propsteikirche in der Gelsenkirchener Altstadt abgefeuert. Die Rakete durchschlug ein Fenster und explodierte im …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2026-12-31T18:39:16Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6418727"
+  },
   {
    "title": "FFW Schwalmtal: Medizinischer Notfall auf einem Wanderweg entlang der Schwalm",
    "prefix": "",
@@ -92,51 +137,6 @@
    "source": "Feuerwehr Erkelenz",
    "published": "2026-12-31T11:55:20Z",
    "link": "https://www.presseportal.de/blaulicht/pm/182714/6418688"
-  },
-  {
-   "title": "Beckum. Einbruch in Schule",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Unbekannte Personen brachen zwischen Dienstag, 29.12.2026, 15.15 Uhr und Mittwoch, 30.12.2026, 10.00 Uhr in eine Schule in der Windmühlenstraße in Beckum ein. Der oder die Täter durchsuchten den Verwaltungstrakt nach Beute. Wer …",
-   "source": "Polizei Warendorf",
-   "published": "2026-12-31T11:21:33Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6418685"
-  },
-  {
-   "title": "Ahlen. Mit Fatbike unterwegs - allerdings unversichert",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Am Mittwoch, 30.21.2026 kontrollierten Polizisten gegen 8.25 Uhr eine Frau auf der Weststraße in Ahlen, die mit einem sogenannten Fatbike fuhr, ohne selbst zu treten. Dieses Zweirad fährt eigenständig bis 25 km/h und wird damit …",
-   "source": "Polizei Warendorf",
-   "published": "2026-12-31T11:20:51Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6418684"
-  },
-  {
-   "title": "Warendorf-Freckenhorst. Unfallbeteiligte war absolut fahruntüchtig",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Am Mittwoch, 30.12.2026 ereignete sich gegen 20.10 Uhr ein Verkehrsunfall auf der Westkirchener Straße in Freckenhorst. Eine 36-jährige Freckenhorsterin befuhr mit ihrem Pkw die Westkirchner Straße in Richtung Everswinkel. In …",
-   "source": "Polizei Warendorf",
-   "published": "2026-12-31T11:20:03Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6418683"
-  },
-  {
-   "title": "Beckum. Schwarzen VW Golf beschädigt und geflüchtet",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Am Mittwoch, 30.12.2026, zwischen 10.30 Uhr und 11.45 Uhr fuhr ein flüchtiger Fahrzeugführer gegen die Beifahrerseite eines schwarzen VW Golfs, der auf dem Parkplatz einer Genossenschaftsbank in der Südstraße in Beckum stand. …",
-   "source": "Polizei Warendorf",
-   "published": "2026-12-31T11:18:58Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6418682"
-  },
-  {
-   "title": "Oelde. An grauem Opel Zafira entlang gefahren und geflüchtet",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Ein unbekannter Fahrzeugführer fuhr zwischen Dienstag, 29.12.2026, 22.30 Uhr und Mittwoch, 30.12.2026, 7.30 Uhr an einem grauen Opel Zafira entlang, der auf einem Parkstreifen in der Ennigerloher Straße in Oelde stand. Hierbei …",
-   "source": "Polizei Warendorf",
-   "published": "2026-12-31T11:18:13Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6418680"
   }
  ]
 }
