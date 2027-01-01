@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2027-01-01T04:00:10Z",
+ "checked": "2027-01-01T12:41:17Z",
  "items": [
   {
-   "title": "270101-1-K/LEV Silvesternacht - Vorläufige Einsatzbilanz der Polizei Köln (Stand: 03:00 Uhr)",
-   "prefix": "POL-K",
-   "place": "Köln",
-   "teaser": "Bis in den frühen Freitagmorgen (1. Januar) war die Polizei Köln in der Silvesternacht 2026/27 mit rund 1000 Polizistinnen und Polizisten für die Sicherheit der Feiernden in Köln und Leverkusen im Einsatz. Bereits weit vor …",
-   "source": "Polizei Köln",
-   "published": "2027-01-01T03:17:40Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6418755"
+   "title": "Bilanz der Polizei Aachen zur Silvesternacht 2026/2027",
+   "prefix": "POL-AC",
+   "place": "StädteRegion Aachen",
+   "teaser": "An Neujahr blickt die Polizei Aachen auf eine einsatzreiche Silvesternacht 2026/2027 zurück. Zwischen dem 31.12.2026, 18 Uhr und dem 01.01.2027, 6 Uhr kam es in der StädteRegion Aachen zu rund 250 Polizeieinsätzen. …",
+   "source": "Polizei Aachen",
+   "published": "2027-01-01T12:02:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11559/6419034"
   },
   {
-   "title": "Jahreswechsel 2026/2027 - Zwei verletzte Polizeibeamte und viele Einsätze (Stand: 01.01.2027, 04:00 Uhr)",
+   "title": "Kevelaer - Wartehäuschen einer Bushaltestelle beschädigt: Zeugen nach vorsätzlicher Brandstiftung gesucht",
+   "prefix": "POL-KLE",
+   "place": "Kevelaer-Wetten",
+   "teaser": "Durch eine 52-jährige Zeugin aus Geldern erhielt die Kreispolizeibehörde Kleve, am Donnerstag (31. Dezember 2026) gegen 17:00 Uhr, Kenntnis von einer vorsätzlichen Brandstiftung. Die Zeugin hatte Rauch im Bereich eines …",
+   "source": "Kreispolizeibehörde Kleve",
+   "published": "2027-01-01T11:57:07Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65849/6419032"
+  },
+  {
+   "title": "Kranenburg - Brand eines abgestellten Pkws: Kripo nimmt Ermittlungen wegen vorsätzlicher Brandstiftung auf",
+   "prefix": "POL-KLE",
+   "place": "Kranenburg",
+   "teaser": "Am Donnerstag (31. Dezember 2026) erhielt die Kreispolizeibehörde Kleve, gegen 22:09 Uhr, Kenntnis über ein brennendes Fahrzeug. Nach Angaben der Bundespolizei war der Pkw (roter Peugeot 107), aufgrund eines Verstoßes gegen das …",
+   "source": "Kreispolizeibehörde Kleve",
+   "published": "2027-01-01T11:55:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65849/6419031"
+  },
+  {
+   "title": "Geldern - Abgestellter Kfz-Anhänger entwendet: Zeugen gesucht",
+   "prefix": "POL-KLE",
+   "place": "Geldern",
+   "teaser": "Im Zeitraum von Donnerstag (24. Dezember 2026), 00:00 Uhr und Mittwoch (30. Dezember 2026), 12:00 Uhr wurde an der Max-Planck-Straße in Geldern ein abgestellter Kfz-Anhänger (Hersteller: UNSINN), mit grauer Abdeckung, entwendet. …",
+   "source": "Kreispolizeibehörde Kleve",
+   "published": "2027-01-01T11:54:27Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65849/6419030"
+  },
+  {
+   "title": "Rheurdt - Bargeld aus Wohnhaus entwendet: Kripo ermittelt und sucht Zeugen",
+   "prefix": "POL-KLE",
+   "place": "Rheurdt-Schaephuysen",
+   "teaser": "Unbekannte Täter verschafften sich am Mittwoch (30. Dezember 2026), zwischen 09:45 Uhr und 10:45 Uhr, Zugang zu einem Wohnhaus. Der oder die Täter beschädigten ein Fenster des Hauses an der Vluyner Straße und …",
+   "source": "Kreispolizeibehörde Kleve",
+   "published": "2027-01-01T11:53:57Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65849/6419029"
+  },
+  {
+   "title": "Goch - Fenster eines Einfamilienhauses aufgehebelt: Täter entwenden Schmuck",
+   "prefix": "POL-KLE",
+   "place": "Goch",
+   "teaser": "Am Dienstag (29. Dezember 2026) kam es zwischen 16:55 Uhr und 18:30 Uhr, am Boeckelter Weg in Goch, zu einem Einbruchsdiebstahl. Unbekannte Täter verschafften sich Zutritt zu einem Privatgrundstück, hebelten ein Fenster des …",
+   "source": "Kreispolizeibehörde Kleve",
+   "published": "2027-01-01T11:53:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65849/6419028"
+  },
+  {
+   "title": "Fußgänger bei Unfall am Bismarckplatz schwer verletzt",
+   "prefix": "POL-MG",
+   "place": "Mönchengladbach",
+   "teaser": "Am Donnerstag, 30. Dezember, gegen 17.30 Uhr ist es am Bismarckplatz zu einem Verkehrsunfall gekommen, bei dem ein 45-jähriger Fußgänger schwer verletzt wurde. Der Mann überquerte unmittelbar vor einem Linienbus, der an …",
+   "source": "Polizei Mönchengladbach",
+   "published": "2027-01-01T11:44:41Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30127/6419021"
+  },
+  {
+   "title": "Raub an der Gartenstraße: Zeugen gesucht",
+   "prefix": "POL-MG",
+   "place": "Mönchengladbach",
+   "teaser": "Die Polizei Mönchengladbach sucht Zeugen für ein Raubdelikt. Am Freitag, 1. Januar, haben drei unbekannte männliche Täter gegen 4 Uhr einem 36-Jährigen das Bargeld aus seinem Portemonnaie geraubt. Auf Höhe der …",
+   "source": "Polizei Mönchengladbach",
+   "published": "2027-01-01T11:42:53Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30127/6419020"
+  },
+  {
+   "title": "Silvester 2026/2027 - Vorläufige Bilanz der Polizei in Nordrhein-Westfalen - Massiver Beschuss mit Pyrotechnik auf Einsatzkräfte",
+   "prefix": "POL-LZPD",
+   "place": "Duisburg",
+   "teaser": "Rund 8.000 Einsatzkräfte der Polizei in Nordrhein-Westfalen sorgten in der Silvesternacht 2026/2027 für die Sicherheit der Bürgerinnen und Bürger. Damit hatte sich die Polizei in diesem Jahr auch auf Versammlungen der Generation …",
+   "source": "Landesamt für Zentrale Polizeiliche Dienste NRW",
+   "published": "2027-01-01T11:39:52Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/67238/6419017"
+  },
+  {
+   "title": "Feuerwerkskörper in Feuerwehrgerätehaus geworfen - Polizei ermittelt und trifft Jugendliche an",
    "prefix": "POL-HA",
    "place": "Hagen",
-   "teaser": "Die Hagener Polizei blickt auf einen Jahreswechsel mit einem erhöhten, aber erwarteten Einsatzaufkommen zurück. Bereits in den frühen Abendstunden befanden sich deshalb zusätzliche Einsatzkräfte der Hagener Polizei und der …",
+   "teaser": "In der Silvesternacht explodierte im Gerätehaus der Wache der Freiwilligen Feuerwehr an der Eckeseyer Straße ein Feuerwerkskörper. Gegen 1.15 Uhr warf eine kleine Gruppe Jugendlicher mehrere pyrotechnische Gegenstände in Richtung …",
    "source": "Polizei Hagen",
-   "published": "2027-01-01T03:00:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6418754"
+   "published": "2027-01-01T11:30:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6419015"
   },
   {
-   "title": "Dachstuhlbrand in der Silvesternacht - mehrere Personen zunächst vermisst",
-   "prefix": "FW-MH",
-   "place": "Mülheim an der Ruhr",
-   "teaser": "In der Silvesternacht wurde die Leitstelle der Feuerwehr Mülheim an der Ruhr am 01.01.2027 gegen 0:20 Uhr durch eine Vielzahl von Notrufen über einen Dachstuhlbrand in der Eppinghofer Straße informiert. Bei Eintreffen …",
-   "source": "Feuerwehr Mülheim an der Ruhr",
-   "published": "2027-01-01T02:53:34Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115880/6418752"
+   "title": "Jahreswechsel 2026/27 - Brennender Weihnachtsbaum sorgt für Großeinsatz der Feuerwehr in Bergisch Gladbach-Hand",
+   "prefix": "FW-GL",
+   "place": "Bergisch Gladbach",
+   "teaser": "Die Silvesternacht stellt Feuerwehr und Rettungsdienst traditionell vor besondere Herausforderungen, die eine sorgfältige Einsatzvorplanung erforderlich machen. Auch zum Jahreswechsel 2026/27 hatte sich die Feuerwehr …",
+   "source": "Feuerwehr Bergisch Gladbach",
+   "published": "2027-01-01T11:27:20Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116240/6419014"
   },
   {
-   "title": "Silvesternacht vergleichsweise ruhig",
-   "prefix": "FW-W",
-   "place": "Wuppertal",
-   "teaser": "Die Silvesternacht ist für die Feuerwehr Wuppertal relativ ruhig verlaufen. Bis auf einen Einsatz an der Liegnitzer Straße (siehe https://www.presseportal.de/blaulicht/pm/115885/6418740) mussten die Einsatzkräfte lediglich …",
-   "source": "Feuerwehr Wuppertal",
-   "published": "2027-01-01T01:45:51Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115885/6418748"
+   "title": "Ruhige Silvesternacht für die Freiwillige Feuerwehr Werne - vier kleinere Brandeinsätze zum Jahreswechsel",
+   "prefix": "FW-WRN",
+   "place": "Werne",
+   "teaser": "Die Freiwillige Feuerwehr Werne blickt auf eine insgesamt ruhige Silvesternacht 2026/2027 zurück. Lediglich vier kleinere Brandeinsätze beschäftigten die Einsatzkräfte des Löschzuges Mitte in den ersten Stunden des neuen Jahres. …",
+   "source": "Freiwillige Feuerwehr Werne",
+   "published": "2027-01-01T11:26:20Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116730/6419013"
   },
   {
-   "title": "Erste Bilanz der Feuerwehr Bochum zum Jahreswechsel 2026/2027",
-   "prefix": "FW-BO",
-   "place": "Bochum",
-   "teaser": "Die Feuerwehr Bochum blickt auf einen silvestertypisch unruhigen Jahreswechsel 2026/2027 zurück. Zahlreiche Einsätze beschäftigten die Einsatzkräfte von Feuerwehr und Rettungsdienst in der Silvesternacht. Erfreulicherweise kam es …",
-   "source": "Feuerwehr Bochum",
-   "published": "2027-01-01T01:37:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115868/6418746"
-  },
-  {
-   "title": "FW-SG: Einsätze in der Silvesternacht 2026/27",
-   "prefix": "FW-SG",
-   "place": "Solingen",
-   "teaser": "Die Berufs- und Freiwillige Feuerwehr Solingen, sowie der Rettungsdienst hatten sich für die Abend- und Nachtstunden für die üblichen Einsätze in Verbindung mit Feuerwerkskörpern vorbereitet. Allerdings kam es …",
-   "source": "Feuerwehr Solingen",
-   "published": "2027-01-01T01:36:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115884/6418744"
-  },
-  {
-   "title": "Wohnungsbrand mit vier leicht verletzten Personen in Recklinghausen-Ost",
-   "prefix": "FW-RE",
-   "place": "Recklinghausen",
-   "teaser": "Die Feuerwehr Recklinghausen wurde am späten Silvesterabend (31. Dezember 2026) um 23:45 Uhr zu einem Wohnungsbrand in einem Mehrfamilienhaus in der Gleiwitzer Straße im Stadtteil Recklinghausen-Ost alarmiert. Bei Eintreffen …",
-   "source": "Feuerwehr Recklinghausen",
-   "published": "2027-01-01T01:22:25Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/119285/6418741"
-  },
-  {
-   "title": "Wohnung bei Brand verwüstet",
-   "prefix": "FW-W",
-   "place": "Wuppertal",
-   "teaser": "Eine Wohnung in einem Mehrfamilienhaus im Stadtteil Wichlinghausen ist bei einem Brand kurz vor den Jahreswechsel stark beschädigt worden. Sie ist bis auf Weiteres nicht bewohnbar. Die Feuerwehr wurde um 23:20 zur Liegnitzer …",
-   "source": "Feuerwehr Wuppertal",
-   "published": "2027-01-01T01:14:56Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115885/6418740"
-  },
-  {
-   "title": "261231-2-K/DN/BAB Aktueller Einsatz - Tödlicher Verkehrsunfall bei Titz",
+   "title": "270101-2-K/LEV Silvesternacht - Aktualisierte Einsatzzahlen der Polizei Köln",
    "prefix": "POL-K",
    "place": "Köln",
-   "teaser": "Bei einem schweren Verkehrsunfall am Donnerstagabend (31. Dezember) auf der Bundesautobahn 44 bei Titz ist ein 58 Jahre alter Mann tödlich verletzt worden. Trotz sofort eingeleiteter Reanimationsmaßnahmen starb der Mann noch am …",
+   "teaser": "Nachtrag zur Pressemeldung https://www.presseportal.de/blaulicht/pm/12415/6418755 Nach der ersten vorläufigen Bilanz zur Silvesternacht liegen der Polizei Köln inzwischen aktualisierte Einsatzzahlen vor. Demnach nahmen Einsatzkräfte …",
    "source": "Polizei Köln",
-   "published": "2026-12-31T21:53:11Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6418736"
+   "published": "2027-01-01T11:17:44Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6419011"
   },
   {
-   "title": "Tönisvorst: Raub mit Schusswaffen in Tönisvorst: Zwei Täter flüchtig - Zeugen gesucht",
-   "prefix": "POL-VIE",
-   "place": "Tönisvorst",
-   "teaser": "Am Donnerstag, 31.12.2026 (Silvester) betraten gegen 18:30 Uhr zwei Täter die Innenräume des Spielsalons auf der Vorster Straße in Tönisvorst-St. Tönis. Sie bedrohten den Angestellten mit silbernen Schusswaffen und forderten …",
-   "source": "Kreispolizeibehörde Viersen",
-   "published": "2026-12-31T21:35:47Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65857/6418735"
+   "title": "15 Einsätze rund um den Jahreswechsel - nur wenige Kleinbrände",
+   "prefix": "FW-DT",
+   "place": "Detmold",
+   "teaser": "Insgesamt 15 Einsätze hatte die Feuerwehr Detmold im Zeitraum vom Silvestervormittag bis in die frühen Morgenstunden des Neujahrstages abzuarbeiten. Nur ein geringer Teil der Einsätze stand im Zusammenhang mit den …",
+   "source": "Feuerwehr Detmold",
+   "published": "2027-01-01T11:14:26Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116239/6419008"
   },
   {
-   "title": "Auto von Straßenbahn erfasst: Pkw-Fahrerin (86) schwer verletzt",
-   "prefix": "POL-BO",
-   "place": "Bochum",
-   "teaser": "Am Donnerstagvormittag (31. Dezember) ist es in Bochum zu einem Verkehrsunfall unter Beteiligung einer Straßenbahn gekommen. Eine Autofahrerin (86, aus Bochum) wurde schwer verletzt. Nach bisherigen Erkenntnissen befuhr die …",
-   "source": "Polizei Bochum",
-   "published": "2026-12-31T21:10:27Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11530/6418733"
-  },
-  {
-   "title": "261231-1-K/LEV Schwere Verkehrsunfälle in Köln und Leverkusen - VU-Team an beiden Unfallorten im Einsatz",
-   "prefix": "POL-K",
-   "place": "Köln",
-   "teaser": "Bei zwei Verkehrsunfällen in Köln und Leverkusen sind in der Nacht zu Donnerstag (31. Dezember) ein 18-jährigerFußgänger aus Köln sowie eine 19-jährige Autofahrerin aus Leverkusen schwer verletzt in Krankenhäuser eingeliefert …",
-   "source": "Polizei Köln",
-   "published": "2026-12-31T19:03:31Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12415/6418728"
-  },
-  {
-   "title": "Silvesterrakete beschädigt Propsteikirche",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Am frühen Silvesterabend gegen 17:30 Uhr haben unbekannte Personen eine Silvesterrakete auf ein Fenster der Propsteikirche in der Gelsenkirchener Altstadt abgefeuert. Die Rakete durchschlug ein Fenster und explodierte im …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2026-12-31T18:39:16Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6418727"
-  },
-  {
-   "title": "FFW Schwalmtal: Medizinischer Notfall auf einem Wanderweg entlang der Schwalm",
-   "prefix": "",
-   "place": "Schwalmtal",
-   "teaser": "Am heutigen Donnerstagvormittag, dem 31. Dezember 2026, wurden der Löschzug Waldniel und der Leitungsdienst der Feuerwehr Schwalmtal um 10:05 Uhr mit dem Einsatzstichwort \"TH1 - Person in Notlage\" in den Ortsteil Lüttelforst …",
-   "source": "FFW Gemeinde Schwalmtal",
-   "published": "2026-12-31T16:16:50Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/170081/6418720"
-  },
-  {
-   "title": "Wetter - Bäume beschäftigen die Feuerwehr vor Silvester",
+   "title": "Ruhige Silvesternacht - Künstlicher Nebel löst Einsatz kurz nach Mitternacht aus - Mehrere Kleineinsätze in den letzten Tagen",
    "prefix": "FW-EN",
-   "place": "Wetter (Ruhr)",
-   "teaser": "Die Löscheinheit Grundschöttel wurde am Mittwoch, 30.12.2026, um 05:59 Uhr zu einem umgestürzten Baum auf einer Telefonleitung in der Straße Horstbecke alarmiert. Durch die ehrenamtlichen Einsatzkräfte wurde zunächst die …",
-   "source": "Feuerwehr Wetter (Ruhr)",
-   "published": "2026-12-31T16:09:47Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/69783/6418719"
+   "place": "Herdecke",
+   "teaser": "Der Jahreswechsel verlief für die Feuerwehr Herdecke in der Nacht vergleichsweise ruhig. Der erste und einzige Einsatz der Silvesternacht wurde um 0:13 Uhr gemeldet. Zuvor gab es jedoch mehrere Kleineinsätze. Ein Sicherheitsdienst …",
+   "source": "Feuerwehr Herdecke",
+   "published": "2027-01-01T11:09:44Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69790/6419004"
   }
  ]
 }
