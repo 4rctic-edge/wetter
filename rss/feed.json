@@ -1,8 +1,80 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2026-12-31T23:30:20Z",
+ "checked": "2027-01-01T04:00:10Z",
  "items": [
+  {
+   "title": "270101-1-K/LEV Silvesternacht - Vorläufige Einsatzbilanz der Polizei Köln (Stand: 03:00 Uhr)",
+   "prefix": "POL-K",
+   "place": "Köln",
+   "teaser": "Bis in den frühen Freitagmorgen (1. Januar) war die Polizei Köln in der Silvesternacht 2026/27 mit rund 1000 Polizistinnen und Polizisten für die Sicherheit der Feiernden in Köln und Leverkusen im Einsatz. Bereits weit vor …",
+   "source": "Polizei Köln",
+   "published": "2027-01-01T03:17:40Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12415/6418755"
+  },
+  {
+   "title": "Jahreswechsel 2026/2027 - Zwei verletzte Polizeibeamte und viele Einsätze (Stand: 01.01.2027, 04:00 Uhr)",
+   "prefix": "POL-HA",
+   "place": "Hagen",
+   "teaser": "Die Hagener Polizei blickt auf einen Jahreswechsel mit einem erhöhten, aber erwarteten Einsatzaufkommen zurück. Bereits in den frühen Abendstunden befanden sich deshalb zusätzliche Einsatzkräfte der Hagener Polizei und der …",
+   "source": "Polizei Hagen",
+   "published": "2027-01-01T03:00:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6418754"
+  },
+  {
+   "title": "Dachstuhlbrand in der Silvesternacht - mehrere Personen zunächst vermisst",
+   "prefix": "FW-MH",
+   "place": "Mülheim an der Ruhr",
+   "teaser": "In der Silvesternacht wurde die Leitstelle der Feuerwehr Mülheim an der Ruhr am 01.01.2027 gegen 0:20 Uhr durch eine Vielzahl von Notrufen über einen Dachstuhlbrand in der Eppinghofer Straße informiert. Bei Eintreffen …",
+   "source": "Feuerwehr Mülheim an der Ruhr",
+   "published": "2027-01-01T02:53:34Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115880/6418752"
+  },
+  {
+   "title": "Silvesternacht vergleichsweise ruhig",
+   "prefix": "FW-W",
+   "place": "Wuppertal",
+   "teaser": "Die Silvesternacht ist für die Feuerwehr Wuppertal relativ ruhig verlaufen. Bis auf einen Einsatz an der Liegnitzer Straße (siehe https://www.presseportal.de/blaulicht/pm/115885/6418740) mussten die Einsatzkräfte lediglich …",
+   "source": "Feuerwehr Wuppertal",
+   "published": "2027-01-01T01:45:51Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6418748"
+  },
+  {
+   "title": "Erste Bilanz der Feuerwehr Bochum zum Jahreswechsel 2026/2027",
+   "prefix": "FW-BO",
+   "place": "Bochum",
+   "teaser": "Die Feuerwehr Bochum blickt auf einen silvestertypisch unruhigen Jahreswechsel 2026/2027 zurück. Zahlreiche Einsätze beschäftigten die Einsatzkräfte von Feuerwehr und Rettungsdienst in der Silvesternacht. Erfreulicherweise kam es …",
+   "source": "Feuerwehr Bochum",
+   "published": "2027-01-01T01:37:09Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115868/6418746"
+  },
+  {
+   "title": "FW-SG: Einsätze in der Silvesternacht 2026/27",
+   "prefix": "FW-SG",
+   "place": "Solingen",
+   "teaser": "Die Berufs- und Freiwillige Feuerwehr Solingen, sowie der Rettungsdienst hatten sich für die Abend- und Nachtstunden für die üblichen Einsätze in Verbindung mit Feuerwerkskörpern vorbereitet. Allerdings kam es …",
+   "source": "Feuerwehr Solingen",
+   "published": "2027-01-01T01:36:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115884/6418744"
+  },
+  {
+   "title": "Wohnungsbrand mit vier leicht verletzten Personen in Recklinghausen-Ost",
+   "prefix": "FW-RE",
+   "place": "Recklinghausen",
+   "teaser": "Die Feuerwehr Recklinghausen wurde am späten Silvesterabend (31. Dezember 2026) um 23:45 Uhr zu einem Wohnungsbrand in einem Mehrfamilienhaus in der Gleiwitzer Straße im Stadtteil Recklinghausen-Ost alarmiert. Bei Eintreffen …",
+   "source": "Feuerwehr Recklinghausen",
+   "published": "2027-01-01T01:22:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/119285/6418741"
+  },
+  {
+   "title": "Wohnung bei Brand verwüstet",
+   "prefix": "FW-W",
+   "place": "Wuppertal",
+   "teaser": "Eine Wohnung in einem Mehrfamilienhaus im Stadtteil Wichlinghausen ist bei einem Brand kurz vor den Jahreswechsel stark beschädigt worden. Sie ist bis auf Weiteres nicht bewohnbar. Die Feuerwehr wurde um 23:20 zur Liegnitzer …",
+   "source": "Feuerwehr Wuppertal",
+   "published": "2027-01-01T01:14:56Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115885/6418740"
+  },
   {
    "title": "261231-2-K/DN/BAB Aktueller Einsatz - Tödlicher Verkehrsunfall bei Titz",
    "prefix": "POL-K",
@@ -65,78 +137,6 @@
    "source": "Feuerwehr Wetter (Ruhr)",
    "published": "2026-12-31T16:09:47Z",
    "link": "https://www.presseportal.de/blaulicht/pm/69783/6418719"
-  },
-  {
-   "title": "2. Nachtrag zu: Gemeinsame Presseerklärung der Staatsanwaltschaft Bielefeld und der Polizei Bielefeld zu einem versuchten Tötungsdelikt in Stieghorst",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "KK / Bielefeld / Stieghorst - Nach einem erneuten Zeugenaufruf am 29.12.2026 zu der bestehenden Öffentlichkeitsfahndung wegen einem versuchten Tötungsdelikt in Bielefeld Stieghorst führte ein Hinweis am gestrigen Tag, …",
-   "source": "Polizei Bielefeld",
-   "published": "2026-12-31T15:04:23Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6418710"
-  },
-  {
-   "title": "FFW Bornheim: Wohnungsbrand in Bornheim-Brenig - Person und Katze aus Gebäude gerettet",
-   "prefix": "",
-   "place": "Bornheim",
-   "teaser": "Am Silvestermorgen, dem 31. Dezember 2026, wurde die Feuerwehr Bornheim um 10:03 Uhr mit dem Einsatzstichwort \"B3-M - Gebäudebrand, Menschenleben in Gefahr\" zu einem Wohngebäude auf der Breite Straße in Bornheim-Brenig alarmiert. …",
-   "source": "Freiwillige Feuerwehr Bornheim",
-   "published": "2026-12-31T14:55:49Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/183214/6418708"
-  },
-  {
-   "title": "Öffentlichkeitsfahndung nach vermisster 15-jähriger Jugendlicher aus Wohngruppe in Versmold",
-   "prefix": "POL-GT",
-   "place": "Gütersloh",
-   "teaser": "Versmold (HL) - Seit den Abendstunden des 30.12.2026 wird eine 15-jährige Jugendliche aus einer Wohngruppe in Versmold vermisst. Die Vermisste hat ebenfalls Bezüge nach Höxter, aber auch nach Niedersachsen und Hessen. Weitere …",
-   "source": "Polizei Gütersloh",
-   "published": "2026-12-31T14:33:13Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/23127/6418707"
-  },
-  {
-   "title": "Gemeinsame Pressemitteilung von Staatsanwaltschaft Aachen und Polizei Aachen nach versuchtem Tötungsdelikt in Geilenkirchen",
-   "prefix": "POL-AC",
-   "place": "Kreis Heinsberg/ Geilenkirchen/ Aachen",
-   "teaser": "In der Nacht zum 31.12.26 ist es in Geilenkirchen gegen 01:15 Uhr zu zwei Bränden an Gebäuden in der Straße \"Am Forsthaus\" gekommen. Betroffen waren ein Lagergebäude und ein Einfamilienhaus. Bei den …",
-   "source": "Polizei Aachen",
-   "published": "2026-12-31T14:16:48Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11559/6418705"
-  },
-  {
-   "title": "FW Meerbusch: Feuerwehr Meerbusch gut vorbereitet für Silvesternacht",
-   "prefix": "",
-   "place": "Meerbusch",
-   "teaser": "Während zahlreiche Bürgerinnen und Bürger in Meerbusch den Jahreswechsel feiern, bereitet sich die Feuerwehr Meerbusch auf die Silvesternacht vor. Neben der hauptamtlichen Wache stellen auch alle sieben ehrenamtlichen Einheiten …",
-   "source": "Feuerwehr Meerbusch",
-   "published": "2026-12-31T12:33:27Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116674/6418693"
-  },
-  {
-   "title": "Gartenhüttenbrand greift auf Wohnhaus über - Feuerwehr verhindert größere Brandausbreitung",
-   "prefix": "FW-OE",
-   "place": "Lennestadt",
-   "teaser": "Am Silvestermorgen wurde die Feuerwehr Lennestadt zu einem gemeldeten Gartenhüttenbrand in die Ortschaft Kirchveischede alarmiert. Die Bewohner waren durch laute, vom Brand verursachte Geräusche aus dem Schlaf gerissen worden …",
-   "source": "Feuerwehr Lennestadt",
-   "published": "2026-12-31T12:20:35Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/118009/6418691"
-  },
-  {
-   "title": "Brennt Transportanlage bei der Avangard Malz AG",
-   "prefix": "FW-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Die Feuerwehr und der Rettungsdienst der Stadt Gelsenkirchen sind gegen 09:13 Uhr wegen einem bestätigten Feuer zu der Firma Avangard Malz AG ausgerückt. Schon während der Anfahrt wurde durch die anrückenden Einsatzkräfte, …",
-   "source": "Feuerwehr Gelsenkirchen",
-   "published": "2026-12-31T12:00:21Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116260/6418690"
-  },
-  {
-   "title": "FW-Erkelenz: Schwelbrand im Sicherungskasten",
-   "prefix": "",
-   "place": "Erkelenz",
-   "teaser": "eingesetzte Einheiten: Leitungsdienst (A-Dienst), Einsatzführungsdienst (E-Dienst), Hauptamtliche Wache, LE Erkelenz-Mitte, LE Borschemich-Keyenberg-Kuckum, LE Venrath, LE Golkrath-Matzerath, LE Schwanenberg Feuerwehrkräfte …",
-   "source": "Feuerwehr Erkelenz",
-   "published": "2026-12-31T11:55:20Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/182714/6418688"
   }
  ]
 }
