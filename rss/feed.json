@@ -1,8 +1,107 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2027-01-02T14:59:24Z",
+ "checked": "2027-01-02T19:52:18Z",
  "items": [
+  {
+   "title": "75-Jährige Seniorin aus Neuss vermisst - Polizei bittet um Mithilfe",
+   "prefix": "POL-NE",
+   "place": "Neuss-Stadionviertel",
+   "teaser": "Seit Samstagmittag (02.01), gegen 13:00 Uhr, ist die 75-Jährige Neusserin Trudi K. vermisst. Sie war zur stationären Behandlung in einem Krankenhaus untergebracht. Gegen 13:00 Uhr verließ sie das Krankenhaus …",
+   "source": "Kreispolizeibehörde Rhein-Kreis Neuss",
+   "published": "2027-01-02T19:07:36Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65851/6419313"
+  },
+  {
+   "title": "Kreis Coesfeld/Überwiegend friedlicher Jahreswechsel - Polizei zieht positive Bilanz",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Der Jahreswechsel 2026/2027 ist im Kreis Coesfeld aus polizeilicher Sicht insgesamt ruhig und überwiegend friedlich verlaufen. In der Zeit zwischen 18.00 Uhr und 06.00 Uhr rückten die Einsatzkräfte kreisweit zu insgesamt 62 …",
+   "source": "Polizei Coesfeld",
+   "published": "2027-01-02T17:36:11Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6419304"
+  },
+  {
+   "title": "Senden, Am Schlosspark/Einbruch in Einfamilienhaus",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "In ein Einfamilienhaus am Schlosspark brachen Unbekannte im Zeitraum von Mittwoch (30.12.), 12:00 Uhr bis Samstag (02.01.), 11:00 Uhr ein. Sie hebelten ein Gartentor sowie eine Terrassentür auf und beschädigten eine weitere. Das …",
+   "source": "Polizei Coesfeld",
+   "published": "2027-01-02T17:12:02Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6419296"
+  },
+  {
+   "title": "Olfen, Zur Geest/Streit um Feuerwerk - Polizeibeamte stellen Schreckschusswaffe sicher",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Offenbar, weil sie sich durch das Feuerwerk einer Gruppe Jugendlicher und junger Erwachsener gestört fühlte, schoss eine 29-jährige Olfenerin mit einer Schreckschusswaffe in die Luft und richtete diese anschließend auf die …",
+   "source": "Polizei Coesfeld",
+   "published": "2027-01-02T16:59:05Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6419290"
+  },
+  {
+   "title": "Nottuln, Stockum/Einbrecher flüchten ohne Beute",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Bislang unbekannte Täter brachen in der Silvesternacht in ein Einfamilienhaus in der Nottulner Bauerschaft Stockum ein. Zwischen Donnerstag (31.12.), 17:00 Uhr und Freitag (01.01.), 09:00 Uhr hebelten sie eine Tür auf, entwendeten …",
+   "source": "Polizei Coesfeld",
+   "published": "2027-01-02T16:41:37Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6419287"
+  },
+  {
+   "title": "Nordkirchen, Bergstraße/Autofahrer mit weißen Kleinwagen drängt Radfahrerin ab",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Eine 16-jährige Nordkirchenerin war am Mittwoch (30.12.) gegen 23:00 Uhr mit ihrem Fahrrad auf der Bergstraße unterwegs. Etwa in Höhe des Friedhofs fuhr ein weißer Kleinwagen langsam neben die Geschädigte und drängte sie an …",
+   "source": "Polizei Coesfeld",
+   "published": "2027-01-02T16:35:12Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6419284"
+  },
+  {
+   "title": "Lüdinghausen, Messkornweg/Briefkasten durch Böller beschädigt",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Durch einen Knall geweckt wurde ein 69-jährger Lüdinghausener in seiner Wohnung am Messkornweg am Samstagmorgen (02.01.) gegen 06:00 Uhr. Als er vor die Tür des Mehrfamilienhauses trat, bemerkte er Flammen in einem Briefkasten …",
+   "source": "Polizei Coesfeld",
+   "published": "2027-01-02T16:23:43Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6419282"
+  },
+  {
+   "title": "Lüdinghausen, Hinterm Hagen/Garage gerät in Brand",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Eine an ein Wohnhaus grenzende Garage geriet am Neujahrsmorgen (01.01.) gegen 02:45 Uhr an der Straße Hinterm Hagen in Lüdinghausen in Brand. Die Feuerwehr löschte den Brand, ohne, dass dieser auf das Wohnhaus übergriff. Es …",
+   "source": "Polizei Coesfeld",
+   "published": "2027-01-02T16:11:26Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6419281"
+  },
+  {
+   "title": "3. Nachtrag zu: Gemeinsame Presseerklärung der Staatsanwaltschaft Bielefeld und der Polizei Bielefeld zu einem versuchten Tötungsdelikt in Stieghorst",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "KK / Bielefeld-Stieghorst / Niederlande / Frankreich - Die am 16.12.2026 veranlasste Öffentlichkeitsfahndung nach den beiden flüchtigen Tatverdächtigen wird beendet. Beide Tatverdächtigen konnten festgenommen werden. Nachdem …",
+   "source": "Polizei Bielefeld",
+   "published": "2027-01-02T16:08:12Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6419280"
+  },
+  {
+   "title": "Dülmen, Brokweg/Einbrecher hebeln Terrassentür auf",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Bislang unbekannte Täter brachen im Zeitraum von Montag (28.12.), 07:00 Uhr bis Donnerstag (31.12.), 10:15 Uhr in ein Einfamilienhaus am Brokweg in Dülmen ein. Sie hebelten eine Terrassentür auf, durchsuchten das Haus nach …",
+   "source": "Polizei Coesfeld",
+   "published": "2027-01-02T15:54:29Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6419279"
+  },
+  {
+   "title": "Dülmen, Borkenbergestraße, Forstweg/Unbekannte beschädigen Zigarettenautomaten",
+   "prefix": "POL-COE",
+   "place": "Coesfeld",
+   "teaser": "Zwei Unbekannte versuchten offenbar am Samstagmorgen (02.01.2027), einen Zigarettenautomaten an der Bprkenbergestraße Ecke Forstweg zu sprengen. Mehrere Zeugen hörten gegen 05:30 Uhr laute Knallgeräusche. Zwei Personen machten …",
+   "source": "Polizei Coesfeld",
+   "published": "2027-01-02T15:32:09Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/6006/6419277"
+  },
   {
    "title": "FW Rösrath: Rauchmelder verhindern Schlimmeres: Drei Brandeinsätze zum Jahreswechsel",
    "prefix": "",
@@ -38,105 +137,6 @@
    "source": "Polizeipräsidium Hamm",
    "published": "2027-01-02T11:28:25Z",
    "link": "https://www.presseportal.de/blaulicht/pm/65844/6419244"
-  },
-  {
-   "title": "FW Beverungen: Tannenbaumsammlung der Jugendfeuerwehr in Herstelle am 16. Januar",
-   "prefix": "",
-   "place": "Beverungen",
-   "teaser": "Die Jugendfeuerwehr Herstelle sammelt am Samstag, dem 16. Januar 2027, die ausgedienten Weihnachtsbäume in Herstelle ein. Die Sammlung beginnt um 13:00 Uhr. Wie in den vergangenen Jahren werden die Tannenbäume direkt an den …",
-   "source": "Feuerwehr Beverungen",
-   "published": "2027-01-02T11:00:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/169083/6419238"
-  },
-  {
-   "title": "FW Kranenburg: Abgestelltes Auto brennt am \"Tennisschläger\" aus",
-   "prefix": "",
-   "place": "Kranenburg",
-   "teaser": "Als die ersten Feuerwehrleute am Silvesterabend den \"Tennisschläger\" in Kranenburg erreichten, schlugen die Flammen bereits weit über das Dach eines Kleinwagens hinaus. Das an der B 504 abgestellte Auto stand in Vollbrand. …",
-   "source": "Freiwillige Feuerwehr Kranenburg",
-   "published": "2027-01-02T10:13:44Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/145404/6419230"
-  },
-  {
-   "title": "BAB 44 RF Kassel zwischen Lichtenau und Marsberg - Sattelzugmaschine kollidiert auf der Brücke Apfelbaumgrund mit der Leitplanke",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "(PL/MS) Am Samstag, den 02.01.2027, gegen 04:35 Uhr, ereignete sich auf der BAB 44 bei Betriebskilometer 60,300 in Fahrtrichtung Kassel ein Unfall mit einem beteiligten Fahrzeug. Eine polnische Sattelzugmaschine mit Auflieger kam …",
-   "source": "Polizei Bielefeld",
-   "published": "2027-01-02T09:32:12Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6419218"
-  },
-  {
-   "title": "Brandserie in Horst",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Unbekannte setzten am 01.01.2027 gegen 23:00 Uhr eine Gartenlaube an der Harthorststr. in GE-Horst, Stadtgrenze zu Essen, in Brand. Da es sich um ein Brandereignis im Rahmen einer Serie an dieser Örtlichkeit handelt, bittet …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2027-01-02T09:08:39Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6419214"
-  },
-  {
-   "title": "Schneefall lässt Bäume umstürzen - Straßensperrungen in den Netphener und Wittgensteiner Höhenlagen - #polsiwi",
-   "prefix": "POL-SI",
-   "place": "Kreisgebiet Siegen-Wittgenstein",
-   "teaser": "Am Neujahrsnachmittag ist der Winter in Siegen-Wittgenstein eingezogen und hat für Verkehrsbeeinträchtigungen gesorgt. Durch anhaltenden Schneefall stürzten am Samstagmorgen (02.01.2026) zahlreiche Bäume …",
-   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
-   "published": "2027-01-02T09:01:25Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65854/6419213"
-  },
-  {
-   "title": "FW Leichlingen: Unruhiger Neujahrstag - Sechs Einsätze zum Jahresauftakt",
-   "prefix": "",
-   "place": "Leichlingen",
-   "teaser": "Mit insgesamt 406 Einsätzen ging für uns das Jahr 2026 zu Ende. Die letzte Alarmierung des Jahres erreichte die Löschzüge 1, 2 und 3 an Silvester um 17:24 Uhr. Auf einer Brücke an der Marktstraße befand sich eine Person in …",
-   "source": "Feuerwehr Leichlingen",
-   "published": "2027-01-02T08:58:46Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/175364/6419211"
-  },
-  {
-   "title": "Mutwillig beschädigte Ampelanlage",
-   "prefix": "POL-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Am 01.01.2027 wurde gegen 12:00 Uhr bekannt, dass die Lichtzeichensignalanlage an der Einmündung Polsumer Str. / Am Freistuhl in GE-Hassel vermutlich in der Silvesternacht stark beschädigt wurde. Zwei Signalgeber der …",
-   "source": "Polizei Gelsenkirchen",
-   "published": "2027-01-02T07:52:00Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/51056/6419202"
-  },
-  {
-   "title": "Verkehrsunfall mit leicht verletztem Fahrradfahrer",
-   "prefix": "POL-SO",
-   "place": "Lippstadt",
-   "teaser": "Am Freitag, den 01.01.2027 gegen 17:05 Uhr, beabsichtigte ein 14-Jähriger aus Lippstadt die Lippestraße mit seinem Fahrrad mithilfe einer Fußgängerquerungshilfe zu kreuzen. Zur selben Zeit befuhr ein 66-Jähriger Detmolder die …",
-   "source": "Kreispolizeibehörde Soest",
-   "published": "2027-01-02T07:37:35Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65855/6419197"
-  },
-  {
-   "title": "Drensteinfurt. Zwei Verletzte durch Pyrotechnik",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Am Neujahrstag wurde der Polizei eine Körperverletzung in Drensteinfurt vom 1.1.2027, gegen 0.15 Uhr in der Mühlenstraße, Höhe Kirchplatz bekannt. Ein 17-jähriger Drensteinfurter wurde von einer Feuerwerksrakete getroffen und …",
-   "source": "Polizei Warendorf",
-   "published": "2027-01-02T07:32:30Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6419195"
-  },
-  {
-   "title": "Ahlen. Zigarettenautomaten gesprengt",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Unbekannte Personen sprengten zwischen Donnerstag, 31.12.2026, 0.00 Uhr und Freitag, 1.1.2027, 22.50 Uhr einen Zigarettenautomaten auf der Hellstraße in Ahlen. Zeugen, die Angaben zu Tatverdächtigen und/oder der Tat machen …",
-   "source": "Polizei Warendorf",
-   "published": "2027-01-02T07:29:44Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6419185"
-  },
-  {
-   "title": "Ahlen. Mann setzte Müllcontainer in Brand",
-   "prefix": "POL-WAF",
-   "place": "Warendorf",
-   "teaser": "Am Freitag, 1.1.2026, gegen 22.05 Uhr setzte ein 30-jähriger Wohnungsloser einen Müllcontainer auf der Molktestraße in Ahlen in Brand. Kräfte der Feuerwehr löschten das Feuer. Polizisten leiteten ein Ermittlungsverfahren gegen …",
-   "source": "Polizei Warendorf",
-   "published": "2027-01-02T07:28:57Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/52656/6419184"
   }
  ]
 }
