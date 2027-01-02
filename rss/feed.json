@@ -1,8 +1,17 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2027-01-01T20:29:10Z",
+ "checked": "2027-01-02T01:26:07Z",
  "items": [
+  {
+   "title": "56-jähriger nach Unfall schwer verletzt - Verursacher flüchtet",
+   "prefix": "POL-HAM",
+   "place": "Hamm(Werries)",
+   "teaser": "Durch den Zusammenstoß mit einem Pkw zog sich ein 56-jähriger E-Scooter-Fahrer am Neujahrstag schwere Verletzungen zu. Der 56-jährige Mann aus Hamm befuhr gegen 19.25 Uhr die Ludwig-Teleky-Straße in westliche Richtung. …",
+   "source": "Polizeipräsidium Hamm",
+   "published": "2027-01-02T00:20:22Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65844/6419141"
+  },
   {
    "title": "Fußgängerin erlag ihren Verletzungen",
    "prefix": "POL-EU",
@@ -128,15 +137,6 @@
    "source": "Polizei Mettmann",
    "published": "2027-01-01T13:45:39Z",
    "link": "https://www.presseportal.de/blaulicht/pm/43777/6419078"
-  },
-  {
-   "title": "Rhein.-Berg. Kreis - Einsatzbilanz der Polizei Rhein-Berg zum Jahreswechsel 2026 / 2027",
-   "prefix": "POL-RBK",
-   "place": "Rheinisch-Bergischer Kreis",
-   "teaser": "Der Jahreswechsel 2026/2027 verlief für die Polizei im Rheinisch-Bergischen Kreis weitestgehend ruhig. Die Einsatzbelastung zwischen 18:00 Uhr und 06:00 Uhr ist mit insgesamt 79 Einsätzen im Vergleich zum Vorjahr …",
-   "source": "Polizei Rheinisch-Bergischer Kreis",
-   "published": "2027-01-01T13:35:38Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/62459/6419072"
   }
  ]
 }
