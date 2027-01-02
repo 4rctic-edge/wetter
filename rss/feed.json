@@ -1,8 +1,125 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2027-01-02T01:26:07Z",
+ "checked": "2027-01-02T07:57:38Z",
  "items": [
+  {
+   "title": "Einbruch in Wohnhaus",
+   "prefix": "POL-HSK",
+   "place": "Arnsberg",
+   "teaser": "Ne Am 01.01.2027, gegen 14:20 Uhr, meldet ein Nachbar einen Einbruch in ein leerstehendes Einfamilienhaus. Aufgrund der Weitläufigkeit des Grundstücks ist es schwer einsehbar. Unbekannte Täter gelangten demnach über ein Fenster …",
+   "source": "Kreispolizeibehörde Hochsauerlandkreis",
+   "published": "2027-01-02T07:23:00Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65847/6419181"
+  },
+  {
+   "title": "Verkehrsunfall Personenschaden",
+   "prefix": "POL-HSK",
+   "place": "Schmallenberg",
+   "teaser": "Der 55jährige Fahrzeugführerin aus Lennestadt befuhr die B236 aus Fleckenberg kommend in Fahrtrichtung Schmallenberg. Aufgrund der Witterungsverhältnisse geriet er ins Schleudern und kollidierte mit der Leitplanke der …",
+   "source": "Kreispolizeibehörde Hochsauerlandkreis",
+   "published": "2027-01-02T07:14:41Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65847/6419179"
+  },
+  {
+   "title": "Verkehrsunfall mit Personenschaden",
+   "prefix": "POL-HSK",
+   "place": "Brilon",
+   "teaser": "Hoppecke - Am 01.01.2027, gegen 20 Uhr, befuhr eine 18jährige Fahrzeugführerin aus Lippstadt die L870 aus Hoppecke kommend in Fahrtrichtung Brilon und kam witterungsbedingt in einer Linkskurve nach rechts von der Fahrbahn ab. Das …",
+   "source": "Kreispolizeibehörde Hochsauerlandkreis",
+   "published": "2027-01-02T07:10:44Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65847/6419178"
+  },
+  {
+   "title": "Gefährliche Körperverletzung",
+   "prefix": "POL-HSK",
+   "place": "Arnsberg",
+   "teaser": "Neheim - Der 20jährige, männliche und die 20jährige, weibliche Geschädigte befanden sich am 01.01.2027, gegen 21:12 Uhr, im Bereich des Busbahnhofs, als sie unvermittelt mit Feuerwerkskörper beschossen wurden. Durch einen …",
+   "source": "Kreispolizeibehörde Hochsauerlandkreis",
+   "published": "2027-01-02T06:55:07Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65847/6419172"
+  },
+  {
+   "title": "Polizei beschlagnahmt Schreckschusswaffe und Springmesser in Wehringhausen",
+   "prefix": "POL-HA",
+   "place": "Hagen",
+   "teaser": "Am Freitag (01.01.2027, 08:50 Uhr) beschlagnahmte die Polizei bei einem Einsatz wegen einer mutmaßlichen Körperverletzung in Hagen-Wehringhausen zwei Waffen. Gegen 08:30 Uhr rief man die Polizei in die Moltkestraße. Zuvor soll es in …",
+   "source": "Polizei Hagen",
+   "published": "2027-01-02T06:05:31Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6419166"
+  },
+  {
+   "title": "Brand auf Fabrikgelände",
+   "prefix": "FW-MG",
+   "place": "Mönchengladbach-Schmölderpark, 01.01.2026, 23:43 Uhr, Mittelstraße",
+   "teaser": "Gestern Abend wurde die Feuerwehr zum Brand an einem Fabrikgebäude alarmiert. Beim Eintreffen der Feuerwehr bestätigte sich dies. Glücklicherweise befanden sich keine …",
+   "source": "Feuerwehr Mönchengladbach",
+   "published": "2027-01-02T06:01:09Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/115879/6419165"
+  },
+  {
+   "title": "Zwei Einsätze für die Feuerwehr Ennepetal",
+   "prefix": "FW-EN",
+   "place": "Ennepetal",
+   "teaser": "Am 01.01.2027 um 16:11 Uhr wurde die Feuerwehr Ennepetal zu einem umgestürzten Baum in den Stadtteil Oelkinghausen gerufen. Der Baum wurde entfernt und die Straße freigegeben. Im Einsatz war die hauptamtliche Wache. Um 21:44 Uhr …",
+   "source": "Feuerwehr Ennepetal",
+   "published": "2027-01-02T05:30:13Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/69780/6419163"
+  },
+  {
+   "title": "Aufmerksame Nachbarin alarmiert Polizei - Gesuchter Mann in Mehrfamilienhaus festgenommen",
+   "prefix": "POL-HA",
+   "place": "Hagen",
+   "teaser": "Am Freitag (01.01.2027) nahm die Polizei in Hagen-Hohenlimburg (Elsey) nach dem Hinweis einer aufmerksamen Nachbarin einen per Haftbefehl gesuchten Mann fest. Die Frau hatte in einem Mehrfamilienhaus in der Möllerstraße einen ihr …",
+   "source": "Polizei Hagen",
+   "published": "2027-01-02T05:01:10Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/30835/6419161"
+  },
+  {
+   "title": "Verkehrsunfall zwischen Pkw und Bus",
+   "prefix": "POL-OE",
+   "place": "Olpe",
+   "teaser": "Olpe. Ein Verkehrsunfall mit Sachschaden ereignete sich am 01.01.2027 gegen 23.45 Uhr in unmittelbarer Nähe zum Einmündungsbereich Sonderner Straße / Landesstraße 512 in Olpe- Sondern. Zum Unfallzeitpunkt befuhr ein 27 jähriger …",
+   "source": "Kreispolizeibehörde Olpe",
+   "published": "2027-01-02T03:47:21Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65852/6419158"
+  },
+  {
+   "title": "Versuchter Wohnungseinbruch in Bochum-Weitmar - Zeugen gesucht",
+   "prefix": "POL-BO",
+   "place": "Bochum",
+   "teaser": "Am Freitagabend, 1. Januar, ist es in Bochum-Weitmar zu einem versuchten Wohnungseinbruch gekommen. Die Kriminalpolizei bittet um Zeugenhinweise. Nach bisherigen Erkenntnissen versuchten zwei unbekannte Tatverdächtige gegen 17.50 …",
+   "source": "Polizei Bochum",
+   "published": "2027-01-02T03:26:37Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11530/6419156"
+  },
+  {
+   "title": "Versuchter Raub in der Bochumer Innenstadt - Zeugen gesucht",
+   "prefix": "POL-BO",
+   "place": "Bochum",
+   "teaser": "Zu einem versuchten Raub ist es am Donnerstagnachmittag, 31. Dezember, in der Bochumer Innenstadt gekommen. Zwei Täter sind flüchtig, die Kripo bittet um Zeugenhinweise. Nach bisherigen Erkenntnissen war ein 42-jähriger Dortmunder …",
+   "source": "Polizei Bochum",
+   "published": "2027-01-02T03:24:41Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/11530/6419155"
+  },
+  {
+   "title": "Hamminkeln- Brand eines leerstehenden Wohngebäudes",
+   "prefix": "POL-WES",
+   "place": "Wesel",
+   "teaser": "Am Freitagabend, gegen 23:56 Uhr, kam es zum Vollbrand eines leerstehenden Wohngebäudes in Hamminkeln-Brünen. Aufgrund einer starken Rauchentwicklung wurden die Anwohner zwischenzeitlich durch die Feuerwehr gewarnt. Personen wurden …",
+   "source": "Kreispolizeibehörde Wesel",
+   "published": "2027-01-02T03:12:58Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65858/6419152"
+  },
+  {
+   "title": "Drei Pkw und einen Baum beschädigt, Unfallverursacher flüchtet von Unfallstelle",
+   "prefix": "POL-HAM",
+   "place": "Hamm(Mitte)",
+   "teaser": "Nach einem Zusammenstoß mit einem Baum und einem geparkten Pkw flüchtete ein Unbekannter von der Unfallstelle. Insgesamt drei Pkw und ein Baum wurden am Neujahrsabend gegen 20:40 Uhr auf der Viktoriastraße in Höhe Hausnummer …",
+   "source": "Polizeipräsidium Hamm",
+   "published": "2027-01-02T01:57:14Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65844/6419144"
+  },
   {
    "title": "56-jähriger nach Unfall schwer verletzt - Verursacher flüchtet",
    "prefix": "POL-HAM",
@@ -20,123 +137,6 @@
    "source": "Kreispolizeibehörde Euskirchen",
    "published": "2027-01-01T16:38:41Z",
    "link": "https://www.presseportal.de/blaulicht/pm/65841/6419116"
-  },
-  {
-   "title": "Türöffnung - Person in Notlage",
-   "prefix": "FW-EN",
-   "place": "Breckerfeld",
-   "teaser": "Datum: 01.01.2027/ Uhrzeit: 10:30 Uhr/ Dauer: ca. 60 Minuten/ Einsatzstelle: Weststraße/ Einheiten: Löschzug Breckerfeld/ Rettungsdienst/ Polizei/ Bericht (hb): Die Feuerwehr Breckerfeld wurde am Neujahrstag in die Weststraße …",
-   "source": "Freiwillige Feuerwehr Breckerfeld",
-   "published": "2027-01-01T15:56:11Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/69791/6419112"
-  },
-  {
-   "title": "Feuerwehr Hattingen mit zahlreichen Einsätzen zum Jahreswechsel - Wohnungsbrand kurz nach Mitternacht",
-   "prefix": "FW-EN",
-   "place": "Hattingen",
-   "teaser": "Eine abwechslungsreiche und arbeitsreiche Einsatzlage beschäftigte die Feuerwehr Hattingen rund um den Jahreswechsel. Vom Silvestermorgen bis in die frühen Stunden des Neujahrstages mussten die Einsatzkräfte zu verschiedenen …",
-   "source": "Feuerwehr Hattingen",
-   "published": "2027-01-01T15:48:49Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/69779/6419111"
-  },
-  {
-   "title": "FFW Schwalmtal: Feuerwehr startet mit neuer Internetseite ins Jahr 2027",
-   "prefix": "",
-   "place": "Schwalmtal",
-   "teaser": "Pünktlich zum Jahreswechsel hat die Freiwillige Feuerwehr Schwalmtal ihren neuen Internetauftritt veröffentlicht. Unter www.feuerwehr-schwalmtal.de steht den Bürgerinnen und Bürgern ab sofort ein umfassendes Informations- und …",
-   "source": "FFW Gemeinde Schwalmtal",
-   "published": "2027-01-01T15:24:33Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/170081/6419107"
-  },
-  {
-   "title": "Zwei verletzte Personen nach Unfall im Kreuzungsbereich",
-   "prefix": "FW-MG",
-   "place": "",
-   "teaser": "Mönchengladbach Rheindahlen-Land, 01.01.2027, 14:03 Uhr, Dorthausen/Gladbacher Straße (ots) - Am Nachmittag wurde der Leitstelle der Feuerwehr ein Verkehrsunfall mit zwei PKW gemeldet. Die ersten Einsatzkräfte konnten die Meldung bestätigen: …",
-   "source": "Feuerwehr Mönchengladbach",
-   "published": "2027-01-01T15:21:22Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115879/6419106"
-  },
-  {
-   "title": "Kellerbrand ohne Verletzte",
-   "prefix": "FW-MG",
-   "place": "Mönchengladbach-Heyden, 01.01.2027, 11:02 Uhr, Keplerstraße",
-   "teaser": "Am heutigen Vormittag wurde die Feuerwehr zu einem Kellerbrand alarmiert. Beim Eintreffen war eine Rauchentwicklung aus den Kellerfenstern sichtbar und ein Rauchmelder …",
-   "source": "Feuerwehr Mönchengladbach",
-   "published": "2027-01-01T15:09:38Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115879/6419103"
-  },
-  {
-   "title": "Verkehrsunfall mit tödlich verletzter Person auf der BAB 2 Höhe Anschlussstelle Herford-Bad Salzuflen",
-   "prefix": "POL-BI",
-   "place": "Bielefeld",
-   "teaser": "POL-BI (mmb): Am 01.01.2027 ereignete sich gegen 06:46 Uhr auf der BAB 2, Richtungsfahrbahn Dortmund, zwischen den Anschlussstellen Herford-Bad Salzuflen und Herford-Ost ein tödlicher Verkehrsunfall. Nach ersten Erkenntnissen …",
-   "source": "Polizei Bielefeld",
-   "published": "2027-01-01T15:00:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12522/6419100"
-  },
-  {
-   "title": "Feuerwehr zieht überwiegend ruhige Bilanz",
-   "prefix": "FW-GE",
-   "place": "Gelsenkirchen",
-   "teaser": "Die Feuerwehr blickt auf eine insgesamt vergleichsweise ruhige Silvesternacht zurück. Zum Jahreswechsel verzeichneten die Einsatzkräfte insgesamt 184 Einsätze. Darunter fielen 110 Rettungsdiensteinsätze, zehn Einsätze im …",
-   "source": "Feuerwehr Gelsenkirchen",
-   "published": "2027-01-01T14:59:18Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/116260/6419099"
-  },
-  {
-   "title": "-Bonn Auerberg, Pariserstraße- Am Neujahrsnachmittag rettete die Feuerwehr Bonn ein Kind aus einer verrauchten Wohnung. Funktionierende Rauchwarnmelder verhinderten Schlimmeres.",
-   "prefix": "FW-BN",
-   "place": "Bonn",
-   "teaser": "Gegen 14:53 Uhr erreichte die Leitstelle der Feuerwehr Bonn ein Notruf aus einem Mehrfamilienhaus an der Pariser Straße. Nachbarn waren zunächst durch ausgelöste Rauchwarnmelder und anschließend durch die Hilferufe einer Mutter auf …",
-   "source": "Feuerwehr und Rettungsdienst Bonn",
-   "published": "2027-01-01T14:55:55Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115888/6419098"
-  },
-  {
-   "title": "Kalletal. Vier Pkw-Insassen nach Verkehrsunfall teils schwerstverletzt.",
-   "prefix": "POL-LIP",
-   "place": "Lippe",
-   "teaser": "Zu einem folgenschweren Verkehrsunfall kam es in der Silvesternacht am frühen Donnerstagmorgen (01.01.2027). Eine 18jährige Lagenserin befuhr gegen 00:45 Uhr mit ihrem VW Polo die Straße \"Osterhagen\" in Fahrtrichtung Bavenhausen. …",
-   "source": "Polizei Lippe",
-   "published": "2027-01-01T14:36:38Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/12727/6419091"
-  },
-  {
-   "title": "FW Bocholt: Küchenbrand am Neujahrstag",
-   "prefix": "",
-   "place": "FW Bocholt",
-   "teaser": "Die Feuerwehr Bocholt wurde am Neujahrstag um 11:24 Uhr mit dem Alarmstichwort \"Feuer\" zur Dinxperloer Straße alarmiert. Beim Eintreffen der Einsatzkräfte war bereits eine starke Rauchentwicklung aus zwei Fenstern des Gebäudes …",
-   "source": "Feuerwehr Bocholt",
-   "published": "2027-01-01T14:19:57Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/146407/6419088"
-  },
-  {
-   "title": "FW Tönisvorst: Gefahrguteinsatz - Feuerwehr führt umfangreiche Messungen durch",
-   "prefix": "",
-   "place": "Tönisvorst",
-   "teaser": "Am Neujahrstag wurde die Freiwillige Feuerwehr Tönisvorst um 11:36 Uhr zu einem gemeldeten Gefahrgutaustritt an der Schelthofer Straße im Ortsteil St. Tönis alarmiert. Nach dem Eintreffen der ersten Einsatzkräfte wurde die …",
-   "source": "Freiwillige Feuerwehr Tönisvorst",
-   "published": "2027-01-01T14:01:01Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/128354/6419081"
-  },
-  {
-   "title": "Bilanz der Silvesternacht: Unruhiger Jahreswechsel im Ennepe-Ruhr-Kreis - Wohnungsbrand in Hattinger Hochhaus: vier Menschen im Krankenhaus",
-   "prefix": "FW-EN",
-   "place": "Schwelm",
-   "teaser": "Feuerwehr und Rettungsdienst im Ennepe-Ruhr-Kreis haben eine unruhige Silvesternacht hinter sich. Von Mitternacht bis 6 Uhr rückten die Feuerwehren 27-mal und der Rettungsdienst 35-mal aus. Besonders viel zu tun gab es zwischen 0 …",
-   "source": "Kreisfeuerwehrverband Ennepe-Ruhr e.V.",
-   "published": "2027-01-01T13:57:18Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/69247/6419079"
-  },
-  {
-   "title": "Über 3,7 Promille: Frau bei Verkehrsunfall schwer verletzt",
-   "prefix": "POL-ME",
-   "place": "Mettmann",
-   "teaser": "In Mettmann ist am Silvestertag (31. Dezember 2026) eine erheblich betrunkene Frau bei einem selbst verschuldeten Autounfall schwer verletzt worden. Zudem entstand ein hoher Sachschaden. Folgendes war geschehen: Nach dem derzeitigen …",
-   "source": "Polizei Mettmann",
-   "published": "2027-01-01T13:45:39Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/43777/6419078"
   }
  ]
 }
