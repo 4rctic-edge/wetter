@@ -1,142 +1,142 @@
 {
  "source": "presseportal.de / news aktuell",
  "feed": "https://www.presseportal.de/rss/polizei/laender/9.rss2",
- "checked": "2027-01-02T07:57:38Z",
+ "checked": "2027-01-02T14:59:24Z",
  "items": [
   {
-   "title": "Einbruch in Wohnhaus",
-   "prefix": "POL-HSK",
-   "place": "Arnsberg",
-   "teaser": "Ne Am 01.01.2027, gegen 14:20 Uhr, meldet ein Nachbar einen Einbruch in ein leerstehendes Einfamilienhaus. Aufgrund der Weitläufigkeit des Grundstücks ist es schwer einsehbar. Unbekannte Täter gelangten demnach über ein Fenster …",
-   "source": "Kreispolizeibehörde Hochsauerlandkreis",
-   "published": "2027-01-02T07:23:00Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65847/6419181"
+   "title": "FW Rösrath: Rauchmelder verhindern Schlimmeres: Drei Brandeinsätze zum Jahreswechsel",
+   "prefix": "",
+   "place": "Rösrath",
+   "teaser": "Die Feuerwehr Rösrath ist in der Silvesternacht zu drei Bränden im Stadtgebiet alarmiert worden. Bei einem Entstehungsbrand in einer Wohnung in der Stadtmitte warnten Rauchwarnmelder die Bewohner rechtzeitig, sodass sie das …",
+   "source": "Feuerwehr Rösrath",
+   "published": "2027-01-02T13:30:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/130257/6419264"
+  },
+  {
+   "title": "Wasserschaden im Gewerbegebiet Bannewerth beschäftigt Feuerwehr, THW und Baubetriebshof",
+   "prefix": "FW-PL",
+   "place": "Plettenberg",
+   "teaser": "Die Feuerwehr Plettenberg ist seit dem 1. Januar gegen 17:50 Uhr mit einem Wasserschaden in der Bannewerthstraße im Ortsteil Eiringhausen im Einsatz, der weiterhin andauert. Im Ortsteil sind zwei Pumpen ausgefallen, die das …",
+   "source": "Feuerwehr Plettenberg",
+   "published": "2027-01-02T13:10:38Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/116600/6419262"
   },
   {
    "title": "Verkehrsunfall Personenschaden",
    "prefix": "POL-HSK",
    "place": "Schmallenberg",
-   "teaser": "Der 55jährige Fahrzeugführerin aus Lennestadt befuhr die B236 aus Fleckenberg kommend in Fahrtrichtung Schmallenberg. Aufgrund der Witterungsverhältnisse geriet er ins Schleudern und kollidierte mit der Leitplanke der …",
+   "teaser": "In Ergänzung/ Korrektur zur veröffentlichten ots am 02.01.2027, 08:14 Uhr: Der 55jährige Fahrzeugführer aus Lennestadt befuhr am 01.01.2027, gegen 19:28 Uhr, die B 236 aus Fleckenberg kommend in Fahrtrichtung Schmallenberg. …",
    "source": "Kreispolizeibehörde Hochsauerlandkreis",
-   "published": "2027-01-02T07:14:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65847/6419179"
+   "published": "2027-01-02T11:50:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65847/6419250"
   },
   {
-   "title": "Verkehrsunfall mit Personenschaden",
-   "prefix": "POL-HSK",
-   "place": "Brilon",
-   "teaser": "Hoppecke - Am 01.01.2027, gegen 20 Uhr, befuhr eine 18jährige Fahrzeugführerin aus Lippstadt die L870 aus Hoppecke kommend in Fahrtrichtung Brilon und kam witterungsbedingt in einer Linkskurve nach rechts von der Fahrbahn ab. Das …",
-   "source": "Kreispolizeibehörde Hochsauerlandkreis",
-   "published": "2027-01-02T07:10:44Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65847/6419178"
-  },
-  {
-   "title": "Gefährliche Körperverletzung",
-   "prefix": "POL-HSK",
-   "place": "Arnsberg",
-   "teaser": "Neheim - Der 20jährige, männliche und die 20jährige, weibliche Geschädigte befanden sich am 01.01.2027, gegen 21:12 Uhr, im Bereich des Busbahnhofs, als sie unvermittelt mit Feuerwerkskörper beschossen wurden. Durch einen …",
-   "source": "Kreispolizeibehörde Hochsauerlandkreis",
-   "published": "2027-01-02T06:55:07Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65847/6419172"
-  },
-  {
-   "title": "Polizei beschlagnahmt Schreckschusswaffe und Springmesser in Wehringhausen",
-   "prefix": "POL-HA",
-   "place": "Hagen",
-   "teaser": "Am Freitag (01.01.2027, 08:50 Uhr) beschlagnahmte die Polizei bei einem Einsatz wegen einer mutmaßlichen Körperverletzung in Hagen-Wehringhausen zwei Waffen. Gegen 08:30 Uhr rief man die Polizei in die Moltkestraße. Zuvor soll es in …",
-   "source": "Polizei Hagen",
-   "published": "2027-01-02T06:05:31Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6419166"
-  },
-  {
-   "title": "Brand auf Fabrikgelände",
-   "prefix": "FW-MG",
-   "place": "Mönchengladbach-Schmölderpark, 01.01.2026, 23:43 Uhr, Mittelstraße",
-   "teaser": "Gestern Abend wurde die Feuerwehr zum Brand an einem Fabrikgebäude alarmiert. Beim Eintreffen der Feuerwehr bestätigte sich dies. Glücklicherweise befanden sich keine …",
-   "source": "Feuerwehr Mönchengladbach",
-   "published": "2027-01-02T06:01:09Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/115879/6419165"
-  },
-  {
-   "title": "Zwei Einsätze für die Feuerwehr Ennepetal",
-   "prefix": "FW-EN",
-   "place": "Ennepetal",
-   "teaser": "Am 01.01.2027 um 16:11 Uhr wurde die Feuerwehr Ennepetal zu einem umgestürzten Baum in den Stadtteil Oelkinghausen gerufen. Der Baum wurde entfernt und die Straße freigegeben. Im Einsatz war die hauptamtliche Wache. Um 21:44 Uhr …",
-   "source": "Feuerwehr Ennepetal",
-   "published": "2027-01-02T05:30:13Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/69780/6419163"
-  },
-  {
-   "title": "Aufmerksame Nachbarin alarmiert Polizei - Gesuchter Mann in Mehrfamilienhaus festgenommen",
-   "prefix": "POL-HA",
-   "place": "Hagen",
-   "teaser": "Am Freitag (01.01.2027) nahm die Polizei in Hagen-Hohenlimburg (Elsey) nach dem Hinweis einer aufmerksamen Nachbarin einen per Haftbefehl gesuchten Mann fest. Die Frau hatte in einem Mehrfamilienhaus in der Möllerstraße einen ihr …",
-   "source": "Polizei Hagen",
-   "published": "2027-01-02T05:01:10Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/30835/6419161"
-  },
-  {
-   "title": "Verkehrsunfall zwischen Pkw und Bus",
-   "prefix": "POL-OE",
-   "place": "Olpe",
-   "teaser": "Olpe. Ein Verkehrsunfall mit Sachschaden ereignete sich am 01.01.2027 gegen 23.45 Uhr in unmittelbarer Nähe zum Einmündungsbereich Sonderner Straße / Landesstraße 512 in Olpe- Sondern. Zum Unfallzeitpunkt befuhr ein 27 jähriger …",
-   "source": "Kreispolizeibehörde Olpe",
-   "published": "2027-01-02T03:47:21Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65852/6419158"
-  },
-  {
-   "title": "Versuchter Wohnungseinbruch in Bochum-Weitmar - Zeugen gesucht",
-   "prefix": "POL-BO",
-   "place": "Bochum",
-   "teaser": "Am Freitagabend, 1. Januar, ist es in Bochum-Weitmar zu einem versuchten Wohnungseinbruch gekommen. Die Kriminalpolizei bittet um Zeugenhinweise. Nach bisherigen Erkenntnissen versuchten zwei unbekannte Tatverdächtige gegen 17.50 …",
-   "source": "Polizei Bochum",
-   "published": "2027-01-02T03:26:37Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11530/6419156"
-  },
-  {
-   "title": "Versuchter Raub in der Bochumer Innenstadt - Zeugen gesucht",
-   "prefix": "POL-BO",
-   "place": "Bochum",
-   "teaser": "Zu einem versuchten Raub ist es am Donnerstagnachmittag, 31. Dezember, in der Bochumer Innenstadt gekommen. Zwei Täter sind flüchtig, die Kripo bittet um Zeugenhinweise. Nach bisherigen Erkenntnissen war ein 42-jähriger Dortmunder …",
-   "source": "Polizei Bochum",
-   "published": "2027-01-02T03:24:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/11530/6419155"
-  },
-  {
-   "title": "Hamminkeln- Brand eines leerstehenden Wohngebäudes",
-   "prefix": "POL-WES",
-   "place": "Wesel",
-   "teaser": "Am Freitagabend, gegen 23:56 Uhr, kam es zum Vollbrand eines leerstehenden Wohngebäudes in Hamminkeln-Brünen. Aufgrund einer starken Rauchentwicklung wurden die Anwohner zwischenzeitlich durch die Feuerwehr gewarnt. Personen wurden …",
-   "source": "Kreispolizeibehörde Wesel",
-   "published": "2027-01-02T03:12:58Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65858/6419152"
-  },
-  {
-   "title": "Drei Pkw und einen Baum beschädigt, Unfallverursacher flüchtet von Unfallstelle",
+   "title": "Versuchtes Tötungsdelikt - Tatverdächtiger festgenommen",
    "prefix": "POL-HAM",
-   "place": "Hamm(Mitte)",
-   "teaser": "Nach einem Zusammenstoß mit einem Baum und einem geparkten Pkw flüchtete ein Unbekannter von der Unfallstelle. Insgesamt drei Pkw und ein Baum wurden am Neujahrsabend gegen 20:40 Uhr auf der Viktoriastraße in Höhe Hausnummer …",
+   "place": "Hamm-Heessen",
+   "teaser": "Gemeinsame Pressemitteilung der Staatsanwaltschaft Dortmund und der Polizei Hamm Am Freitagabend, 1. Januar, kam es in einem Mehrfamilienhaus an der Amtsstraße zu einem versuchten Tötungsdelikt in Tateinheit mit einer …",
    "source": "Polizeipräsidium Hamm",
-   "published": "2027-01-02T01:57:14Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65844/6419144"
+   "published": "2027-01-02T11:28:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65844/6419244"
   },
   {
-   "title": "56-jähriger nach Unfall schwer verletzt - Verursacher flüchtet",
-   "prefix": "POL-HAM",
-   "place": "Hamm(Werries)",
-   "teaser": "Durch den Zusammenstoß mit einem Pkw zog sich ein 56-jähriger E-Scooter-Fahrer am Neujahrstag schwere Verletzungen zu. Der 56-jährige Mann aus Hamm befuhr gegen 19.25 Uhr die Ludwig-Teleky-Straße in westliche Richtung. …",
-   "source": "Polizeipräsidium Hamm",
-   "published": "2027-01-02T00:20:22Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65844/6419141"
+   "title": "FW Beverungen: Tannenbaumsammlung der Jugendfeuerwehr in Herstelle am 16. Januar",
+   "prefix": "",
+   "place": "Beverungen",
+   "teaser": "Die Jugendfeuerwehr Herstelle sammelt am Samstag, dem 16. Januar 2027, die ausgedienten Weihnachtsbäume in Herstelle ein. Die Sammlung beginnt um 13:00 Uhr. Wie in den vergangenen Jahren werden die Tannenbäume direkt an den …",
+   "source": "Feuerwehr Beverungen",
+   "published": "2027-01-02T11:00:01Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/169083/6419238"
   },
   {
-   "title": "Fußgängerin erlag ihren Verletzungen",
-   "prefix": "POL-EU",
-   "place": "Euskirchen",
-   "teaser": "Bei einem Verkehrsunfall auf dem Parkplatz einer Sparkasse in der Von-Siemens-Straße in Euskirchen wurde am vergangenen Mittwoch (30. Dezember) eine 84-jährige Fußgängerin schwer verletzt. Die Seniorin erlag am heutigen …",
-   "source": "Kreispolizeibehörde Euskirchen",
-   "published": "2027-01-01T16:38:41Z",
-   "link": "https://www.presseportal.de/blaulicht/pm/65841/6419116"
+   "title": "FW Kranenburg: Abgestelltes Auto brennt am \"Tennisschläger\" aus",
+   "prefix": "",
+   "place": "Kranenburg",
+   "teaser": "Als die ersten Feuerwehrleute am Silvesterabend den \"Tennisschläger\" in Kranenburg erreichten, schlugen die Flammen bereits weit über das Dach eines Kleinwagens hinaus. Das an der B 504 abgestellte Auto stand in Vollbrand. …",
+   "source": "Freiwillige Feuerwehr Kranenburg",
+   "published": "2027-01-02T10:13:44Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/145404/6419230"
+  },
+  {
+   "title": "BAB 44 RF Kassel zwischen Lichtenau und Marsberg - Sattelzugmaschine kollidiert auf der Brücke Apfelbaumgrund mit der Leitplanke",
+   "prefix": "POL-BI",
+   "place": "Bielefeld",
+   "teaser": "(PL/MS) Am Samstag, den 02.01.2027, gegen 04:35 Uhr, ereignete sich auf der BAB 44 bei Betriebskilometer 60,300 in Fahrtrichtung Kassel ein Unfall mit einem beteiligten Fahrzeug. Eine polnische Sattelzugmaschine mit Auflieger kam …",
+   "source": "Polizei Bielefeld",
+   "published": "2027-01-02T09:32:12Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/12522/6419218"
+  },
+  {
+   "title": "Brandserie in Horst",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Unbekannte setzten am 01.01.2027 gegen 23:00 Uhr eine Gartenlaube an der Harthorststr. in GE-Horst, Stadtgrenze zu Essen, in Brand. Da es sich um ein Brandereignis im Rahmen einer Serie an dieser Örtlichkeit handelt, bittet …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2027-01-02T09:08:39Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6419214"
+  },
+  {
+   "title": "Schneefall lässt Bäume umstürzen - Straßensperrungen in den Netphener und Wittgensteiner Höhenlagen - #polsiwi",
+   "prefix": "POL-SI",
+   "place": "Kreisgebiet Siegen-Wittgenstein",
+   "teaser": "Am Neujahrsnachmittag ist der Winter in Siegen-Wittgenstein eingezogen und hat für Verkehrsbeeinträchtigungen gesorgt. Durch anhaltenden Schneefall stürzten am Samstagmorgen (02.01.2026) zahlreiche Bäume …",
+   "source": "Kreispolizeibehörde Siegen-Wittgenstein",
+   "published": "2027-01-02T09:01:25Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65854/6419213"
+  },
+  {
+   "title": "FW Leichlingen: Unruhiger Neujahrstag - Sechs Einsätze zum Jahresauftakt",
+   "prefix": "",
+   "place": "Leichlingen",
+   "teaser": "Mit insgesamt 406 Einsätzen ging für uns das Jahr 2026 zu Ende. Die letzte Alarmierung des Jahres erreichte die Löschzüge 1, 2 und 3 an Silvester um 17:24 Uhr. Auf einer Brücke an der Marktstraße befand sich eine Person in …",
+   "source": "Feuerwehr Leichlingen",
+   "published": "2027-01-02T08:58:46Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/175364/6419211"
+  },
+  {
+   "title": "Mutwillig beschädigte Ampelanlage",
+   "prefix": "POL-GE",
+   "place": "Gelsenkirchen",
+   "teaser": "Am 01.01.2027 wurde gegen 12:00 Uhr bekannt, dass die Lichtzeichensignalanlage an der Einmündung Polsumer Str. / Am Freistuhl in GE-Hassel vermutlich in der Silvesternacht stark beschädigt wurde. Zwei Signalgeber der …",
+   "source": "Polizei Gelsenkirchen",
+   "published": "2027-01-02T07:52:00Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/51056/6419202"
+  },
+  {
+   "title": "Verkehrsunfall mit leicht verletztem Fahrradfahrer",
+   "prefix": "POL-SO",
+   "place": "Lippstadt",
+   "teaser": "Am Freitag, den 01.01.2027 gegen 17:05 Uhr, beabsichtigte ein 14-Jähriger aus Lippstadt die Lippestraße mit seinem Fahrrad mithilfe einer Fußgängerquerungshilfe zu kreuzen. Zur selben Zeit befuhr ein 66-Jähriger Detmolder die …",
+   "source": "Kreispolizeibehörde Soest",
+   "published": "2027-01-02T07:37:35Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/65855/6419197"
+  },
+  {
+   "title": "Drensteinfurt. Zwei Verletzte durch Pyrotechnik",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Neujahrstag wurde der Polizei eine Körperverletzung in Drensteinfurt vom 1.1.2027, gegen 0.15 Uhr in der Mühlenstraße, Höhe Kirchplatz bekannt. Ein 17-jähriger Drensteinfurter wurde von einer Feuerwerksrakete getroffen und …",
+   "source": "Polizei Warendorf",
+   "published": "2027-01-02T07:32:30Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6419195"
+  },
+  {
+   "title": "Ahlen. Zigarettenautomaten gesprengt",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Unbekannte Personen sprengten zwischen Donnerstag, 31.12.2026, 0.00 Uhr und Freitag, 1.1.2027, 22.50 Uhr einen Zigarettenautomaten auf der Hellstraße in Ahlen. Zeugen, die Angaben zu Tatverdächtigen und/oder der Tat machen …",
+   "source": "Polizei Warendorf",
+   "published": "2027-01-02T07:29:44Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6419185"
+  },
+  {
+   "title": "Ahlen. Mann setzte Müllcontainer in Brand",
+   "prefix": "POL-WAF",
+   "place": "Warendorf",
+   "teaser": "Am Freitag, 1.1.2026, gegen 22.05 Uhr setzte ein 30-jähriger Wohnungsloser einen Müllcontainer auf der Molktestraße in Ahlen in Brand. Kräfte der Feuerwehr löschten das Feuer. Polizisten leiteten ein Ermittlungsverfahren gegen …",
+   "source": "Polizei Warendorf",
+   "published": "2027-01-02T07:28:57Z",
+   "link": "https://www.presseportal.de/blaulicht/pm/52656/6419184"
   }
  ]
 }
